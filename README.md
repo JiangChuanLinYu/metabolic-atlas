@@ -86,3 +86,11 @@ git push origin main
 发布范围仅为 `dist`；本地临时文件 `tmp` 不进入仓库。未来添加网页文件时请使用相对资源路径，以兼容 `/metabolic-atlas/` 子路径。
 
 Diagram semantics: 13 reviewed repeated-metabolite or cross-region schematic links are recorded separately in `scripts/atlas-memberships.json` (`referenceLinks`). They retain their source positions as muted visual references, have no pathway membership, and are excluded from reaction/molecule bindings and pointer interaction. Source shape 828 is the methylmalonyl-CoA to succinyl-CoA arrow, not ketogenesis. These classifications must be re-reviewed when source shape IDs change.
+
+## Muscle diagram
+
+The selector now offers Hepatocyte and Skeletal Muscle Cell; the unfinished plant diagram is a disabled placeholder. Muscle uses its own 815-layer source drawing, geometry and bindings in `dist/muscle-data.js`, with IDs namespaced above 10000 to prevent collisions with liver objects. `scripts/muscle-memberships.json` records the reviewed pathway memberships, reference connectors and detail bindings. `dist/cell-atlases.js` switches the active drawing; query results always resolve IDs against that drawing.
+
+Export a new muscle source using `scripts/export-atlas.ps1 -Source <pptx-path> -AssetFolder muscle`, review the memberships/bindings, then run `node scripts/build-atlas.cjs --muscle` and `node scripts/version-assets.cjs`. Groups are expanded only in the read-only in-memory PowerPoint copy; original-resolution images and transparent-color effects are retained. The source PPT is never saved.
+
+Muscle-specific records cover ketone utilization (Ch17 slide 53), glutamine synthesis (Ch18 slide 16), creatine/phosphocreatine and GLUT4. Creatine, phosphocreatine and creatinine structure images come from PubChem CIDs 586, 9548602 and 588. Insulin/GLUT4 translocation cites UniProt P01308. The source artwork is retained; drawing a step does not enable a physiologically excluded complete pathway such as muscle gluconeogenesis. Hepatic ketogenesis and bacterial glutamine-synthetase regulation are not used for muscle queries.

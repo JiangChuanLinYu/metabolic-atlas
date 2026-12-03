@@ -42,6 +42,7 @@ function toggleAtlasPath(path){
  state.path=path;save();renderNav();renderMain();
 }
 function renderAtlas(){
+ if(typeof syncAtlasContext==='function')syncAtlasContext();
  const host=document.getElementById('atlas-map');if(!host)return;
  if(!atlasReady){
   host.style.aspectRatio=`${atlasData.width} / ${atlasData.height}`;
@@ -124,6 +125,7 @@ document.getElementById('atlas-fit').onclick=fitAtlas;
 document.getElementById('atlas-clear').onclick=clearAtlasSelection;
 document.getElementById('atlas-select-all').onclick=selectAllAtlasPaths;
 document.getElementById('atlas-focus').onclick=focusAtlasSelection;
+ensureAvailablePath();
 if(!atlasHasSavedSelection)atlasSelection.add(state.path);
 renderAtlas();renderNav();
 

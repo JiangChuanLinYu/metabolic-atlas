@@ -1,7 +1,8 @@
 function regulationLabel(type){return ({inhibits:'抑制',activates:'激活',controls:'调节',switches:'改变两种酶活性','opposes inhibition':'减弱抑制'})[type]||type;}
 function courseNode(tag,text,className){const n=document.createElement(tag);if(text)n.textContent=text;if(className)n.className=className;return n;}
-function sourceSlide(ref){if(ref[0]==='Atlas')return {image:'assets/atlas/reference.png?v='+atlasData.referenceVersion};return courseSlides.find(s=>s.chapter===ref[0]&&s.slide===ref[1]);}
+function sourceSlide(ref){if(ref[0]==='Atlas')return {image:(atlasData.referenceAsset||'assets/atlas/reference.png')+'?v='+atlasData.referenceVersion};return courseSlides.find(s=>s.chapter===ref[0]&&s.slide===ref[1]);}
 function courseSource(ref,parent,expanded=false){
+ if(ref[0].startsWith('https://')){const link=courseNode('a',ref[1]||'查看来源');link.href=ref[0];link.target='_blank';link.rel='noopener';parent.append(link);return;}
  const slide=sourceSlide(ref);if(!slide)return;
  const section=courseNode('details');section.open=expanded;
  section.append(courseNode('summary',ref[0]==='Atlas'?'查看最新通路原图':`${ref[0]} · Slide ${ref[1]} — 查看课件原图`));
@@ -50,16 +51,17 @@ function showCourseReaction(id){
  body.append(courseNode('h3',r.source[0]==='Atlas'?'反应示意图':'反应结构式'));courseSource(r.source,body,true);
  const linked=courseReactions.filter(other=>other.id!==id&&other.regulation.some(e=>r.metabolites.includes(e.m)));
  if(linked.length){body.append(courseNode('h3','这些反应物／产物还参与调控'));linked.forEach(other=>body.append(courseButton(other.name,()=>showCourseReaction(other.id))));}
- if(!r.objects.length)body.append(courseNode('p','总图中暂未绘制此反应。'));
+ if(!(typeof activeReactionObjects==='function'?activeReactionObjects(r):r.objects).length)body.append(courseNode('p','总图中暂未绘制此反应。'));
 }
 function showCourseMetabolite(name){
  const m=courseMetabolites[name];const body=openCourse(name);
  body.append(courseNode('h3','结构式'));
- if(m?.structure)courseSource(m.structure,body,true);
+ if(m?.structureImage){const image=courseNode('img');image.src=m.structureImage;image.alt=name+' structure';body.append(image);courseSource([m.structureUrl,'PubChem 结构来源'],body);}
+ else if(m?.structure)courseSource(m.structure,body,true);
  else body.append(courseNode('p','暂无结构式'));
  if(m?.reference){body.append(courseNode('h3','相关课件图（非独立结构式）'));courseSource(m.reference,body,true);}
  body.append(courseNode('h3','参与反应'));
- const reactions=courseReactions.filter(r=>r.metabolites.includes(name));
+ const reactions=courseReactions.filter(r=>r.metabolites.includes(name)&&(typeof reactionInCurrentCell!=='function'||reactionInCurrentCell(r)));
  if(!reactions.length)body.append(courseNode('p','暂无反应信息'));
  reactions.forEach(r=>body.append(courseButton(`${r.name}: ${r.equation}`,()=>showCourseReaction(r.id))));
  body.append(courseNode('h3','作为调控因素的关系'));

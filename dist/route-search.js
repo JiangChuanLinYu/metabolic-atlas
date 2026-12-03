@@ -2,7 +2,7 @@
 function normalizeQuery(value){return value.toLowerCase().replace(/α/g,'alpha').replace(/β/g,'beta').replace(/[⁺]/g,'+').replace(/[\s_–−-]/g,'');}
 function queryEntries(){
  const names=new Set([...Object.keys(courseMetabolites),...courseReactions.flatMap(r=>r.metabolites),...routeEdges.flatMap(e=>[e.from,e.to])]);
- return [...[...names].map(name=>({kind:'metabolite',name,id:name,aliases:compoundAliases[name]||[]})),...courseReactions.map(r=>({kind:'enzyme',name:r.name,id:r.id,aliases:enzymeAliases[r.id]||[]}))];
+ return [...[...names].map(name=>({kind:'metabolite',name,id:name,aliases:compoundAliases[name]||[]})),...courseReactions.filter(r=>typeof reactionInCurrentCell!=='function'||reactionInCurrentCell(r)).map(r=>({kind:'enzyme',name:r.name,id:r.id,aliases:enzymeAliases[r.id]||[]}))];
 }
 function resolveQuery(value){const key=normalizeQuery(value);return queryEntries().filter(e=>[e.name,...e.aliases].some(n=>normalizeQuery(n)===key));}
 function findRoutes(from,to,edges,limit=200,budget=100000){
@@ -25,7 +25,7 @@ function routeObjectIds(routes){
   courseReactions.find(r=>r.id===edge.reaction)?.objects.forEach(id=>ids.add(id));
   for(const name of [edge.from,edge.to])courseMetabolites[name]?.ids.forEach(id=>ids.add(id));
  }
- return [...ids];
+ return [...ids].filter(id=>atlasData.objects.some(o=>o.id===id&&!o.referenceLink));
 }
 function clearRouteResults(){document.querySelectorAll('.query-result').forEach(el=>el.classList.remove('query-result'));}
 function highlightRoutes(routes){
@@ -41,6 +41,7 @@ function highlightRoutes(routes){
  const actual=map.clientWidth/atlasData.width;
  viewport.scrollTo({left:map.offsetLeft+(left+right)/2*actual-viewport.clientWidth/2,top:map.offsetTop+(top+bottom)/2*actual-viewport.clientHeight/2});
 }
+function routeEdgeInCurrentCell(e){return available(e.pathway)&&(!e.cells||e.cells.includes(state.cell))&&(state.cell!=='Skeletal Muscle Cell'||e.reaction!=='ketone');}
 function submitRouteQuery(value,target=''){
  const result=document.getElementById('route-results');result.replaceChildren();result.hidden=false;
  clearRouteResults();
@@ -57,7 +58,7 @@ function submitRouteQuery(value,target=''){
  function showRoutes(a,b){
   if(a.kind!=='metabolite'||b.kind!=='metabolite'){result.append(courseNode('p','两个端点请填写底物或产物。查询酶详情时，只输入一个酶名。'));return;}
   if(a.id===b.id){result.append(courseNode('p','起点与终点相同，请选择两个不同物质。'));return;}
-  const {routes,truncated}=findRoutes(a.id,b.id,routeEdges.filter(e=>available(e.pathway)));
+  const {routes,truncated}=findRoutes(a.id,b.id,routeEdges.filter(routeEdgeInCurrentCell));
   result.append(courseNode('strong',a.name+' → '+b.name));
   result.append(courseNode('p',state.cell+' · 已收录的有向反应连接；不重复经过同一物质。共 '+routes.length+' 条'+(truncated?'（达到搜索上限，结果不完整）':'')+'。'));
   if(!routes.length){result.append(courseNode('p',truncated?'搜索达到上限，尚未找到结果，请缩小起点和终点范围。':'当前细胞的已收录反应中未找到连接，不代表生物学上不存在。'));return;}
@@ -69,7 +70,7 @@ function submitRouteQuery(value,target=''){
    section.append(courseNode('p',[a.name,...route.map(e=>e.to)].join(' → ')));
    section.append(courseButton('在图中显示此路径',()=>highlightRoutes([route])));
    for(const edge of route){const reaction=courseReactions.find(r=>r.id===edge.reaction);section.append(courseButton(reaction.name+(reaction.summary?'（多步）':''),()=>showCourseReaction(reaction.id)));}
-   const undrawn=[...new Set(route.filter(e=>!courseReactions.find(r=>r.id===e.reaction).objects.length).map(e=>courseReactions.find(r=>r.id===e.reaction).name))];
+   const undrawn=[...new Set(route.filter(e=>!(typeof activeReactionObjects==='function'?activeReactionObjects(courseReactions.find(r=>r.id===e.reaction)):courseReactions.find(r=>r.id===e.reaction).objects).length).map(e=>courseReactions.find(r=>r.id===e.reaction).name))];
    if(undrawn.length)section.append(courseNode('p','总图尚未绘制：'+undrawn.join('、')));
    result.append(section);
   }

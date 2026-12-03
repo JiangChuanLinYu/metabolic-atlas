@@ -1,8 +1,8 @@
-param([Parameter(Mandatory=$true)][string]$Source)
+param([Parameter(Mandatory=$true)][string]$Source,[string]$AssetFolder='atlas')
 $ErrorActionPreference='Stop'
 Add-Type -AssemblyName System.IO.Compression.FileSystem
 Add-Type -AssemblyName System.Drawing
-$target=Join-Path (Split-Path $PSScriptRoot -Parent) 'dist/assets/atlas'
+$target=Join-Path (Split-Path $PSScriptRoot -Parent) "dist/assets/$AssetFolder"
 $zip=[IO.Compression.ZipFile]::OpenRead($Source)
 function Read-ZipText($name){$r=[IO.StreamReader]::new($zip.GetEntry($name).Open());try{$r.ReadToEnd()}finally{$r.Dispose()}}
 try {

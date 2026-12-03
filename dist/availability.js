@@ -6,6 +6,11 @@ function isPathwayAvailable(path, group, cell) {
   const oxygenicMicrobes = ['Cyanobacterium', 'Algal Cell', 'Red Algal Cell'];
   const phototrophs = [...oxygenicMicrobes, 'Purple Photosynthetic Bacterium', 'Green Sulfur Bacterium'];
   switch (path) {
+    case 'Creatine Phosphate System':
+    case 'Malonyl-CoA Regulation':
+      return group==='Animal' && cell==='Skeletal Muscle Cell';
+    case 'Urea Cycle':
+      return group==='Animal' && cell==='Hepatocyte';
     case 'Thermogenesis':
       return group==='Animal' && cell==='Brown Adipocyte';
     case 'Aromatic Amino Acid Biosynthesis':

@@ -1,9 +1,11 @@
 // Explicit object IDs from the supplied PPT. No spatial/keyword auto-classification.
 const fs = require('node:fs');
 const crypto = require('node:crypto');
-const dir = 'dist/assets/atlas/';
+const muscle=process.argv.includes('--muscle');
+const folder=muscle?'muscle':'atlas';
+const dir = 'dist/assets/'+folder+'/';
 const data = JSON.parse(fs.readFileSync(dir+'objects.json','utf8').replace(/^\uFEFF/,''));
-const mapping=JSON.parse(fs.readFileSync('scripts/atlas-memberships.json','utf8'));
+const mapping=JSON.parse(fs.readFileSync(muscle?'scripts/muscle-memberships.json':'scripts/atlas-memberships.json','utf8'));
 const backgroundSource=data.objects.find(o=>o.id===mapping.backgroundId);
 const backgroundBounds=Object.fromEntries(['x','y','width','height'].map(key=>[key,backgroundSource[key]]));
 for(const o of data.objects){
@@ -22,7 +24,7 @@ for(const o of data.objects){
   o.x+=(o.width-width)/2;o.y+=(o.height-height)/2;o.width=width;o.height=height;
  }else if(translate){o.x=-Number(translate[1])*.75;o.y=-Number(translate[2])*.75;o.width=Number(size[1])*.75;o.height=Number(size[2])*.75;}
  o.background=o.id===mapping.backgroundId;
- o.decorative=o.id===266;
+ o.decorative=muscle?false:o.id===266;
  o.referenceLink=mapping.referenceLinks?.[o.id]||null;
  // Office wraps this raster background in enormous clip rectangles and nested
  // transforms. Render the embedded original directly to avoid SVG clipping
@@ -34,7 +36,7 @@ for(const o of data.objects){
   assetBytes=Buffer.from(embedded[2],'base64');
   const filename='cell-background.'+(embedded[1]==='jpeg'?'jpg':'png');
   fs.writeFileSync(dir+filename,assetBytes);
-  o.asset='assets/atlas/'+filename;
+  o.asset='assets/'+folder+'/'+filename;
   // Source metadata is read afresh on every build, before SVG bounds conversion.
   Object.assign(o,backgroundBounds);
  }
@@ -51,6 +53,8 @@ data.coverage={
  'Glucose–Alanine Cycle':'Partial: alanine branch only, not the complete interorgan cycle.'
 };
 data.source=mapping.source;
+data.referenceAsset='assets/'+folder+'/reference.png';
+if(muscle){data.coverage={};for(const o of data.objects){o.sourceId=o.id;o.id+=10000;}data.bindings=mapping.bindings;data.availablePathways=mapping.availablePathways;}
 data.referenceVersion=crypto.createHash('sha256').update(fs.readFileSync(dir+'reference.png')).digest('hex').slice(0,12);
-fs.writeFileSync('dist/atlas-data.js','const atlasData = '+JSON.stringify(data)+';\n');
+fs.writeFileSync(muscle?'dist/muscle-data.js':'dist/atlas-data.js',(muscle?'const muscleAtlasData = ':'let atlasData = ')+JSON.stringify(data)+';\n');
 console.log(`Mapped ${data.objects.length} source objects`);

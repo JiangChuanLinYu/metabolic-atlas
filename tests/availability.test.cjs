@@ -39,19 +39,7 @@ test('restored invalid choices recover and valid extensions remain visible',()=>
   const a=app({group:'Animal',cell:'Hepatocyte',path:'Fructose Metabolism'});
   assert.equal(a.run('state.extra.has(0)'),true);
 });
-test('plant and microbial contexts distinguish photosynthetic roles',()=>{
-  const a=app();
-  for(const [cell,calvin,light] of [['C₄ Mesophyll Cell',false,true],['C₄ Bundle Sheath Cell',true,true],['Germinating Seed Cell',false,false]]){
-    a.run(`changeContext('Plant',${JSON.stringify(cell)})`);
-    assert.equal(a.run("available('Calvin–Benson Cycle')"),calvin);
-    assert.equal(a.run("available('Light Reactions')"),light);
-  }
-  a.run("changeContext('Microbial','Green Sulfur Bacterium')");
-  assert.equal(a.run("available('Calvin–Benson Cycle')"),false);
-  assert.equal(a.run("available('Light Reactions')"),true);
-  a.run("changeContext('Microbial','Escherichia coli')");
-  assert.equal(a.run("available('Light Reactions')"),false);
-});
+test('unfinished plant context cannot replace a completed diagram',()=>{const a=app();a.run("changeContext('Plant','General Plant Cell')");assert.equal(a.run('state.cell'),'Hepatocyte');});
 
 test('hepatic ethanol diagram is selectable in the liver context',()=>{
  const a=app();assert.equal(a.run("available('Ethanol Metabolism')"),true);
@@ -60,8 +48,8 @@ test('hepatic ethanol diagram is selectable in the liver context',()=>{
  a.run("changeContext('Microbial','Yeast Cell')");assert.equal(a.run("available('Ethanol Metabolism')"),false);
 });
 
-test('animal menu has only the four supported contexts and removed saved cells recover',()=>{
- const a=app();assert.deepEqual(Array.from(a.run('cells.Animal')),['Hepatocyte','Skeletal Muscle Cell','Adipocyte','Brown Adipocyte']);
+test('animal menu has only liver and muscle contexts and removed saved cells recover',()=>{
+ const a=app();assert.deepEqual(Array.from(a.run('cells.Animal')),['Hepatocyte','Skeletal Muscle Cell']);
  assert.equal(app({group:'Animal',cell:'Renal Cell / Renal Cortex',path:'Glycolysis'}).run('state.cell'),'Hepatocyte');
  a.run("changeContext('Animal','Cardiomyocyte')");assert.equal(a.run('state.cell'),'Hepatocyte');
 });

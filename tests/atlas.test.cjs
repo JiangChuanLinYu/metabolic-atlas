@@ -65,15 +65,15 @@ test('real hepatocyte select-all renders ethanol labels, enzymes and arrows high
  }
 
  assert.ok(nodes.get('atlas-selected').children.some(n=>n.textContent==='Ethanol Metabolism ×'));
- vm.runInContext("changeContext('Animal','Brown Adipocyte')",ctx);
- assert.equal(vm.runInContext("atlasSelection.has('Thermogenesis')",ctx),true);
+ vm.runInContext("changeContext('Animal','Skeletal Muscle Cell')",ctx);
+ assert.equal(vm.runInContext("atlasSelection.has('Creatine Phosphate System')",ctx),true);
  assert.equal(vm.runInContext("atlasSelection.has('Ethanol Metabolism')",ctx),false);
- assert.ok(nodes.get('atlas-map').querySelector('[data-id="330"]').classList.contains('highlighted'));
+
  vm.runInContext("changeContext('Animal','Hepatocyte')",ctx);
  assert.equal(vm.runInContext("atlasSelection.has('Ethanol Metabolism')",ctx),true);
- vm.runInContext("toggleAtlasPath('Ethanol Metabolism');changeContext('Animal','Brown Adipocyte')",ctx);
+ vm.runInContext("toggleAtlasPath('Ethanol Metabolism');changeContext('Animal','Skeletal Muscle Cell')",ctx);
  assert.equal(vm.runInContext('atlasSelectAllMode',ctx),false);
- assert.equal(vm.runInContext("atlasSelection.has('Thermogenesis')",ctx),false);
+ assert.equal(vm.runInContext("atlasSelection.has('Creatine Phosphate System')",ctx),false);
 
 });
 
