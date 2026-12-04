@@ -8,6 +8,7 @@ function isPathwayAvailable(path, group, cell) {
   switch (path) {
     case 'Creatine Phosphate System':
     case 'Malonyl-CoA Regulation':
+    case 'Acetate Metabolism':
       return group==='Animal' && cell==='Skeletal Muscle Cell';
     case 'Urea Cycle':
       return group==='Animal' && cell==='Hepatocyte';

@@ -383,7 +383,7 @@
       "Creatine Phosphate System"
     ],
     "124": [
-      "Gluconeogenesis"
+      "Anaplerotic Reactions"
     ],
     "125": [
       "Ketone Body Metabolism"
@@ -441,7 +441,7 @@
       "Nitrogen Transport"
     ],
     "148": [
-      "Gluconeogenesis"
+      "Glycolysis"
     ],
     "149": [
       "Nitrogen Transport"
@@ -459,7 +459,7 @@
       "Nitrogen Transport"
     ],
     "154": [
-      "Gluconeogenesis"
+      "Glycolysis"
     ],
     "155": [
       "Nitrogen Transport"
@@ -516,7 +516,7 @@
       "Amino Acid Catabolism"
     ],
     "172": [
-      "Gluconeogenesis"
+      "Glycolysis"
     ],
     "173": [
       "Glucose–Alanine Cycle",
@@ -669,30 +669,24 @@
       "NADH Shuttles"
     ],
     "221": [
-      "Gluconeogenesis",
       "Anaplerotic Reactions"
     ],
     "222": [
-      "Gluconeogenesis",
       "Anaplerotic Reactions"
     ],
     "223": [
-      "Gluconeogenesis",
       "Anaplerotic Reactions"
     ],
     "224": [
-      "Gluconeogenesis",
       "Anaplerotic Reactions"
     ],
     "225": [
       "NADH Shuttles"
     ],
     "226": [
-      "Gluconeogenesis",
       "Anaplerotic Reactions"
     ],
     "227": [
-      "Gluconeogenesis",
       "Anaplerotic Reactions"
     ],
     "229": [
@@ -731,13 +725,13 @@
       "NADH Shuttles"
     ],
     "242": [
-      "Fatty Acid Biosynthesis"
+      "Anaplerotic Reactions"
     ],
     "244": [
-      "Fatty Acid Biosynthesis"
+      "Anaplerotic Reactions"
     ],
     "245": [
-      "Fatty Acid Biosynthesis"
+      "Anaplerotic Reactions"
     ],
     "246": [
       "Triacylglycerol Metabolism",
@@ -968,7 +962,7 @@
       "Cholesterol Metabolism"
     ],
     "333": [
-      "Fructose Metabolism"
+      "Glycolysis"
     ],
     "334": [
       "Cholesterol Metabolism"
@@ -986,10 +980,10 @@
       "Cholesterol Metabolism"
     ],
     "344": [
-      "Fructose Metabolism"
+      "Glycolysis"
     ],
     "346": [
-      "Fructose Metabolism"
+      "Glycolysis"
     ],
     "347": [
       "Creatine Phosphate System"
@@ -1084,10 +1078,10 @@
       "Creatine Phosphate System"
     ],
     "384": [
-      "Fatty Acid Biosynthesis"
+      "Oxidative Phosphorylation"
     ],
     "385": [
-      "Fatty Acid Biosynthesis"
+      "Oxidative Phosphorylation"
     ],
     "386": [
       "Triacylglycerol Metabolism",
@@ -1142,7 +1136,7 @@
       "Glycolysis"
     ],
     "408": [
-      "Fatty Acid Biosynthesis"
+      "Anaplerotic Reactions"
     ],
     "410": [
       "NADH Shuttles"
@@ -1160,31 +1154,39 @@
       "Deoxyribonucleotide Biosynthesis"
     ],
     "421": [
-      "Fatty Acid Biosynthesis"
+      "Cholesterol Metabolism",
+      "Malonyl-CoA Regulation"
     ],
     "422": [
-      "Fatty Acid Biosynthesis"
+      "Cholesterol Metabolism",
+      "Malonyl-CoA Regulation"
     ],
     "423": [
-      "Fatty Acid Biosynthesis"
+      "Cholesterol Metabolism",
+      "Malonyl-CoA Regulation"
     ],
     "425": [
-      "Fatty Acid Biosynthesis"
+      "Cholesterol Metabolism",
+      "Malonyl-CoA Regulation"
     ],
     "426": [
-      "Fatty Acid Biosynthesis"
+      "Cholesterol Metabolism",
+      "Malonyl-CoA Regulation"
     ],
     "428": [
-      "Fatty Acid Biosynthesis"
+      "Cholesterol Metabolism",
+      "Malonyl-CoA Regulation"
     ],
     "429": [
-      "Fatty Acid Biosynthesis"
+      "Cholesterol Metabolism",
+      "Malonyl-CoA Regulation"
     ],
     "430": [
       "Cholesterol Metabolism"
     ],
     "431": [
-      "Fatty Acid Biosynthesis"
+      "Cholesterol Metabolism",
+      "Malonyl-CoA Regulation"
     ],
     "433": [
       "Cholesterol Metabolism"
@@ -2200,37 +2202,37 @@
       "Fatty Acid β-Oxidation"
     ],
     "829": [
-      "Ketone Body Formation"
+      "Cholesterol Metabolism"
     ],
     "830": [
-      "Ketone Body Formation"
+      "Cholesterol Metabolism"
     ],
     "831": [
-      "Ketone Body Formation"
+      "Cholesterol Metabolism"
     ],
     "834": [
-      "Ketone Body Formation"
+      "Cholesterol Metabolism"
     ],
     "835": [
-      "Ketone Body Formation"
+      "Cholesterol Metabolism"
     ],
     "836": [
-      "Ketone Body Formation"
+      "Cholesterol Metabolism"
     ],
     "837": [
-      "Ketone Body Formation"
+      "Cholesterol Metabolism"
     ],
     "839": [
-      "Ketone Body Formation"
+      "Cholesterol Metabolism"
     ],
     "840": [
-      "Ketone Body Formation"
+      "Cholesterol Metabolism"
     ],
     "844": [
       "Fatty Acid β-Oxidation"
     ],
     "862": [
-      "Ketone Body Formation"
+      "Glycolysis"
     ],
     "863": [
       "Purine Biosynthesis"
@@ -2251,43 +2253,43 @@
       "Purine Biosynthesis"
     ],
     "887": [
-      "Ethanol Metabolism"
+      "Acetate Metabolism"
     ],
     "888": [
-      "Ethanol Metabolism"
+      "Acetate Metabolism"
     ],
     "889": [
-      "Ethanol Metabolism"
+      "Acetate Metabolism"
     ],
     "891": [
-      "Ethanol Metabolism"
+      "Acetate Metabolism"
     ],
     "892": [
-      "Ethanol Metabolism"
+      "Acetate Metabolism"
     ],
     "893": [
-      "Ethanol Metabolism"
+      "Acetate Metabolism"
     ],
     "894": [
       "Purine Biosynthesis"
     ],
     "895": [
-      "Ethanol Metabolism"
+      "Acetate Metabolism"
     ],
     "896": [
-      "Ethanol Metabolism"
+      "Acetate Metabolism"
     ],
     "898": [
-      "Ethanol Metabolism"
+      "Acetate Metabolism"
     ],
     "899": [
-      "Ethanol Metabolism"
+      "Acetate Metabolism"
     ],
     "900": [
-      "Ethanol Metabolism"
+      "Acetate Metabolism"
     ],
     "901": [
-      "Ethanol Metabolism"
+      "Acetate Metabolism"
     ],
     "904": [
       "Glycogen Metabolism"
@@ -2595,7 +2597,8 @@
       ],
       "ldh": [
         867,
-        864
+        864,
+        862
       ],
       "pk": [
         572,
@@ -2642,7 +2645,8 @@
       ],
       "tpi": [
         546,
-        545
+        545,
+        333
       ],
       "fbp": [
         540,
@@ -2650,12 +2654,11 @@
         539
       ],
       "ald": [
-        547
-      ],
-      "f1ald": [
+        547,
         344,
         346
       ],
+      "f1ald": [],
       "mannose-hk": [
         374,
         367,
@@ -2675,11 +2678,7 @@
         531,
         532
       ],
-      "glut2": [
-        148,
-        154,
-        172
-      ],
+      "glut2": [],
       "pfk": [
         537,
         534
@@ -2798,14 +2797,7 @@
         617,
         621
       ],
-      "ketone": [
-        831,
-        829,
-        836,
-        839,
-        834,
-        835
-      ],
+      "ketone": [],
       "aco": [
         624,
         630,
@@ -2923,11 +2915,11 @@
       ],
       "ant": [
         306,
-        315
+        315,
+        385,
+        384
       ],
       "acc": [
-        385,
-        384,
         260,
         266,
         267,
@@ -2952,7 +2944,13 @@
         472,
         473,
         470,
-        41
+        41,
+        829,
+        831,
+        834,
+        835,
+        836,
+        839
       ],
       "hmg": [
         478,
@@ -3095,7 +3093,10 @@
         9
       ],
       "glut4": [
-        180
+        180,
+        148,
+        154,
+        172
       ],
       "glutathione-reductase": [
         55,
@@ -3593,6 +3594,8 @@
     "Cori Cycle",
     "Glucose–Alanine Cycle",
     "Creatine Phosphate System",
-    "Malonyl-CoA Regulation"
+    "Malonyl-CoA Regulation",
+    "Acetate Metabolism",
+    "Anaplerotic Reactions"
   ]
 }

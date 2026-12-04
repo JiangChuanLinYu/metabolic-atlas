@@ -28,3 +28,16 @@ test('muscle queries include ketone utilization and creatine but exclude hepatic
  assert.equal(run("routeEdges.filter(routeEdgeInCurrentCell).some(e=>e.reaction==='ketone')"),false);
  run('atlasData=muscleAtlasData');const ids=run("routeObjectIds(findRoutes('Phosphocreatine','Creatine',routeEdges.filter(routeEdgeInCurrentCell)).routes)");assert.ok(ids.length);assert.ok(ids.every(id=>id>=10000));
 });
+
+test('select-all covers corrected muscle objects and leaves only explicitly excluded branches gray',()=>{
+ const data=run('muscleAtlasData');
+ const excluded=new Set(['Gluconeogenesis','Aromatic Amino Acid Biosynthesis']);
+ for(const o of data.objects){if(o.background||o.referenceLink)continue;
+  assert.ok(o.pathways.some(p=>data.availablePathways.includes(p))||o.pathways.every(p=>excluded.has(p)), 'unreachable muscle object '+o.sourceId);
+ }
+ for(const id of [148,154,172,333,344,346,862,385,384,425,431,839,896,893,226]){
+  const o=data.objects.find(o=>o.sourceId===id);assert.ok(o.pathways.some(p=>run('available('+JSON.stringify(p)+')')),String(id));
+ }
+ for(const [id,reaction] of [[148,'glut4'],[344,'ald'],[385,'ant'],[839,'chol-start']])assert.equal(run('courseReactions.find(r=>r.objects.includes('+ (id+10000) +')).id'),reaction);
+ assert.ok(run("findRoutes('Acetate','Acetyl-CoA',routeEdges.filter(routeEdgeInCurrentCell)).routes.length"));
+});

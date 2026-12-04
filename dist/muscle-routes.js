@@ -1,4 +1,6 @@
 const muscleRouteRows=[
+ ['aldh','Acetaldehyde','Acetate','Acetate Metabolism'],
+ ['acss','Acetate','Acetyl-CoA','Acetate Metabolism'],
  ['muscle-bdh','D-β-Hydroxybutyrate','Acetoacetate','Ketone Body Metabolism',true],
  ['muscle-scot','Acetoacetate','Acetoacetyl-CoA','Ketone Body Metabolism'],
  ['muscle-thiolase','Acetoacetyl-CoA','Acetyl-CoA','Ketone Body Metabolism'],
