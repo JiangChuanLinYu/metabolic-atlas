@@ -46,7 +46,8 @@
     ],
     "14": [
       "Glycolysis",
-      "Glycogen Metabolism"
+      "Glycogen Metabolism",
+      "Galactose Metabolism"
     ],
     "15": [
       "Oxidative Phosphorylation"
@@ -101,7 +102,8 @@
     ],
     "32": [
       "Glycolysis",
-      "Glycogen Metabolism"
+      "Glycogen Metabolism",
+      "Galactose Metabolism"
     ],
     "33": [
       "Cholesterol Metabolism"
@@ -814,19 +816,24 @@
     ],
     "275": [],
     "278": [
-      "Glycogen Metabolism"
+      "Glycogen Metabolism",
+      "Galactose Metabolism"
     ],
     "279": [
-      "Glycogen Metabolism"
+      "Glycogen Metabolism",
+      "Galactose Metabolism"
     ],
     "280": [
-      "Glycogen Metabolism"
+      "Glycogen Metabolism",
+      "Galactose Metabolism"
     ],
     "281": [
-      "Glycogen Metabolism"
+      "Glycogen Metabolism",
+      "Galactose Metabolism"
     ],
     "282": [
-      "Glycogen Metabolism"
+      "Glycogen Metabolism",
+      "Galactose Metabolism"
     ],
     "283": [
       "Glycogen Metabolism"
@@ -962,7 +969,9 @@
       "Cholesterol Metabolism"
     ],
     "333": [
-      "Glycolysis"
+      "Glycolysis",
+      "Mannose Metabolism",
+      "Galactose Metabolism"
     ],
     "334": [
       "Cholesterol Metabolism"
@@ -980,10 +989,14 @@
       "Cholesterol Metabolism"
     ],
     "344": [
-      "Glycolysis"
+      "Glycolysis",
+      "Mannose Metabolism",
+      "Galactose Metabolism"
     ],
     "346": [
-      "Glycolysis"
+      "Glycolysis",
+      "Mannose Metabolism",
+      "Galactose Metabolism"
     ],
     "347": [
       "Creatine Phosphate System"
@@ -1045,7 +1058,8 @@
       "Mannose Metabolism"
     ],
     "370": [
-      "Mannose Metabolism"
+      "Glycogen Metabolism",
+      "Galactose Metabolism"
     ],
     "371": [
       "Mannose Metabolism"
@@ -1378,35 +1392,50 @@
       "Glycolysis",
       "Gluconeogenesis",
       "Pentose Phosphate Pathway",
-      "Glycogen Metabolism"
+      "Glycogen Metabolism",
+      "Galactose Metabolism"
     ],
     "530": [
       "Glycolysis",
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism"
     ],
     "531": [
       "Glycolysis",
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Galactose Metabolism"
     ],
     "532": [
       "Glycolysis",
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Galactose Metabolism"
     ],
     "533": [
       "Glycolysis",
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism"
     ],
     "534": [
-      "Glycolysis"
+      "Glycolysis",
+      "Mannose Metabolism",
+      "Galactose Metabolism"
     ],
     "535": [
-      "Glycolysis"
+      "Glycolysis",
+      "Mannose Metabolism",
+      "Galactose Metabolism"
     ],
     "536": [
-      "Glycolysis"
+      "Glycolysis",
+      "Mannose Metabolism",
+      "Galactose Metabolism"
     ],
     "537": [
-      "Glycolysis"
+      "Glycolysis",
+      "Mannose Metabolism",
+      "Galactose Metabolism"
     ],
     "538": [
       "Gluconeogenesis"
@@ -1426,132 +1455,196 @@
     ],
     "543": [
       "Glycolysis",
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism"
     ],
     "544": [
       "Glycolysis",
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism"
     ],
     "545": [
       "Glycolysis",
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism"
     ],
     "546": [
       "Glycolysis",
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism"
     ],
     "547": [
       "Glycolysis",
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism"
     ],
     "548": [
       "Glycolysis",
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism"
     ],
     "549": [
       "Glycolysis",
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism"
     ],
     "550": [
       "Glycolysis",
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism"
     ],
     "551": [
       "Amino Acid Biosynthesis"
     ],
     "552": [
       "Glycolysis",
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism"
     ],
     "553": [
       "Glycolysis",
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism"
     ],
     "554": [
       "Glycolysis",
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism"
     ],
     "555": [
       "Glycolysis",
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism"
     ],
     "556": [
       "Glycolysis",
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism"
     ],
     "557": [
       "Glycolysis",
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism"
     ],
     "558": [
       "Glycolysis",
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism"
     ],
     "559": [
       "Glycolysis",
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism"
     ],
     "560": [
       "Glycolysis",
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism"
     ],
     "561": [
       "Glycolysis",
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism"
     ],
     "562": [
       "Glycolysis",
-      "Glycogen Metabolism"
+      "Glycogen Metabolism",
+      "Mannose Metabolism",
+      "Galactose Metabolism"
     ],
     "563": [
       "Glycolysis",
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism"
     ],
     "564": [
       "Glycolysis",
-      "Glycogen Metabolism"
+      "Glycogen Metabolism",
+      "Mannose Metabolism",
+      "Galactose Metabolism"
     ],
     "565": [
       "Glycolysis",
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism"
     ],
     "566": [
       "Glycolysis",
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism"
     ],
     "567": [
       "Glycolysis",
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism"
     ],
     "568": [
       "Glycolysis",
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism"
     ],
     "569": [
       "Glycolysis",
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism"
     ],
     "570": [
-      "Glycolysis"
+      "Glycolysis",
+      "Mannose Metabolism",
+      "Galactose Metabolism"
     ],
     "571": [
       "Glycolysis",
       "Gluconeogenesis",
       "Pyruvate Oxidation",
       "Cori Cycle",
-      "Glucose–Alanine Cycle"
+      "Glucose–Alanine Cycle",
+      "Mannose Metabolism",
+      "Galactose Metabolism"
     ],
     "572": [
-      "Glycolysis"
+      "Glycolysis",
+      "Mannose Metabolism",
+      "Galactose Metabolism"
     ],
     "573": [
-      "Glycolysis"
+      "Glycolysis",
+      "Mannose Metabolism",
+      "Galactose Metabolism"
     ],
     "574": [
-      "Glycolysis"
+      "Glycolysis",
+      "Mannose Metabolism",
+      "Galactose Metabolism"
     ],
     "575": [
-      "Glycolysis"
+      "Glycolysis",
+      "Mannose Metabolism",
+      "Galactose Metabolism"
     ],
     "576": [
       "Triacylglycerol Metabolism"
@@ -1644,7 +1737,9 @@
     ],
     "607": [
       "Glycolysis",
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism"
     ],
     "608": [
       "Citric Acid Cycle",
@@ -1897,7 +1992,8 @@
       "Pentose Phosphate Pathway"
     ],
     "698": [
-      "Glycogen Metabolism"
+      "Glycogen Metabolism",
+      "Galactose Metabolism"
     ],
     "702": [
       "Glycogen Metabolism"
@@ -2662,12 +2758,11 @@
       "mannose-hk": [
         374,
         367,
-        369,
-        370
+        371
       ],
       "mpi": [
         376,
-        371
+        369
       ],
       "hk": [
         528,
@@ -2695,7 +2790,8 @@
       ],
       "udpg": [
         281,
-        278
+        278,
+        370
       ],
       "debranch": [
         904
