@@ -1789,7 +1789,8 @@
       "Citric Acid Cycle"
     ],
     "618": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Oxidative Phosphorylation"
     ],
     "619": [
       "Citric Acid Cycle"
@@ -1903,7 +1904,8 @@
       "Citric Acid Cycle"
     ],
     "659": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Oxidative Phosphorylation"
     ],
     "660": [
       "Citric Acid Cycle",
@@ -2156,16 +2158,19 @@
       "Purine Biosynthesis"
     ],
     "760": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Oxidative Phosphorylation"
     ],
     "761": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Oxidative Phosphorylation"
     ],
     "762": [
       "Fatty Acid β-Oxidation"
     ],
     "763": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Oxidative Phosphorylation"
     ],
     "764": [
       "Purine Biosynthesis"
@@ -3706,5 +3711,10 @@
     "Malonyl-CoA Regulation",
     "Acetate Metabolism",
     "Anaplerotic Reactions"
-  ]
+  ],
+  "referenceHighlightPathways": {
+    "217": [
+      "Oxidative Phosphorylation"
+    ]
+  }
 }

@@ -620,16 +620,20 @@
       "Light Reactions"
     ],
     "200": [
-      "NADH Shuttles"
+      "NADH Shuttles",
+      "Oxidative Phosphorylation"
     ],
     "201": [
-      "NADH Shuttles"
+      "NADH Shuttles",
+      "Oxidative Phosphorylation"
     ],
     "202": [
-      "NADH Shuttles"
+      "NADH Shuttles",
+      "Oxidative Phosphorylation"
     ],
     "203": [
-      "NADH Shuttles"
+      "NADH Shuttles",
+      "Oxidative Phosphorylation"
     ],
     "204": [
       "Pyrimidine Degradation"
@@ -1390,7 +1394,8 @@
       "Aromatic Amino Acid Biosynthesis"
     ],
     "618": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Oxidative Phosphorylation"
     ],
     "872": [
       "Fermentation",
@@ -3478,10 +3483,12 @@
       "Citric Acid Cycle"
     ],
     "50658": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Oxidative Phosphorylation"
     ],
     "50659": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Oxidative Phosphorylation"
     ],
     "50660": [
       "Citric Acid Cycle",
