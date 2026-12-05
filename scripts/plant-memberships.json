@@ -644,7 +644,8 @@
       "Fatty Acid Biosynthesis"
     ],
     "208": [
-      "NADH Shuttles"
+      "NADH Shuttles",
+      "Oxidative Phosphorylation"
     ],
     "209": [
       "NADH Shuttles"
@@ -3483,7 +3484,8 @@
       "Citric Acid Cycle"
     ],
     "50660": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Oxidative Phosphorylation"
     ],
     "50662": [
       "Citric Acid Cycle"

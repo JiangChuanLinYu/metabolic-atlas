@@ -1258,10 +1258,12 @@
       "Fatty Acid Biosynthesis"
     ],
     "384": [
-      "Fatty Acid Biosynthesis"
+      "Fatty Acid Biosynthesis",
+      "Oxidative Phosphorylation"
     ],
     "385": [
-      "Fatty Acid Biosynthesis"
+      "Fatty Acid Biosynthesis",
+      "Oxidative Phosphorylation"
     ],
     "386": [
       "Fatty Acid Biosynthesis"
@@ -1351,7 +1353,8 @@
       "Fatty Acid Biosynthesis"
     ],
     "415": [
-      "Fatty Acid Biosynthesis"
+      "Fatty Acid Biosynthesis",
+      "Oxidative Phosphorylation"
     ],
     "416": [],
     "417": [],
@@ -2223,7 +2226,8 @@
       "Citric Acid Cycle"
     ],
     "660": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Oxidative Phosphorylation"
     ],
     "661": [
       "Amino Acid Biosynthesis"
@@ -2551,7 +2555,8 @@
       "Purine Biosynthesis"
     ],
     "765": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Oxidative Phosphorylation"
     ],
     "766": [
       "Purine Biosynthesis"
