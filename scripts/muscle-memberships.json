@@ -1364,7 +1364,9 @@
       "Aromatic Amino Acid Biosynthesis"
     ],
     "520": [
-      "Glycolysis"
+      "Glycolysis",
+      "Mannose Metabolism",
+      "Galactose Metabolism"
     ],
     "522": [
       "Glycolysis",

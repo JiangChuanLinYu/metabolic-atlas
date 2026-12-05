@@ -1655,7 +1655,9 @@
       "Aromatic Amino Acid Biosynthesis"
     ],
     "520": [
-      "Glycolysis"
+      "Glycolysis",
+      "Mannose Metabolism",
+      "Galactose Metabolism"
     ],
     "521": [
       "Gluconeogenesis"
@@ -2997,7 +2999,7 @@
       "Purine Biosynthesis"
     ],
     "914": [
-      "Purine Biosynthesis"
+      "Galactose Metabolism"
     ],
     "915": [
       "Deoxyribonucleotide Biosynthesis"

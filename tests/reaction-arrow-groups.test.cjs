@@ -36,3 +36,12 @@ test('hepatic blood glucose follows its GLUT2 diagram rather than glycolysis',()
  assert.ok(!get(521).pathways.includes('Glycolysis'));
  assert.ok(get(522).pathways.includes('Glycolysis'));
 });
+test('galactose entry arrows include PFK and exclude an unrelated purine binding',()=>{
+ for(const name of ['atlasData','muscleAtlasData']){
+  const a=vm.runInContext(name,c),get=id=>a.objects.find(o=>(o.sourceId??o.id)===id);
+  assert.deepEqual(Array.from(get(520).pathways),Array.from(get(537).pathways));
+ }
+ const a=vm.runInContext('atlasData',c),o=a.objects.find(o=>o.id===914);
+ assert.deepEqual(Array.from(o.pathways),['Galactose Metabolism']);
+ assert.equal(vm.runInContext('courseReactions',c).some(r=>r.objects.includes(914)),false);
+});
