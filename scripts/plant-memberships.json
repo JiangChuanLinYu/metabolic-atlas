@@ -1272,7 +1272,9 @@
       "Oxidative Phosphorylation"
     ],
     "399": [
-      "Pyruvate Oxidation"
+      "Pyruvate Oxidation",
+      "Anaplerotic Reactions",
+      "Gluconeogenesis"
     ],
     "400": [
       "Anaplerotic Reactions"
@@ -3264,23 +3266,33 @@
       "Glycerophospholipid Biosynthesis"
     ],
     "50589": [
-      "Pyruvate Oxidation"
+      "Pyruvate Oxidation",
+      "Anaplerotic Reactions",
+      "Gluconeogenesis"
     ],
     "50590": [
-      "Pyruvate Oxidation"
+      "Pyruvate Oxidation",
+      "Anaplerotic Reactions",
+      "Gluconeogenesis"
     ],
     "50591": [
-      "Pyruvate Oxidation"
+      "Pyruvate Oxidation",
+      "Anaplerotic Reactions",
+      "Gluconeogenesis"
     ],
     "50592": [
       "Pyruvate Oxidation",
       "Gluconeogenesis"
     ],
     "50593": [
-      "Pyruvate Oxidation"
+      "Pyruvate Oxidation",
+      "Anaplerotic Reactions",
+      "Gluconeogenesis"
     ],
     "50594": [
-      "Pyruvate Oxidation"
+      "Pyruvate Oxidation",
+      "Anaplerotic Reactions",
+      "Gluconeogenesis"
     ],
     "50595": [
       "Pyruvate Oxidation"

@@ -27,6 +27,7 @@ for(const o of data.objects){
  o.background=o.id===mapping.backgroundId||mapping.backgroundIds?.includes(o.id);
  o.decorative=plant||muscle?false:o.id===266;
  o.referenceLink=mapping.referenceLinks?.[o.id]||null;
+ o.referenceHighlightPathways=o.referenceLink?(mapping.referenceHighlightPathways?.[o.id]||[]):[];
  // Office wraps this raster background in enormous clip rectangles and nested
  // transforms. Render the embedded original directly to avoid SVG clipping
  // differences between browsers and zoom levels; retain the source bounds.

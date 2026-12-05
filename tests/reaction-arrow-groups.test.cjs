@@ -14,3 +14,19 @@ test('aldolase arrows are included in gluconeogenesis, not the fructose-specific
  const a=vm.runInContext('atlasData',c);for(const id of [344,346,347]){const o=a.objects.find(o=>o.id===id);assert.ok(o.pathways.includes('Gluconeogenesis'));assert.ok(!o.pathways.includes('Fructose Metabolism'));}
  for(const id of [343,348,349]){const o=a.objects.find(o=>o.id===id);assert.ok(o.pathways.includes('Fructose Metabolism'));assert.ok(!o.pathways.includes('Gluconeogenesis'));}
 });
+test('MPC transport highlights for its entry pathways without selecting PDH',()=>{
+ for(const [cell,id,pdh]of [['atlas',591,595],['muscle',591,606],['plant',50591,50595]]){
+  const a=vm.runInContext(cell==='atlas'?'atlasData':cell+'AtlasData',c);
+  const get=id=>a.objects.find(o=>(o.sourceId??o.id)===id);
+  assert.ok(get(id).pathways.includes('Anaplerotic Reactions'));
+  if(cell!=='muscle')assert.ok(get(id).pathways.includes('Gluconeogenesis'));
+  assert.ok(!get(pdh).pathways.includes('Gluconeogenesis'));
+ }
+});
+test('PEP connector highlights as visual context and remains outside reaction bindings',()=>{
+ const a=vm.runInContext('atlasData',c),o=a.objects.find(o=>o.id===255);
+ assert.ok(o.referenceLink);
+ assert.deepEqual(Array.from(o.pathways),[]);
+ assert.deepEqual(Array.from(o.referenceHighlightPathways),['Gluconeogenesis']);
+ assert.equal(vm.runInContext('courseReactions',c).some(r=>r.objects.includes(255)),false);
+});

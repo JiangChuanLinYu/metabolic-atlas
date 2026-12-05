@@ -1976,26 +1976,38 @@
       "Triacylglycerol Metabolism"
     ],
     "588": [
-      "Pyruvate Oxidation"
+      "Pyruvate Oxidation",
+      "Anaplerotic Reactions",
+      "Gluconeogenesis"
     ],
     "589": [
-      "Pyruvate Oxidation"
+      "Pyruvate Oxidation",
+      "Anaplerotic Reactions",
+      "Gluconeogenesis"
     ],
     "590": [
-      "Pyruvate Oxidation"
+      "Pyruvate Oxidation",
+      "Anaplerotic Reactions",
+      "Gluconeogenesis"
     ],
     "591": [
-      "Pyruvate Oxidation"
+      "Pyruvate Oxidation",
+      "Anaplerotic Reactions",
+      "Gluconeogenesis"
     ],
     "592": [
       "Pyruvate Oxidation",
       "Gluconeogenesis"
     ],
     "593": [
-      "Pyruvate Oxidation"
+      "Pyruvate Oxidation",
+      "Anaplerotic Reactions",
+      "Gluconeogenesis"
     ],
     "594": [
-      "Pyruvate Oxidation"
+      "Pyruvate Oxidation",
+      "Anaplerotic Reactions",
+      "Gluconeogenesis"
     ],
     "595": [
       "Pyruvate Oxidation"
@@ -3453,5 +3465,10 @@
     "465": "Acetyl-CoA",
     "721": "Glycerol",
     "1065": "Glutamate"
+  },
+  "referenceHighlightPathways": {
+    "255": [
+      "Gluconeogenesis"
+    ]
   }
 }
