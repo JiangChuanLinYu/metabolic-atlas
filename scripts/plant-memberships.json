@@ -1104,18 +1104,27 @@
     ],
     "344": [
       "Glycolysis",
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism",
+      "Fructose Metabolism"
     ],
     "345": [
       "Deoxyribonucleotide Biosynthesis"
     ],
     "346": [
       "Glycolysis",
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism",
+      "Fructose Metabolism"
     ],
     "347": [
       "Glycolysis",
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism",
+      "Fructose Metabolism"
     ],
     "348": [
       "Deoxyribonucleotide Biosynthesis"
@@ -3478,7 +3487,8 @@
       "Gluconeogenesis"
     ],
     "50667": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Gluconeogenesis"
     ],
     "50668": [
       "Citric Acid Cycle"
@@ -4148,7 +4158,8 @@
         12089
       ],
       "plant-plastid-pgm": [
-        12092
+        12092,
+        12091
       ],
       "plant-agpase": [
         12094,
@@ -4178,8 +4189,7 @@
         12214
       ],
       "plant-sucrose-pgm": [
-        12248,
-        12091
+        12248
       ],
       "plant-sucrose-udpg": [
         12250
@@ -4475,7 +4485,8 @@
         210058
       ],
       "plant-ndpk": [
-        210060
+        210060,
+        210059
       ],
       "plant-dut": [
         210062
@@ -4487,10 +4498,7 @@
         330
       ],
       "plant-dtdpk": [
-        210074,
-        210043,
-        210059,
-        357
+        210074
       ],
       "plant-nsh": [
         210084,
@@ -4543,7 +4551,10 @@
         50546
       ],
       "plant-shared-ald": [
-        50547
+        50547,
+        344,
+        346,
+        347
       ],
       "plant-shared-gapdh": [
         50548,
@@ -4591,7 +4602,8 @@
         50633,
         50634,
         50636,
-        50637
+        50637,
+        50668
       ],
       "plant-shared-akg": [
         50638,
@@ -4619,7 +4631,6 @@
       ],
       "plant-shared-mdh": [
         50667,
-        50668,
         50670
       ],
       "plant-shared-g6pd": [
@@ -4837,6 +4848,9 @@
       ],
       "plant-gpd1": [
         50583
+      ],
+      "plant-udp-kinase": [
+        210043
       ]
     },
     "molecules": {

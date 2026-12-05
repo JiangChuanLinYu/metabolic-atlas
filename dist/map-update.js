@@ -155,3 +155,9 @@ for(const m of Object.values(courseMetabolites))m.ids=m.ids.filter(id=>!referenc
 // Shape 828 belongs to the methylmalonyl-CoA -> succinyl-CoA branch,
 // not the nearby ketone-body synthesis branch.
 courseReactions.find(r=>r.id==='ketone').objects=courseReactions.find(r=>r.id==='ketone').objects.filter(id=>id!==828);
+
+// Reviewed against the current source artwork: source IDs are not enzyme IDs.
+for(const [id,target] of [[344,'ald'],[346,'ald'],[347,'ald'],[333,'tpi'],[668,'idh'],[181,'fas'],[693,'aa-glu-family']]){
+ for(const r of courseReactions)r.objects=r.objects.filter(x=>x!==id);
+ if(target)courseReactions.find(r=>r.id===target).objects.push(id);
+}

@@ -4,7 +4,6 @@
   "objectCount": 815,
   "memberships": {
     "2": [
-      "Glycolysis",
       "Glycogen Metabolism"
     ],
     "3": [
@@ -16,8 +15,7 @@
       "Triacylglycerol Metabolism"
     ],
     "6": [
-      "Glycolysis",
-      "Glycogen Metabolism"
+      "Cori Cycle"
     ],
     "7": [
       "Lipoprotein Transport",
@@ -45,7 +43,6 @@
       "Triacylglycerol Metabolism"
     ],
     "14": [
-      "Glycolysis",
       "Glycogen Metabolism",
       "Galactose Metabolism"
     ],
@@ -101,7 +98,6 @@
       "Oxidative Phosphorylation"
     ],
     "32": [
-      "Glycolysis",
       "Glycogen Metabolism",
       "Galactose Metabolism"
     ],
@@ -121,7 +117,8 @@
       "Cholesterol Metabolism"
     ],
     "38": [
-      "Cholesterol Metabolism"
+      "Cholesterol Metabolism",
+      "Malonyl-CoA Regulation"
     ],
     "39": [
       "Citric Acid Cycle"
@@ -970,6 +967,7 @@
     ],
     "333": [
       "Glycolysis",
+      "Gluconeogenesis",
       "Mannose Metabolism",
       "Galactose Metabolism"
     ],
@@ -990,11 +988,13 @@
     ],
     "344": [
       "Glycolysis",
+      "Gluconeogenesis",
       "Mannose Metabolism",
       "Galactose Metabolism"
     ],
     "346": [
       "Glycolysis",
+      "Gluconeogenesis",
       "Mannose Metabolism",
       "Galactose Metabolism"
     ],
@@ -1566,7 +1566,7 @@
     ],
     "562": [
       "Glycolysis",
-      "Glycogen Metabolism",
+      "Gluconeogenesis",
       "Mannose Metabolism",
       "Galactose Metabolism"
     ],
@@ -1578,7 +1578,7 @@
     ],
     "564": [
       "Glycolysis",
-      "Glycogen Metabolism",
+      "Gluconeogenesis",
       "Mannose Metabolism",
       "Galactose Metabolism"
     ],
@@ -1907,7 +1907,8 @@
       "Gluconeogenesis"
     ],
     "667": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Gluconeogenesis"
     ],
     "668": [
       "Citric Acid Cycle"
@@ -2328,7 +2329,7 @@
       "Fatty Acid β-Oxidation"
     ],
     "862": [
-      "Glycolysis"
+      "Cori Cycle"
     ],
     "863": [
       "Purine Biosynthesis"
@@ -2906,10 +2907,10 @@
         634,
         633,
         636,
-        637
+        637,
+        668
       ],
       "mdh": [
-        668,
         667,
         670
       ],

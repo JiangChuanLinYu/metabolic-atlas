@@ -402,7 +402,8 @@
     "pathway": "Starch & Sucrose Metabolism",
     "reversible": true,
     "objects": [
-      1012092
+      1012092,
+      1012091
     ],
     "regulation": [],
     "cells": [
@@ -592,8 +593,7 @@
     "pathway": "Starch & Sucrose Metabolism",
     "reversible": true,
     "objects": [
-      1012248,
-      1012091
+      1012248
     ],
     "regulation": [],
     "cells": [
@@ -2614,7 +2614,8 @@
     "pathway": "Deoxyribonucleotide Biosynthesis",
     "reversible": false,
     "objects": [
-      1210060
+      1210060,
+      1210059
     ],
     "regulation": [],
     "cells": [
@@ -2706,10 +2707,7 @@
     "pathway": "Deoxyribonucleotide Biosynthesis",
     "reversible": false,
     "objects": [
-      1210074,
-      1210043,
-      1210059,
-      1000357
+      1210074
     ],
     "regulation": [],
     "cells": [
@@ -3015,7 +3013,10 @@
       19
     ],
     "objects": [
-      1050547
+      1050547,
+      1000344,
+      1000346,
+      1000347
     ],
     "regulation": [],
     "cells": [
@@ -3244,7 +3245,8 @@
       1050633,
       1050634,
       1050636,
-      1050637
+      1050637,
+      1050668
     ],
     "regulation": [],
     "cells": [
@@ -3374,7 +3376,6 @@
     ],
     "objects": [
       1050667,
-      1050668,
       1050670
     ],
     "regulation": [],
@@ -4862,6 +4863,31 @@
     "pathway": "Triacylglycerol Metabolism",
     "objects": [
       1050583
+    ],
+    "regulation": [],
+    "cells": [
+      "C₃ Photosynthetic Cell"
+    ]
+  },
+  {
+    "sourceId": 210043,
+    "id": "plant-udp-kinase",
+    "name": "NDP kinase",
+    "equation": "UDP + ATP ⇌ UTP + ADP",
+    "metabolites": [
+      "UDP",
+      "UTP",
+      "ATP",
+      "ADP"
+    ],
+    "source": [
+      "Atlas",
+      1
+    ],
+    "pathway": "Pyrimidine Biosynthesis",
+    "reversible": true,
+    "objects": [
+      1210043
     ],
     "regulation": [],
     "cells": [

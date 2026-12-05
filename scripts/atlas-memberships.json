@@ -181,7 +181,7 @@
       "Urea Cycle"
     ],
     "50": [
-      "Fatty Acid Biosynthesis"
+      "Gluconeogenesis"
     ],
     "51": [
       "Urea Cycle"
@@ -418,7 +418,8 @@
     ],
     "119": [
       "Urea Cycle",
-      "NADH Shuttles"
+      "NADH Shuttles",
+      "Amino Acid Catabolism"
     ],
     "120": [
       "Gluconeogenesis"
@@ -436,6 +437,7 @@
       "Urea Cycle"
     ],
     "125": [
+      "Urea Cycle",
       "NADH Shuttles",
       "Amino Acid Catabolism"
     ],
@@ -446,6 +448,7 @@
       "Gluconeogenesis"
     ],
     "128": [
+      "Urea Cycle",
       "NADH Shuttles",
       "Amino Acid Catabolism"
     ],
@@ -501,6 +504,7 @@
       "Gluconeogenesis"
     ],
     "145": [
+      "Urea Cycle",
       "NADH Shuttles",
       "Amino Acid Catabolism"
     ],
@@ -907,12 +911,8 @@
     "272": [
       "Fatty Acid Biosynthesis"
     ],
-    "273": [
-      "Glycogen Metabolism"
-    ],
-    "274": [
-      "Glycogen Metabolism"
-    ],
+    "273": [],
+    "274": [],
     "275": [],
     "276": [
       "Fatty Acid Biosynthesis"
@@ -1091,7 +1091,10 @@
       "Ethanol Metabolism"
     ],
     "333": [
-      "Fructose Metabolism"
+      "Glycolysis",
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism"
     ],
     "334": [
       "Fructose Metabolism"
@@ -1124,16 +1127,25 @@
       "Fructose Metabolism"
     ],
     "344": [
-      "Fructose Metabolism"
+      "Glycolysis",
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism"
     ],
     "345": [
       "Fatty Acid Biosynthesis"
     ],
     "346": [
-      "Fructose Metabolism"
+      "Glycolysis",
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism"
     ],
     "347": [
-      "Fructose Metabolism"
+      "Glycolysis",
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism"
     ],
     "348": [
       "Fructose Metabolism"
@@ -2218,7 +2230,8 @@
       "Gluconeogenesis"
     ],
     "667": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Gluconeogenesis"
     ],
     "668": [
       "Citric Acid Cycle"
@@ -3430,6 +3443,8 @@
     "130": "Oxaloacetate / Aspartate schematic connection",
     "217": "Ubiquinol",
     "255": "Phosphoenolpyruvate",
+    "273": "Oxaloacetate (continuation of repeated-metabolite connector 275)",
+    "274": "Oxaloacetate (continuation of repeated-metabolite connector 275)",
     "275": "Oxaloacetate",
     "416": "Malate",
     "417": "Malate",

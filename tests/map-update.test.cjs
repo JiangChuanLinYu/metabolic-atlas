@@ -34,7 +34,7 @@ test('imported SVG pictures keep their current PowerPoint positions',()=>{
 });
 
 test('schematic connectors never acquire pathway or reaction meaning',()=>{
- const links=run('atlasData.objects.filter(o=>o.referenceLink)');assert.equal(links.length,13);
+ const links=run('atlasData.objects.filter(o=>o.referenceLink)');assert.equal(links.length,15);
  for(const o of links){assert.equal(o.pathways.length,0);assert.equal(run(`courseReactions.some(r=>r.objects.includes(${o.id}))`),false);assert.equal(run(`Object.values(courseMetabolites).some(m=>m.ids.includes(${o.id}))`),false);}
  assert.equal(run('atlasData.objects.find(o=>o.id===721).referenceLink'),'Glycerol');
  assert.equal(run("courseReactions.find(r=>r.id==='ketone').objects.includes(828)"),false);

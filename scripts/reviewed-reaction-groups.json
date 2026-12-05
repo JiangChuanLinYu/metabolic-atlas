@@ -1,0 +1,215 @@
+{
+  "atlas": [
+    {
+      "name": "Aldolase reversible reaction",
+      "ids": [
+        344,
+        346,
+        347,
+        547
+      ],
+      "pathways": [
+        "Glycolysis",
+        "Gluconeogenesis",
+        "Mannose Metabolism",
+        "Galactose Metabolism"
+      ]
+    },
+    {
+      "name": "Triose phosphate isomerase",
+      "ids": [
+        333,
+        545,
+        546
+      ],
+      "pathways": [
+        "Glycolysis",
+        "Gluconeogenesis",
+        "Mannose Metabolism",
+        "Galactose Metabolism"
+      ]
+    },
+    {
+      "name": "G6P transporter",
+      "ids": [
+        50,
+        57,
+        76,
+        87
+      ],
+      "pathways": [
+        "Gluconeogenesis"
+      ]
+    },
+    {
+      "name": "Malate dehydrogenase",
+      "ids": [
+        667,
+        670,
+        666
+      ],
+      "pathways": [
+        "Citric Acid Cycle",
+        "Gluconeogenesis"
+      ]
+    },
+    {
+      "name": "Aspartate glutamate carrier",
+      "ids": [
+        119,
+        125,
+        128,
+        145
+      ],
+      "pathways": [
+        "Urea Cycle",
+        "NADH Shuttles",
+        "Amino Acid Catabolism"
+      ]
+    }
+  ],
+  "muscle": [
+    {
+      "name": "Aldolase reversible reaction",
+      "ids": [
+        344,
+        346,
+        547
+      ],
+      "pathways": [
+        "Glycolysis",
+        "Gluconeogenesis",
+        "Mannose Metabolism",
+        "Galactose Metabolism"
+      ]
+    },
+    {
+      "name": "Triose phosphate isomerase",
+      "ids": [
+        333,
+        545,
+        546
+      ],
+      "pathways": [
+        "Glycolysis",
+        "Gluconeogenesis",
+        "Mannose Metabolism",
+        "Galactose Metabolism"
+      ]
+    },
+    {
+      "name": "Phosphoglycerate kinase",
+      "ids": [
+        558,
+        561,
+        562
+      ],
+      "pathways": [
+        "Glycolysis",
+        "Gluconeogenesis",
+        "Mannose Metabolism",
+        "Galactose Metabolism"
+      ]
+    },
+    {
+      "name": "Phosphoglycerate mutase",
+      "ids": [
+        564,
+        565
+      ],
+      "pathways": [
+        "Glycolysis",
+        "Gluconeogenesis",
+        "Mannose Metabolism",
+        "Galactose Metabolism"
+      ]
+    },
+    {
+      "name": "Lactate dehydrogenase",
+      "ids": [
+        6,
+        862,
+        864,
+        867
+      ],
+      "pathways": [
+        "Cori Cycle"
+      ]
+    },
+    {
+      "name": "ATP citrate lyase",
+      "ids": [
+        38,
+        426,
+        428,
+        429
+      ],
+      "pathways": [
+        "Cholesterol Metabolism",
+        "Malonyl-CoA Regulation"
+      ]
+    },
+    {
+      "name": "Malate dehydrogenase",
+      "ids": [
+        667,
+        670,
+        666
+      ],
+      "pathways": [
+        "Citric Acid Cycle",
+        "Gluconeogenesis"
+      ]
+    },
+    {
+      "name": "Glycogen to glucose 1-phosphate",
+      "ids": [
+        2
+      ],
+      "pathways": [
+        "Glycogen Metabolism"
+      ]
+    },
+    {
+      "name": "Glucose phosphate interconversion",
+      "ids": [
+        14,
+        32
+      ],
+      "pathways": [
+        "Glycogen Metabolism",
+        "Galactose Metabolism"
+      ]
+    }
+  ],
+  "plant": [
+    {
+      "name": "Cytosolic aldolase reversible reaction",
+      "ids": [
+        344,
+        346,
+        347,
+        50547
+      ],
+      "pathways": [
+        "Glycolysis",
+        "Gluconeogenesis",
+        "Mannose Metabolism",
+        "Galactose Metabolism",
+        "Fructose Metabolism"
+      ]
+    },
+    {
+      "name": "Mitochondrial malate dehydrogenase",
+      "ids": [
+        50667,
+        50670,
+        50666
+      ],
+      "pathways": [
+        "Citric Acid Cycle",
+        "Gluconeogenesis"
+      ]
+    }
+  ]
+}

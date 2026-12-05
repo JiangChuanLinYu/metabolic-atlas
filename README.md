@@ -85,7 +85,7 @@ git push origin main
 
 发布范围仅为 `dist`；本地临时文件 `tmp` 不进入仓库。未来添加网页文件时请使用相对资源路径，以兼容 `/metabolic-atlas/` 子路径。
 
-Diagram semantics: 13 reviewed repeated-metabolite or cross-region schematic links are recorded separately in `scripts/atlas-memberships.json` (`referenceLinks`). They retain their source positions as muted visual references, have no pathway membership, and are excluded from reaction/molecule bindings and pointer interaction. Source shape 828 is the methylmalonyl-CoA to succinyl-CoA arrow, not ketogenesis. These classifications must be re-reviewed when source shape IDs change.
+Diagram semantics: 15 reviewed repeated-metabolite or cross-region schematic links are recorded separately in `scripts/atlas-memberships.json` (`referenceLinks`). They retain their source positions as muted visual references, have no pathway membership, and are excluded from reaction/molecule bindings and pointer interaction. Source shape 828 is the methylmalonyl-CoA to succinyl-CoA arrow, not ketogenesis. These classifications must be re-reviewed when source shape IDs change.
 
 ## Muscle diagram
 
@@ -102,3 +102,5 @@ Plant Cell uses the supplied `plant cell--last version.pptx` with 1,263 independ
 Rebuild with `node scripts/build-atlas.cjs --plant`, `node scripts/build-plant-course.cjs`, and `node scripts/version-assets.cjs`, then run `node --test tests/*.test.cjs`. The build preserves original background pixels and source crop rectangles from `scripts/plant-backgrounds.json`, avoiding Office SVG clipping. New small-molecule structure images and PubChem references are recorded in `scripts/plant-structures.json`.
 
 This source contains five WPS arc connectors represented as connector objects rather than ordinary arc shapes. For PowerPoint export, only the temporary copy was normalized to ordinary shape containers; arc geometry, coordinates and arrow styles were preserved. The original user file was not modified. Future re-exports must preserve these shape IDs and review connector semantics against the new drawing.
+
+Arrow consistency: `scripts/reviewed-reaction-groups.json` records reviewed occurrences (rather than globally merging every instance of an enzyme). Tests require each listed label/arrow group to share its pathway memberships; separate compartments and repeated-metabolite connectors remain separate.
