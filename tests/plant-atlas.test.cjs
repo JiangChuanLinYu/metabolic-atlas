@@ -3,7 +3,7 @@ const c=vm.createContext({});for(const f of ['atlas-data','muscle-data','plant-d
 vm.runInContext("const state={group:'Plant',cell:'C₃ Photosynthetic Cell'};function available(p){return plantAtlasData.availablePathways.includes(p)&&isPathwayAvailable(p,state.group,state.cell)}",c);
 vm.runInContext(fs.readFileSync('dist/route-search.js','utf8').replace(/initRouteSearch\(\);\s*$/,''),c);const run=s=>vm.runInContext(s,c);
 test('plant layers are complete, independently namespaced and reachable by select-all',()=>{
- const a=run('plantAtlasData');assert.equal(a.objects.length,1264);assert.equal(new Set(a.objects.map(o=>o.id)).size,1264);
+ const a=run('plantAtlasData');assert.equal(a.objects.length,1259);assert.equal(new Set(a.objects.map(o=>o.id)).size,1259);
  for(const o of a.objects){assert.equal(o.id,o.sourceId+1000000);assert.ok(fs.existsSync('dist/'+o.asset));for(const k of ['x','y','width','height'])assert.ok(Number.isFinite(o[k]));if(!o.background&&!o.referenceLink)assert.ok(o.pathways.some(p=>run('available('+JSON.stringify(p)+')')),String(o.sourceId));}
  for(const p of ['Light Reactions','Calvin–Benson Cycle','Photorespiration','Nitrogen Assimilation','Glyoxylate Cycle'])assert.ok(a.availablePathways.includes(p));
  for(const p of ['Urea Cycle','Ketone Body Metabolism','Cori Cycle','Cholesterol Metabolism'])assert.ok(!a.availablePathways.includes(p));
@@ -30,11 +30,12 @@ test('PEPC search connects plant PEP to oxaloacetate and lights both labels and 
  assert.equal(routes.length,1);
  run('atlasData=plantAtlasData');
  const highlighted=run('routeObjectIds')(routes);
- for(const id of [1050566,1000276,1099003]){
+ for(const id of [1050566,1000276,1000277,1000278,1000283,1000274,1000061,1000073]){
   assert.ok(highlighted.includes(id));
   assert.ok(run('atlasData').objects.find(o=>o.id===id).pathways.includes('Anaplerotic Reactions'));
  }
  assert.equal(run("resolveQuery('PEPC')[0].id"),'plant-pepc');
+ assert.equal(run("routeEdges.filter(routeEdgeInCurrentCell).some(e=>e.reaction==='plant-shared-pepck'||e.reaction==='plant-shared-me'&&e.from==='Pyruvate')"),false);
 });
 
 test('plant cell background preserves cropped source pixels without Office clip paths',()=>{

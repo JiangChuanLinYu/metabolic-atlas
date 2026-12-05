@@ -33,7 +33,7 @@ for(const r of plantCourseRecords){
    }
   }
  }else if(r.pathway&&!r.transport&&!r.proposed&&r.metabolites.length>1){
-  addPlantRoute(r.id,r.metabolites[0],r.metabolites[1],r.pathway,r.reversible);
+  addPlantRoute(r.id,r.metabolites[0],r.metabolites[1],r.pathway,r.reversible,r.routeCondition);
  }
  if(r.sharedId)enzymeAliases[r.id]=[...(enzymeAliases[r.sharedId]||[]),r.name];
 }
@@ -53,12 +53,17 @@ Object.assign(compoundAliases,{
 });
 Object.assign(enzymeAliases,{
  'plant-pepc':['PEPC'],
+ 'plant-shared-me':['ME'],
  'plant-rubisco-c':['Rubisco','RuBisCO','RBC'], 'plant-prk':['PRK'],
  'plant-nr':['NR','NIA'], 'plant-nir':['NiR'], 'plant-gs':['GS','GLN'],
  'plant-gogat':['GOGAT','Fd-GOGAT'],'plant-agpase':['AGPase','AGP'],
  'plant-sps':['SPS'],'plant-spp':['SPP'],'plant-icl':['ICL'], 'plant-ms':['MLS','MS'],
  'plant-psii':['PSII','PS2'],'plant-psi':['PSI','PS1'],'plant-fnr':['FNR'],
  'plant-pyd1-u':['PYD1'],'plant-pyd2-u':['PYD2'],'plant-pyd3-u':['PYD3']
+});
+Object.assign(routeMapObjects,{
+ 'plant-pepc':[1050566,1050608,1000061,1000073,1000271,1000272,1000274,1000276,1000277,1000278,1000279,1000281,1000283,1000310],
+ 'plant-shared-me':[1050571,1000287,1000303,1000304,1000305,1000306,1000307,1000308,1000309]
 });
 `);
 console.log('Built plant course and route data');

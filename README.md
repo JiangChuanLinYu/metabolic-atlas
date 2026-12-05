@@ -97,7 +97,7 @@ Muscle-specific records cover ketone utilization (Ch17 slide 53), glutamine synt
 
 ## Plant diagram
 
-Plant Cell uses the supplied `plant cell--last version.pptx` with 1,263 independent objects. Source IDs are offset by 1,000,000, and pathway memberships are maintained in `scripts/plant-memberships.json`. Plant reactions and their sources are maintained in `scripts/plant-course-records.json`; plant-specific reactions do not inherit mammalian hormonal regulation. Proposed reactions explicitly marked in the source are not used as established route-search edges.
+Plant Cell uses the supplied `plant cell--last version.pptx` with 1,259 independent objects. Source IDs are offset by 1,000,000, and pathway memberships are maintained in `scripts/plant-memberships.json`. Plant reactions and their sources are maintained in `scripts/plant-course-records.json`; plant-specific reactions do not inherit mammalian hormonal regulation. Proposed reactions explicitly marked in the source are not used as established route-search edges.
 
 Rebuild with `node scripts/build-atlas.cjs --plant`, `node scripts/build-plant-course.cjs`, and `node scripts/version-assets.cjs`, then run `node --test tests/*.test.cjs`. The build preserves original background pixels and source crop rectangles from `scripts/plant-backgrounds.json`, avoiding Office SVG clipping. New small-molecule structure images and PubChem references are recorded in `scripts/plant-structures.json`.
 

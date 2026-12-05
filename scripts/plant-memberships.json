@@ -210,6 +210,9 @@
     "60": [
       "Fatty Acid β-Oxidation"
     ],
+    "61": [
+      "Anaplerotic Reactions"
+    ],
     "62": [
       "Glyoxylate Cycle"
     ],
@@ -242,6 +245,9 @@
     ],
     "72": [
       "NADH Shuttles"
+    ],
+    "73": [
+      "Anaplerotic Reactions"
     ],
     "74": [
       "Pyrimidine Degradation"
@@ -857,15 +863,9 @@
       "Anaplerotic Reactions"
     ],
     "272": [
-      "Gluconeogenesis",
-      "Anaplerotic Reactions"
-    ],
-    "273": [
-      "Gluconeogenesis",
       "Anaplerotic Reactions"
     ],
     "274": [
-      "Gluconeogenesis",
       "Anaplerotic Reactions"
     ],
     "275": [
@@ -877,23 +877,15 @@
       "Anaplerotic Reactions"
     ],
     "277": [
-      "Gluconeogenesis",
       "Anaplerotic Reactions"
     ],
     "278": [
-      "Gluconeogenesis",
       "Anaplerotic Reactions"
     ],
     "279": [
-      "Gluconeogenesis",
-      "Anaplerotic Reactions"
-    ],
-    "280": [
-      "Gluconeogenesis",
       "Anaplerotic Reactions"
     ],
     "281": [
-      "Gluconeogenesis",
       "Anaplerotic Reactions"
     ],
     "282": [
@@ -901,15 +893,6 @@
       "Anaplerotic Reactions"
     ],
     "283": [
-      "Gluconeogenesis",
-      "Anaplerotic Reactions"
-    ],
-    "284": [
-      "Gluconeogenesis",
-      "Anaplerotic Reactions"
-    ],
-    "285": [
-      "Gluconeogenesis",
       "Anaplerotic Reactions"
     ],
     "286": [
@@ -999,15 +982,6 @@
       "Anaplerotic Reactions"
     ],
     "310": [
-      "Gluconeogenesis",
-      "Anaplerotic Reactions"
-    ],
-    "311": [
-      "Gluconeogenesis",
-      "Anaplerotic Reactions"
-    ],
-    "312": [
-      "Gluconeogenesis",
       "Anaplerotic Reactions"
     ],
     "313": [
@@ -3614,9 +3588,6 @@
       "Citric Acid Cycle",
       "Gluconeogenesis"
     ],
-    "99003": [
-      "Anaplerotic Reactions"
-    ],
     "99008": [
       "Purine Degradation"
     ],
@@ -5082,7 +5053,9 @@
         301,
         224062,
         12240,
-        12242
+        12242,
+        61,
+        272
       ],
       "NAD+": [
         50579,
@@ -5126,8 +5099,6 @@
         12368,
         12519,
         98001,
-        273,
-        281,
         307,
         210036
       ],
@@ -5424,14 +5395,8 @@
       "UDP-Galactose": [
         235
       ],
-      "GTP": [
-        272,
-        284
-      ],
-      "GDP": [
-        280,
-        311
-      ],
+      "GTP": [],
+      "GDP": [],
       "β-Ketoacyl-ACP": [
         97
       ],
@@ -5660,7 +5625,9 @@
         148
       ],
       "Bicarbonate": [
-        262
+        262,
+        73,
+        281
       ],
       "Biotin": [
         266
@@ -5920,18 +5887,5 @@
     "Fructose Metabolism",
     "Phytosterol Biosynthesis"
   ],
-  "addedObjects": [
-    {
-      "id": 99003,
-      "name": "PEP carboxylase",
-      "text": "",
-      "x": 1173,
-      "y": 2375,
-      "width": 263,
-      "height": 70,
-      "rotation": 0,
-      "type": 1,
-      "asset": "assets/plant/shape-99003.svg"
-    }
-  ]
+  "objectCount": 1259
 }

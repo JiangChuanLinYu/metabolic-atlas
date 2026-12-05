@@ -3583,11 +3583,11 @@
   {
     "id": "plant-shared-me",
     "name": "Malic enzyme",
-    "equation": "Malate + NADP⁺ ⇌ pyruvate + CO₂ + NADPH",
+    "equation": "Malate + NADP⁺ → pyruvate + CO₂ + NADPH",
     "metabolites": [
       "L-Malate",
-      "NADP+",
       "Pyruvate",
+      "NADP+",
       "CO2",
       "NADPH"
     ],
@@ -3606,7 +3606,8 @@
     "cells": [
       "C₃ Photosynthetic Cell"
     ],
-    "sharedId": "me"
+    "pathway": "Anaplerotic Reactions",
+    "reversible": false
   },
   {
     "id": "plant-shared-dhfr",
@@ -3653,37 +3654,6 @@
       "C₃ Photosynthetic Cell"
     ],
     "sharedId": "shmt"
-  },
-  {
-    "id": "plant-shared-pepck",
-    "name": "PEP carboxykinase",
-    "equation": "Oxaloacetate + GTP → phosphoenolpyruvate + GDP + CO₂",
-    "metabolites": [
-      "Oxaloacetate",
-      "GTP",
-      "Phosphoenolpyruvate",
-      "GDP",
-      "CO2"
-    ],
-    "source": [
-      "Ch20",
-      9
-    ],
-    "objects": [
-      1000274,
-      1000277,
-      1000278,
-      1000279,
-      1000283,
-      1000285,
-      1000310,
-      1000312
-    ],
-    "regulation": [],
-    "cells": [
-      "C₃ Photosynthetic Cell"
-    ],
-    "sharedId": "pepck"
   },
   {
     "id": "plant-shared-cyt-mdh",
@@ -4911,9 +4881,10 @@
     ]
   },
   {
-    "sourceId": 99003,
+    "sourceId": 278,
     "id": "plant-pepc",
     "name": "PEP carboxylase",
+    "routeCondition": "PPT 中的箭头指向 PEP。路径查询按 PEPC 的羧化方向显示，即 PEP → 草酰乙酸。",
     "equation": "Phosphoenolpyruvate + HCO₃⁻ → oxaloacetate + Pi",
     "metabolites": [
       "Phosphoenolpyruvate",
@@ -4928,7 +4899,12 @@
     "pathway": "Anaplerotic Reactions",
     "reversible": false,
     "objects": [
-      1099003
+      1000274,
+      1000277,
+      1000278,
+      1000279,
+      1000283,
+      1000310
     ],
     "cells": [
       "C₃ Photosynthetic Cell"
