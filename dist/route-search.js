@@ -22,6 +22,9 @@ function findRoutes(from,to,edges,limit=200,budget=100000){
 function routeObjectIds(routes){
  const ids=new Set();
  for(const edge of routes.flat()){
+  const sharedReaction=courseReactions.find(r=>r.id===edge.reaction)?.sharedId||edge.reaction;
+  const objects=routeMapObjects[sharedReaction];
+  if(objects){objects.forEach(id=>ids.add(id));continue;}
   courseReactions.find(r=>r.id===edge.reaction)?.objects.forEach(id=>ids.add(id));
   for(const name of [edge.from,edge.to])courseMetabolites[name]?.ids.forEach(id=>ids.add(id));
  }
@@ -69,7 +72,11 @@ function submitRouteQuery(value,target=''){
    const section=courseNode('details');section.append(courseNode('summary',(i+1)+'. '+route.length+' 条反应记录'));
    section.append(courseNode('p',[a.name,...route.map(e=>e.to)].join(' → ')));
    section.append(courseButton('在图中显示此路径',()=>highlightRoutes([route])));
-   for(const edge of route){const reaction=courseReactions.find(r=>r.id===edge.reaction);section.append(courseButton(reaction.name+(reaction.summary?'（多步）':''),()=>showCourseReaction(reaction.id)));}
+   for(const edge of route){
+    const reaction=courseReactions.find(r=>r.id===edge.reaction);
+    section.append(courseButton(reaction.name+(reaction.summary?'（多步）':''),()=>showCourseReaction(reaction.id)));
+    if(edge.condition)section.append(courseNode('p',edge.condition));
+   }
    const undrawn=[...new Set(route.filter(e=>!(typeof activeReactionObjects==='function'?activeReactionObjects(courseReactions.find(r=>r.id===e.reaction)):courseReactions.find(r=>r.id===e.reaction).objects).length).map(e=>courseReactions.find(r=>r.id===e.reaction).name))];
    if(undrawn.length)section.append(courseNode('p','总图尚未绘制：'+undrawn.join('、')));
    result.append(section);

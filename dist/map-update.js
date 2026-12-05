@@ -7,13 +7,15 @@ function bindCompound(name,ids,chapter,page){
  if(!courseMetabolites[name])courseMetabolite(name,[],chapter,page);
  courseMetabolites[name].ids=[...new Set([...courseMetabolites[name].ids,...ids])];
 }
-bindReaction('pc',[221,223,226,227]);bindReaction('acc',[382,384,385,386,387,388]);
+bindReaction('pc',[221,223,226,227,229]);bindReaction('acc',[382,384,385,386,387,388]);
+courseReactions.find(r=>r.id==='pc').metabolites.push('Bicarbonate');
+bindCompound('Bicarbonate',[222]);
 bindReaction('hmg',[478,480,482,486]);bindReaction('gly-synth',[283,284,285,287]);
 const glycogenSynthesis=courseReactions.find(r=>r.id==='gly-synth');glycogenSynthesis.equation='UDP-glucose + glycogen(n) → UDP + glycogen(n+1)';glycogenSynthesis.metabolites=['UDP-Glucose','Glycogen','UDP'];
-bindReaction('pfk2',[1050,1052,1053,1056]);bindReaction('ast',[130,131,132,138,139]);
+bindReaction('pfk2',[1050,1052,1053,1056]);bindReaction('ast',[130,131,132,138,139,265]);
 bindReaction('purines',[754,759,764,798,825]);bindReaction('amp-synth',[931,934,936]);bindReaction('impdh',[909,911,914,916]);bindReaction('atcase',[969,970,973]);bindReaction('rnr',[979,980,981,1022,1023,1024,1025,1027]);bindReaction('resp',[297,298,299,302,305]);
 const updatedReactionRows=[
- ['pepck','PEP carboxykinase','Oxaloacetate + GTP → phosphoenolpyruvate + GDP + CO₂',['Oxaloacetate','GTP','Phosphoenolpyruvate','GDP','CO2'],'Ch20',9,[234,236,240,257,258,259]],
+ ['pepck','PEP carboxykinase','Oxaloacetate + GTP ⇌ phosphoenolpyruvate + GDP + CO₂',['Oxaloacetate','GTP','Phosphoenolpyruvate','GDP','CO2'],'Ch20',9,[232,234,236,240,257,258,259,261,262,263,264]],
  ['g6pase','Glucose 6-phosphatase','Glucose 6-phosphate + H₂O → glucose + Pi',['Glucose 6-phosphate','Glucose','Pi'],'Ch20',13,[101,117,118]],
  ['udpg','UDP-glucose pyrophosphorylase','Glucose 1-phosphate + UTP ⇌ UDP-glucose + PPi',['Glucose 1-phosphate','UTP','UDP-Glucose','PPi'],'Ch20',38,[273,274,275,278,281,370]],
  ['debranch','Glycogen debranching enzyme','Glycogen branch → shorter glycogen + glucose',['Glycogen','Glucose'],'Ch14',49,[904]],
@@ -23,12 +25,12 @@ const updatedReactionRows=[
  ['mannose-hk','Hexokinase (mannose)','Mannose + ATP → mannose 6-phosphate + ADP',['Mannose','ATP','Mannose 6-phosphate','ADP'],'Ch14',45,[367,371,374]],
  ['mpi','Phosphomannose isomerase','Mannose 6-phosphate ⇌ fructose 6-phosphate',['Mannose','Mannose 6-phosphate','Fructose 6-phosphate'],'Ch14',45,[369,376]],
  ['complex1','NADH dehydrogenase (Complex I)','NADH + H⁺ + Q → NAD⁺ + QH₂; coupled proton translocation',['NADH','NAD+','Ubiquinone','Ubiquinol'],'Ch19-I',23,[184,185,188,189,194,197]],
- ['complex3','Cytochrome c reductase (Complex III)','QH₂ + oxidized cytochrome c → Q + reduced cytochrome c; proton translocation',['Ubiquinol','Ubiquinone','Oxidized cytochrome c','Reduced cytochrome c'],'Ch19-I',28,[249,250,251,252,265,268,269]],
+ ['complex3','Cytochrome c reductase (Complex III)','QH₂ + oxidized cytochrome c → Q + reduced cytochrome c; proton translocation',['Ubiquinol','Ubiquinone','Oxidized cytochrome c','Reduced cytochrome c'],'Ch19-I',28,[249,250,251,252,268,269]],
  ['complex4','Cytochrome c oxidase (Complex IV)','Reduced cytochrome c + O₂ → oxidized cytochrome c + H₂O; proton translocation',['Reduced cytochrome c','Oxidized cytochrome c','Oxygen','Water'],'Ch19-I',34,[288,289,292,294]],
  ['gpd2','Mitochondrial glycerol 3-phosphate dehydrogenase','Glycerol 3-phosphate + Q → DHAP + QH₂',['Glycerol 3-phosphate','Ubiquinone','Dihydroxyacetone phosphate','Ubiquinol'],'Ch19-I',79,[198,199,200,202,212,213]],
  ['ucp','Uncoupling protein 1','Proton return through UCP1 dissipates the gradient as heat',['Proton'],'Ch19-I',72,[324,325,328,330,743]],
  ['acl','ATP citrate lyase','Citrate + ATP + CoA-SH → acetyl-CoA + oxaloacetate + ADP + Pi',['Citrate','ATP','CoA-SH','Acetyl-CoA','Oxaloacetate','ADP','Pi'],'Ch21',30,[426,428,429,434]],
- ['me','Malic enzyme','Malate + NADP⁺ → pyruvate + CO₂ + NADPH',['L-Malate','NADP+','Pyruvate','CO2','NADPH'],'Ch21',30,[409,410,411,414]],
+ ['me','Malic enzyme','Malate + NADP⁺ ⇌ pyruvate + CO₂ + NADPH',['L-Malate','NADP+','Pyruvate','CO2','NADPH'],'Ch21',30,[410,411,412,413,414]],
  ['fas','Fatty acid synthase','Acetyl and malonyl units undergo repeated condensation, reduction, dehydration and reduction to form palmitate',['Acetyl-CoA','Malonyl-CoA','Malonyl-ACP','Acyl-KS','Ketoacyl-ACP','Hydroxyacyl-ACP','Enoyl-ACP','Acyl-ACP','Palmitate','NADPH','NADP+'],'Ch21',10,[190,218,219,228,235,243,246,247,248,270,272,276,291,300,338,375,392,394,397,398,401,402,403,405,407]],
  ['gpat','Glycerol phosphate acyltransferases','Glycerol 3-phosphate + 2 acyl-CoA → phosphatidate + 2 CoA-SH',['Glycerol 3-phosphate','Fatty acyl-CoA','Phosphatidate','CoA-SH'],'Ch21',39,[442,443,448]],
  ['pap','Phosphatidate phosphatase','Phosphatidate + H₂O → diacylglycerol + Pi',['Phosphatidate','Diacylglycerol','Pi'],'Ch21',39,[455,456,458]],

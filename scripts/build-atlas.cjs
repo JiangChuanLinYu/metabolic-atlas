@@ -7,6 +7,7 @@ const folder=plant?'plant':muscle?'muscle':'atlas';
 const dir = 'dist/assets/'+folder+'/';
 const data = JSON.parse(fs.readFileSync(dir+'objects.json','utf8').replace(/^\uFEFF/,''));
 const mapping=JSON.parse(fs.readFileSync('scripts/'+folder+'-memberships.json','utf8'));
+data.objects.push(...(mapping.addedObjects||[]));
 const backgroundSource=data.objects.find(o=>o.id===mapping.backgroundId);
 const backgroundBounds=Object.fromEntries(['x','y','width','height'].map(key=>[key,backgroundSource[key]]));
 for(const o of data.objects){

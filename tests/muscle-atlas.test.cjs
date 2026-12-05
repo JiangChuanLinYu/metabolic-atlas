@@ -5,7 +5,7 @@ vm.runInContext("const state={cell:'Skeletal Muscle Cell',group:'Animal'};functi
 vm.runInContext(fs.readFileSync('dist/route-search.js','utf8').replace(/initRouteSearch\(\);\s*$/,''),c);
 const run=s=>vm.runInContext(s,c);
 test('muscle diagram has independent IDs, complete assets and reviewed memberships',()=>{
- const data=run('muscleAtlasData');assert.equal(data.objects.length,815);
+ const data=run('muscleAtlasData');assert.equal(data.objects.length,816);
  for(const o of data.objects){assert.ok(o.id>=10000);assert.ok(fs.existsSync('dist/'+o.asset));assert.ok(o.background||o.referenceLink||o.pathways.length);for(const k of ['x','y','width','height'])assert.ok(Number.isFinite(o[k]));}
  assert.deepEqual(Array.from(data.objects.filter(o=>o.background).map(o=>o.sourceId)),[4]);
  assert.equal(data.objects.find(o=>o.sourceId===180).text,'GLUT4');

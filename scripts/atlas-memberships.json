@@ -785,7 +785,8 @@
       "Fatty Acid Biosynthesis"
     ],
     "229": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
     ],
     "230": [
       "Gluconeogenesis"
@@ -866,34 +867,44 @@
     ],
     "255": [],
     "256": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
     ],
     "257": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
     ],
     "258": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
     ],
     "259": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
     ],
     "260": [
       "Fatty Acid Biosynthesis"
     ],
     "261": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
     ],
     "262": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
     ],
     "263": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
     ],
     "264": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
     ],
     "265": [
-      "Oxidative Phosphorylation"
+      "Urea Cycle",
+      "NADH Shuttles",
+      "Amino Acid Catabolism"
     ],
     "266": [],
     "268": [
@@ -1331,25 +1342,31 @@
       "Fatty Acid Biosynthesis"
     ],
     "408": [
-      "Fatty Acid Biosynthesis"
+      "Fatty Acid Biosynthesis",
+      "Anaplerotic Reactions"
     ],
     "409": [
       "Fatty Acid Biosynthesis"
     ],
     "410": [
-      "Fatty Acid Biosynthesis"
+      "Fatty Acid Biosynthesis",
+      "Anaplerotic Reactions"
     ],
     "411": [
-      "Fatty Acid Biosynthesis"
+      "Fatty Acid Biosynthesis",
+      "Anaplerotic Reactions"
     ],
     "412": [
-      "Fatty Acid Biosynthesis"
+      "Fatty Acid Biosynthesis",
+      "Anaplerotic Reactions"
     ],
     "413": [
-      "Fatty Acid Biosynthesis"
+      "Fatty Acid Biosynthesis",
+      "Anaplerotic Reactions"
     ],
     "414": [
-      "Fatty Acid Biosynthesis"
+      "Fatty Acid Biosynthesis",
+      "Anaplerotic Reactions"
     ],
     "415": [
       "Fatty Acid Biosynthesis",
@@ -1890,7 +1907,8 @@
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism"
+      "Galactose Metabolism",
+      "Anaplerotic Reactions"
     ],
     "567": [
       "Glycolysis",
@@ -1922,7 +1940,8 @@
       "Cori Cycle",
       "Glucose–Alanine Cycle",
       "Mannose Metabolism",
-      "Galactose Metabolism"
+      "Galactose Metabolism",
+      "Anaplerotic Reactions"
     ],
     "572": [
       "Glycolysis",
@@ -2002,7 +2021,8 @@
     ],
     "592": [
       "Pyruvate Oxidation",
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
     ],
     "593": [
       "Pyruvate Oxidation",
@@ -2063,7 +2083,8 @@
     "608": [
       "Citric Acid Cycle",
       "Gluconeogenesis",
-      "NADH Shuttles"
+      "NADH Shuttles",
+      "Anaplerotic Reactions"
     ],
     "609": [
       "Citric Acid Cycle",

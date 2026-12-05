@@ -3173,7 +3173,8 @@
       "Gluconeogenesis",
       "Mannose Metabolism",
       "Galactose Metabolism",
-      "Fructose Metabolism"
+      "Fructose Metabolism",
+      "Anaplerotic Reactions"
     ],
     "50567": [
       "Glycolysis",
@@ -3208,7 +3209,8 @@
       "Pyruvate Oxidation",
       "Mannose Metabolism",
       "Galactose Metabolism",
-      "Fructose Metabolism"
+      "Fructose Metabolism",
+      "Anaplerotic Reactions"
     ],
     "50572": [
       "Glycolysis",
@@ -3288,7 +3290,8 @@
     ],
     "50592": [
       "Pyruvate Oxidation",
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
     ],
     "50593": [
       "Pyruvate Oxidation",
@@ -3338,7 +3341,8 @@
     "50608": [
       "Citric Acid Cycle",
       "Gluconeogenesis",
-      "NADH Shuttles"
+      "NADH Shuttles",
+      "Anaplerotic Reactions"
     ],
     "50609": [
       "Citric Acid Cycle",
@@ -3609,6 +3613,9 @@
     "99002": [
       "Citric Acid Cycle",
       "Gluconeogenesis"
+    ],
+    "99003": [
+      "Anaplerotic Reactions"
     ],
     "99008": [
       "Purine Degradation"
@@ -5912,5 +5919,19 @@
     "Mannose Metabolism",
     "Fructose Metabolism",
     "Phytosterol Biosynthesis"
+  ],
+  "addedObjects": [
+    {
+      "id": 99003,
+      "name": "PEP carboxylase",
+      "text": "",
+      "x": 1173,
+      "y": 2375,
+      "width": 263,
+      "height": 70,
+      "rotation": 0,
+      "type": 1,
+      "asset": "assets/plant/shape-99003.svg"
+    }
   ]
 }

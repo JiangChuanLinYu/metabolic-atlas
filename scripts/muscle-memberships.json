@@ -36,7 +36,8 @@
       "Triacylglycerol Metabolism"
     ],
     "12": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
     ],
     "13": [
       "Lipoprotein Transport",
@@ -68,7 +69,8 @@
       "Oxidative Phosphorylation"
     ],
     "22": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
     ],
     "23": [
       "Gluconeogenesis"
@@ -766,28 +768,35 @@
       "Amino Acid Catabolism"
     ],
     "257": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
     ],
     "258": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
     ],
     "259": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
     ],
     "260": [
       "Malonyl-CoA Regulation"
     ],
     "261": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
     ],
     "262": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
     ],
     "263": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
     ],
     "264": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
     ],
     "265": [
       "Malonyl-CoA Regulation"
@@ -1155,16 +1164,16 @@
       "Anaplerotic Reactions"
     ],
     "410": [
-      "NADH Shuttles"
+      "Anaplerotic Reactions"
     ],
     "411": [
-      "NADH Shuttles"
+      "Anaplerotic Reactions"
     ],
     "412": [
-      "NADH Shuttles"
+      "Anaplerotic Reactions"
     ],
     "413": [
-      "NADH Shuttles"
+      "Anaplerotic Reactions"
     ],
     "418": [
       "Deoxyribonucleotide Biosynthesis"
@@ -1596,7 +1605,8 @@
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism"
+      "Galactose Metabolism",
+      "Anaplerotic Reactions"
     ],
     "567": [
       "Glycolysis",
@@ -1628,7 +1638,8 @@
       "Cori Cycle",
       "Glucose–Alanine Cycle",
       "Mannose Metabolism",
-      "Galactose Metabolism"
+      "Galactose Metabolism",
+      "Anaplerotic Reactions"
     ],
     "572": [
       "Glycolysis",
@@ -1704,7 +1715,8 @@
     ],
     "592": [
       "Pyruvate Oxidation",
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
     ],
     "594": [
       "Pyruvate Oxidation",
@@ -1753,7 +1765,8 @@
     "608": [
       "Citric Acid Cycle",
       "Gluconeogenesis",
-      "NADH Shuttles"
+      "NADH Shuttles",
+      "Anaplerotic Reactions"
     ],
     "609": [
       "Citric Acid Cycle",
@@ -2684,6 +2697,9 @@
     "1056": [
       "Glycolysis",
       "Gluconeogenesis"
+    ],
+    "98001": [
+      "Anaplerotic Reactions"
     ]
   },
   "referenceLinks": {
@@ -2724,7 +2740,11 @@
         259,
         240,
         234,
-        236
+        236,
+        261,
+        262,
+        263,
+        264
       ],
       "pgk": [
         561,
@@ -2888,7 +2908,10 @@
         226,
         227,
         221,
-        223
+        223,
+        12,
+        22,
+        224
       ],
       "pdh": [
         606,
@@ -3188,7 +3211,10 @@
       ],
       "me": [
         410,
-        411
+        411,
+        412,
+        413,
+        98001
       ],
       "cyt-mdh": [
         350,
@@ -3629,7 +3655,8 @@
       ],
       "Bicarbonate": [
         56,
-        269
+        269,
+        222
       ],
       "Ammonium": [
         156
@@ -3720,5 +3747,19 @@
     "217": [
       "Oxidative Phosphorylation"
     ]
-  }
+  },
+  "addedObjects": [
+    {
+      "id": 98001,
+      "name": "Malic enzyme",
+      "text": "",
+      "x": 485,
+      "y": 885,
+      "width": 80,
+      "height": 14,
+      "rotation": 0,
+      "type": 1,
+      "asset": "assets/muscle/shape-98001.svg"
+    }
+  ]
 }

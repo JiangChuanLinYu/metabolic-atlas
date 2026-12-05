@@ -16,16 +16,21 @@ fs.writeFileSync('dist/plant-course.js','const plantCourseRecords = '+JSON.strin
 fs.writeFileSync('dist/plant-routes.js',`
 // Only reactions bound to the supplied plant diagram participate in this graph.
 const plantBaseEdges=[...routeEdges];
-function addPlantRoute(reaction,from,to,pathway,reversible=false){
+function addPlantRoute(reaction,from,to,pathway,reversible=false,condition){
  const start=routeEdges.length;routeStep(reaction,from,to,pathway,reversible);
- for(const e of routeEdges.slice(start))e.cells=['C₃ Photosynthetic Cell'];
+ for(const e of routeEdges.slice(start)){
+  e.cells=['C₃ Photosynthetic Cell'];
+  if(condition)e.condition=condition;
+ }
 }
 for(const r of plantCourseRecords){
  if(!r.objects.length)continue;
  if(r.sharedId){
   for(const edge of plantBaseEdges.filter(e=>e.reaction===r.sharedId)){
    const pathway=edge.pathway==='Glycogen Metabolism'?'Starch & Sucrose Metabolism':edge.pathway;
-   if(plantAtlasData.availablePathways.includes(pathway))addPlantRoute(r.id,edge.from,edge.to,pathway);
+   if((!edge.cells||edge.cells.includes('C₃ Photosynthetic Cell'))&&plantAtlasData.availablePathways.includes(pathway)){
+    addPlantRoute(r.id,edge.from,edge.to,pathway,false,edge.condition);
+   }
   }
  }else if(r.pathway&&!r.transport&&!r.proposed&&r.metabolites.length>1){
   addPlantRoute(r.id,r.metabolites[0],r.metabolites[1],r.pathway,r.reversible);
@@ -47,6 +52,7 @@ Object.assign(compoundAliases,{
  'Plastoquinone':['PQ'],'Plastoquinol':['PQH2']
 });
 Object.assign(enzymeAliases,{
+ 'plant-pepc':['PEPC'],
  'plant-rubisco-c':['Rubisco','RuBisCO','RBC'], 'plant-prk':['PRK'],
  'plant-nr':['NR','NIA'], 'plant-nir':['NiR'], 'plant-gs':['GS','GLN'],
  'plant-gogat':['GOGAT','Fd-GOGAT'],'plant-agpase':['AGPase','AGP'],

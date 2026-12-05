@@ -28,3 +28,27 @@ test('every edge resolves to a curated reaction and names its actual participant
   assert.ok(r.metabolites.includes(e.from),e.reaction+': '+e.from);assert.ok(r.metabolites.includes(e.to),e.reaction+': '+e.to);
  }
 });
+test('hepatic anaplerotic routes highlight the matching arrows and nearby substrates',()=>{
+ for(const [enzyme,from,to,ids] of [
+  ['pc','Pyruvate','Oxaloacetate',[592,608,225,229]],
+  ['pepck','Phosphoenolpyruvate','Oxaloacetate',[566,256,257,262,263,264]],
+  ['me','Pyruvate','L-Malate',[571,408,410,411,412,413]]
+ ]){
+  const edges=run('routeEdges').filter(e=>e.pathway==='Anaplerotic Reactions'&&e.reaction===enzyme);
+  const routes=run('findRoutes')(from,to,edges).routes;
+  assert.equal(routes.length,1,enzyme);
+  const highlighted=run('routeObjectIds')(routes);
+  for(const id of ids){
+   assert.ok(highlighted.includes(id),enzyme+' '+id);
+   assert.ok(run('atlasData').objects.find(o=>o.id===id).pathways.includes('Anaplerotic Reactions'));
+  }
+ }
+});
+test('the glutamate connector follows AST in the NADH shuttle and glutamate search',()=>{
+ const edge=run('routeEdges').find(e=>e.reaction==='ast'&&e.from==='Glutamate'&&e.to==='α-Ketoglutarate');
+ assert.ok(run('routeObjectIds')([[edge]]).includes(265));
+ const connector=run('atlasData').objects.find(o=>o.id===265);
+ assert.ok(connector.pathways.includes('NADH Shuttles'));
+ assert.ok(!connector.pathways.includes('Oxidative Phosphorylation'));
+ assert.equal(run('routeEdges').some(e=>e.reaction==='ast'&&e.from==='Glutamate'&&e.to==='Aspartate'),false);
+});

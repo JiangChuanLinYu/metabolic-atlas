@@ -3561,14 +3561,18 @@
       "Oxaloacetate",
       "ATP",
       "ADP",
-      "Pi"
+      "Pi",
+      "Bicarbonate"
     ],
     "source": [
       "Ch20",
       8
     ],
     "objects": [
-      1000265
+      1000264,
+      1000265,
+      1000270,
+      1000282
     ],
     "regulation": [],
     "cells": [
@@ -3579,7 +3583,7 @@
   {
     "id": "plant-shared-me",
     "name": "Malic enzyme",
-    "equation": "Malate + NADP⁺ → pyruvate + CO₂ + NADPH",
+    "equation": "Malate + NADP⁺ ⇌ pyruvate + CO₂ + NADPH",
     "metabolites": [
       "L-Malate",
       "NADP+",
@@ -3592,6 +3596,10 @@
       30
     ],
     "objects": [
+      1000303,
+      1000304,
+      1000306,
+      1000308,
       1000309
     ],
     "regulation": [],
@@ -3663,7 +3671,13 @@
     ],
     "objects": [
       1000274,
-      1000278
+      1000277,
+      1000278,
+      1000279,
+      1000283,
+      1000285,
+      1000310,
+      1000312
     ],
     "regulation": [],
     "cells": [
@@ -4895,5 +4909,30 @@
     "cells": [
       "C₃ Photosynthetic Cell"
     ]
+  },
+  {
+    "sourceId": 99003,
+    "id": "plant-pepc",
+    "name": "PEP carboxylase",
+    "equation": "Phosphoenolpyruvate + HCO₃⁻ → oxaloacetate + Pi",
+    "metabolites": [
+      "Phosphoenolpyruvate",
+      "Oxaloacetate",
+      "Bicarbonate",
+      "Pi"
+    ],
+    "source": [
+      "Atlas",
+      1
+    ],
+    "pathway": "Anaplerotic Reactions",
+    "reversible": false,
+    "objects": [
+      1099003
+    ],
+    "cells": [
+      "C₃ Photosynthetic Cell"
+    ],
+    "regulation": []
   }
 ]

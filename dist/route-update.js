@@ -1,6 +1,7 @@
 
 const updatedRouteRows=[
  ['pepck','Oxaloacetate','Phosphoenolpyruvate','Gluconeogenesis'],
+ ['pepck','Phosphoenolpyruvate','Oxaloacetate','Anaplerotic Reactions'],
  ['g6pase','Glucose 6-phosphate','Glucose','Gluconeogenesis'],
  ['udpg','Glucose 1-phosphate','UDP-Glucose','Glycogen Metabolism',true],
  ['gly-synth','UDP-Glucose','Glycogen','Glycogen Metabolism'],
@@ -16,6 +17,7 @@ const updatedRouteRows=[
  ['acl','Citrate','Acetyl-CoA','Fatty Acid Biosynthesis'],
  ['acl','Citrate','Oxaloacetate','Fatty Acid Biosynthesis'],
  ['me','L-Malate','Pyruvate','Fatty Acid Biosynthesis'],
+ ['me','Pyruvate','L-Malate','Anaplerotic Reactions'],
  ['fas','Acetyl-CoA','Palmitate','Fatty Acid Biosynthesis'],
  ['fas','Malonyl-CoA','Palmitate','Fatty Acid Biosynthesis'],
  ['gpat','Glycerol 3-phosphate','Phosphatidate','Triacylglycerol Metabolism'],
@@ -55,6 +57,30 @@ const updatedRouteRows=[
  ['pyr-deg','L-Methylmalonyl-CoA','Succinyl-CoA','Pyrimidine Degradation']
 ];
 updatedRouteRows.forEach(row=>routeStep(...row));
+// Per-reaction map positions include the participant labels next to each drawn
+// arrow, so a query does not light every occurrence of pyruvate or oxaloacetate.
+const routeMapObjects={
+ pc:[592,608,221,222,223,224,225,226,227,229,
+     10592,10608,10012,10022,10221,10222,10223,10224,10226,10227,
+     1050592,1050608,1000262,1000263,1000264,1000265,1000266,1000270,1000282],
+ pepck:[566,256,257,258,259,261,262,263,264,
+        10566,10124,10257,10258,10259,10261,10262,10263,10264,
+        1050566,1000276,1000277,1000278,1000279,1000280,1000281,1000284,1000285],
+ me:[571,408,410,411,412,413,414,
+     10571,10408,10410,10411,10412,10413,108001,
+     1050571,1000287,1000303,1000304,1000305,1000306,1000307,1000308,1000309],
+ 'plant-pepc':[1050566,1000276,1099003]
+};
+for(const edge of routeEdges){
+ if(edge.pathway==='Anaplerotic Reactions'&&edge.reaction==='pepck'){
+  edge.cells=['Hepatocyte','Skeletal Muscle Cell'];
+  edge.condition='课件所示的羧化方向，实际净通量取决于细胞条件。';
+ }
+ if(edge.pathway==='Anaplerotic Reactions'&&edge.reaction==='me'){
+  edge.condition='还原羧化方向，取决于底物和 NADPH 供应。';
+ }
+}
+compoundAliases.Bicarbonate=['HCO3','HCO3-','HCO₃⁻'];
 Object.assign(compoundAliases,{'Fructose':['Fru'],'Fructose 1-phosphate':['F1P'],'Mannose':['Man'],'Mannose 6-phosphate':['M6P'],'Galactose':['Gal'],'UDP-Glucose':['UDPG'],'UDP-Galactose':['UDPGal'],'Palmitate':['C16:0'],'Phosphatidate':['PA'],'Diacylglycerol':['DAG'],'Triacylglycerol':['TAG','TG'],'Ubiquinone':['Q','CoQ'],'Ubiquinol':['QH2'],'Adenylosuccinate':['AdSucc'],'Carbamoyl aspartate':['Carbamoylaspartate'],'Methylene-THF':['5,10-methylene-THF'],'N-Acetylglutamate':['NAG']});
 Object.assign(enzymeAliases,{pepck:['PEPCK','PCK'],g6pase:['G6Pase','G6PC'],udpg:['UGPase'],frk:['KHK','Fructokinase'],f1ald:['ALDOB'],triokinase:['TKFC'],mpi:['MPI','PMI'],complex1:['Complex I','Complex 1','CI'],complex3:['Complex III','Complex 3','CIII'],complex4:['Complex IV','Complex 4','CIV'],gpd2:['GPD2'],ucp:['UCP1','Thermogenin'],acl:['ACLY','ACL'],me:['ME','ME1'],fas:['FAS','FASN','KS','KR','HD','ER','AT','MT','TE'],gpat:['GPAT'],pap:['PAP','Lipin'],dgat:['DGAT'],acat:['ACAT','SOAT'],prpps:['PRPPS'],gmps:['GMPS'],adsl:['ADSL'],cps2:['CPS2','CPS-II'],ctps:['CTPS'],dutpase:['DUT','dUTPase'],tyms:['TYMS','TS'],dhfr:['DHFR'],shmt:['SHMT'],xo:['XO','XOR'],nags:['NAGS']});
 
