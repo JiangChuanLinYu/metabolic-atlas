@@ -3594,8 +3594,13 @@
     "98162": [
       "Citric Acid Cycle"
     ],
-    "99001": [],
-    "99002": [],
+    "99001": [
+      "Citric Acid Cycle"
+    ],
+    "99002": [
+      "Citric Acid Cycle",
+      "Gluconeogenesis"
+    ],
     "99008": [
       "Purine Degradation"
     ],
@@ -4106,9 +4111,7 @@
   },
   "referenceLinks": {
     "440": "Repeated metabolite / compartment connection",
-    "13394": "Repeated metabolite / compartment connection",
-    "99001": "Repeated metabolite / compartment connection",
-    "99002": "Repeated metabolite / compartment connection"
+    "13394": "Repeated metabolite / compartment connection"
   },
   "bindings": {
     "reactions": {
@@ -4639,11 +4642,13 @@
       ],
       "plant-shared-fum": [
         50662,
-        50664
+        50664,
+        99001
       ],
       "plant-shared-mdh": [
         50667,
-        50670
+        50670,
+        99002
       ],
       "plant-shared-g6pd": [
         50671,

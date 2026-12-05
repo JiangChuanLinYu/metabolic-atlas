@@ -66,6 +66,27 @@
         "NADH Shuttles",
         "Amino Acid Catabolism"
       ]
+    },
+    {
+      "name": "fum main reversible arrow",
+      "ids": [
+        241,
+        664
+      ],
+      "pathways": [
+        "Citric Acid Cycle"
+      ]
+    },
+    {
+      "name": "mdh main reversible arrow",
+      "ids": [
+        242,
+        670
+      ],
+      "pathways": [
+        "Citric Acid Cycle",
+        "Gluconeogenesis"
+      ]
     }
   ],
   "muscle": [
@@ -180,6 +201,27 @@
         "Glycogen Metabolism",
         "Galactose Metabolism"
       ]
+    },
+    {
+      "name": "fum main reversible arrow",
+      "ids": [
+        39,
+        40
+      ],
+      "pathways": [
+        "Citric Acid Cycle"
+      ]
+    },
+    {
+      "name": "mdh main reversible arrow",
+      "ids": [
+        242,
+        670
+      ],
+      "pathways": [
+        "Citric Acid Cycle",
+        "Gluconeogenesis"
+      ]
     }
   ],
   "plant": [
@@ -205,6 +247,27 @@
         50667,
         50670,
         50666
+      ],
+      "pathways": [
+        "Citric Acid Cycle",
+        "Gluconeogenesis"
+      ]
+    },
+    {
+      "name": "plant-shared-fum main reversible arrow",
+      "ids": [
+        99001,
+        50664
+      ],
+      "pathways": [
+        "Citric Acid Cycle"
+      ]
+    },
+    {
+      "name": "plant-shared-mdh main reversible arrow",
+      "ids": [
+        99002,
+        50670
       ],
       "pathways": [
         "Citric Acid Cycle",

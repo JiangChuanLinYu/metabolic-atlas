@@ -823,10 +823,11 @@
       "Gluconeogenesis"
     ],
     "241": [
-      "Fatty Acid Biosynthesis"
+      "Citric Acid Cycle"
     ],
     "242": [
-      "Fatty Acid Biosynthesis"
+      "Citric Acid Cycle",
+      "Gluconeogenesis"
     ],
     "243": [
       "Fatty Acid Biosynthesis"

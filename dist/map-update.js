@@ -157,7 +157,7 @@ for(const m of Object.values(courseMetabolites))m.ids=m.ids.filter(id=>!referenc
 courseReactions.find(r=>r.id==='ketone').objects=courseReactions.find(r=>r.id==='ketone').objects.filter(id=>id!==828);
 
 // Reviewed against the current source artwork: source IDs are not enzyme IDs.
-for(const [id,target] of [[914,null],[344,'ald'],[346,'ald'],[347,'ald'],[333,'tpi'],[668,'idh'],[181,'fas'],[693,'aa-glu-family']]){
+for(const [id,target] of [[241,'fum'],[242,'mdh'],[914,null],[344,'ald'],[346,'ald'],[347,'ald'],[333,'tpi'],[668,'idh'],[181,'fas'],[693,'aa-glu-family']]){
  for(const r of courseReactions)r.objects=r.objects.filter(x=>x!==id);
  if(target)courseReactions.find(r=>r.id===target).objects.push(id);
 }

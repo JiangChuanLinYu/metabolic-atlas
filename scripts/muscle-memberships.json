@@ -724,7 +724,8 @@
       "NADH Shuttles"
     ],
     "242": [
-      "Anaplerotic Reactions"
+      "Citric Acid Cycle",
+      "Gluconeogenesis"
     ],
     "244": [
       "Anaplerotic Reactions"
@@ -2919,7 +2920,8 @@
       ],
       "mdh": [
         667,
-        670
+        670,
+        242
       ],
       "akg": [
         645,
