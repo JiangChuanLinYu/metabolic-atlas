@@ -265,7 +265,8 @@
       "Urea Cycle"
     ],
     "78": [
-      "Urea Cycle"
+      "Urea Cycle",
+      "NADH Shuttles"
     ],
     "79": [
       "Urea Cycle"
@@ -563,13 +564,13 @@
       "Amino Acid Catabolism"
     ],
     "161": [
-      "Amino Acid Catabolism"
+      "Pyruvate Oxidation"
     ],
     "162": [
-      "Amino Acid Catabolism"
+      "Pyruvate Oxidation"
     ],
     "163": [
-      "Amino Acid Catabolism"
+      "Pyruvate Oxidation"
     ],
     "164": [
       "Amino Acid Catabolism"
@@ -590,7 +591,8 @@
       "Amino Acid Catabolism"
     ],
     "170": [
-      "Amino Acid Catabolism"
+      "Amino Acid Catabolism",
+      "NADH Shuttles"
     ],
     "171": [
       "Amino Acid Catabolism"
@@ -682,15 +684,12 @@
       "Oxidative Phosphorylation"
     ],
     "200": [
-      "NADH Shuttles",
       "Oxidative Phosphorylation"
     ],
     "201": [
-      "NADH Shuttles",
       "Oxidative Phosphorylation"
     ],
     "202": [
-      "NADH Shuttles",
       "Oxidative Phosphorylation"
     ],
     "203": [
@@ -698,19 +697,15 @@
       "Oxidative Phosphorylation"
     ],
     "204": [
-      "NADH Shuttles",
       "Oxidative Phosphorylation"
     ],
     "205": [
-      "NADH Shuttles",
       "Oxidative Phosphorylation"
     ],
     "206": [
-      "NADH Shuttles",
       "Oxidative Phosphorylation"
     ],
     "207": [
-      "NADH Shuttles",
       "Oxidative Phosphorylation"
     ],
     "208": [
@@ -737,13 +732,16 @@
       "Oxidative Phosphorylation"
     ],
     "214": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "NADH Shuttles"
     ],
     "215": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "NADH Shuttles"
     ],
     "216": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "NADH Shuttles"
     ],
     "217": [],
     "218": [
@@ -827,7 +825,8 @@
     ],
     "242": [
       "Citric Acid Cycle",
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "NADH Shuttles"
     ],
     "243": [
       "Fatty Acid Biosynthesis"
@@ -2089,8 +2088,7 @@
     ],
     "615": [
       "Citric Acid Cycle",
-      "Urea Cycle",
-      "NADH Shuttles"
+      "Urea Cycle"
     ],
     "616": [
       "Citric Acid Cycle",
@@ -2143,7 +2141,8 @@
       "Citric Acid Cycle"
     ],
     "632": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "NADH Shuttles"
     ],
     "633": [
       "Citric Acid Cycle"
@@ -2249,11 +2248,13 @@
     ],
     "666": [
       "Citric Acid Cycle",
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "NADH Shuttles"
     ],
     "667": [
       "Citric Acid Cycle",
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "NADH Shuttles"
     ],
     "668": [
       "Citric Acid Cycle"
@@ -2263,7 +2264,8 @@
     ],
     "670": [
       "Citric Acid Cycle",
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "NADH Shuttles"
     ],
     "671": [
       "Pentose Phosphate Pathway"
@@ -3481,6 +3483,12 @@
     "1065": "Glutamate"
   },
   "referenceHighlightPathways": {
+    "105": [
+      "NADH Shuttles"
+    ],
+    "130": [
+      "NADH Shuttles"
+    ],
     "217": [
       "Oxidative Phosphorylation"
     ],

@@ -77,7 +77,7 @@
       "Gluconeogenesis"
     ],
     "25": [
-      "Gluconeogenesis"
+      "Pyruvate Oxidation"
     ],
     "26": [
       "Oxidative Phosphorylation"
@@ -480,13 +480,13 @@
       "Amino Acid Catabolism"
     ],
     "161": [
-      "Amino Acid Catabolism"
+      "Pyruvate Oxidation"
     ],
     "162": [
-      "Amino Acid Catabolism"
+      "Pyruvate Oxidation"
     ],
     "163": [
-      "Amino Acid Catabolism"
+      "Pyruvate Oxidation"
     ],
     "164": [
       "Amino Acid Catabolism"
@@ -2891,7 +2891,11 @@
         223
       ],
       "pdh": [
-        606
+        606,
+        25,
+        161,
+        162,
+        163
       ],
       "acss": [
         895,

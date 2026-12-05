@@ -50,7 +50,8 @@
       ],
       "pathways": [
         "Citric Acid Cycle",
-        "Gluconeogenesis"
+        "Gluconeogenesis",
+        "NADH Shuttles"
       ]
     },
     {
@@ -85,7 +86,26 @@
       ],
       "pathways": [
         "Citric Acid Cycle",
-        "Gluconeogenesis"
+        "Gluconeogenesis",
+        "NADH Shuttles"
+      ]
+    },
+    {
+      "name": "Pyruvate dehydrogenase",
+      "ids": [
+        595,
+        597,
+        161,
+        162,
+        163,
+        601,
+        602,
+        603,
+        604,
+        606
+      ],
+      "pathways": [
+        "Pyruvate Oxidation"
       ]
     }
   ],
@@ -221,6 +241,23 @@
       "pathways": [
         "Citric Acid Cycle",
         "Gluconeogenesis"
+      ]
+    },
+    {
+      "name": "Pyruvate dehydrogenase",
+      "ids": [
+        25,
+        161,
+        162,
+        163,
+        601,
+        602,
+        603,
+        604,
+        606
+      ],
+      "pathways": [
+        "Pyruvate Oxidation"
       ]
     }
   ],

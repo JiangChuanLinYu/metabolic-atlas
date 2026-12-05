@@ -45,3 +45,20 @@ test('galactose entry arrows include PFK and exclude an unrelated purine binding
  assert.deepEqual(Array.from(o.pathways),['Galactose Metabolism']);
  assert.equal(vm.runInContext('courseReactions',c).some(r=>r.objects.includes(914)),false);
 });
+
+test('hepatic NADH shuttles show both sides of MAS and the GPD2 entry into the Q pool',()=>{
+ const a=vm.runInContext('atlasData',c),get=id=>a.objects.find(o=>o.id===id);
+ const pathway='NADH Shuttles';
+ for(const id of [78,96,97,102,103,104,106,107,108,109,111,112,113,116,128,129,131,132,139,170,242,608,609,632,666,667,670,198,199,203,214,215,216]){
+  assert.ok(get(id).pathways.includes(pathway), 'missing shape '+id);
+ }
+ for(const id of [105,130]){
+  const link=get(id);
+  assert.ok(link.referenceLink);
+  assert.ok(link.referenceHighlightPathways.includes(pathway));
+  assert.equal(vm.runInContext('courseReactions',c).some(r=>r.objects.includes(id)),false);
+ }
+ for(const id of [200,201,202,204,205,206,207,615]){
+  assert.ok(!get(id).pathways.includes(pathway), 'unrelated shape '+id);
+ }
+});
