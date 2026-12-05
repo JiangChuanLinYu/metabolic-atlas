@@ -1,0 +1,458 @@
+[
+  {
+    "transparentColor": null,
+    "sha256": "c3d27c80ce8adcf475fd9f3d84ee84502e743dac93dfe27a68a0ce0a6d51ae49",
+    "bytes": 314562,
+    "sourceSha256": "c3d27c80ce8adcf475fd9f3d84ee84502e743dac93dfe27a68a0ce0a6d51ae49",
+    "id": 373,
+    "source": "ppt/media/image1.png"
+  },
+  {
+    "transparentColor": null,
+    "sha256": "69d2a15ff1962f5e119df7d2559eead30be102f937112bfda227646fea4bf7ad",
+    "bytes": 1390308,
+    "sourceSha256": "69d2a15ff1962f5e119df7d2559eead30be102f937112bfda227646fea4bf7ad",
+    "id": 156,
+    "source": "ppt/media/image2.png"
+  },
+  {
+    "transparentColor": null,
+    "sha256": "02569d75025494b3a18aabb7099afb63bca57e2e483a75a10d6e19521c851830",
+    "bytes": 176282,
+    "sourceSha256": "02569d75025494b3a18aabb7099afb63bca57e2e483a75a10d6e19521c851830",
+    "id": 84,
+    "source": "ppt/media/image3.png"
+  },
+  {
+    "transparentColor": "EEF3FA",
+    "sha256": "ae82f872fbc1e050f9feba3e824e66aedb5305d642745d302151ed8cc61b0856",
+    "bytes": 877499,
+    "sourceSha256": "c365c13979a467de00efd17750f94ec1b9ba2c1e557963136f6b10cff63f7063",
+    "id": 416,
+    "source": "ppt/media/image4.png"
+  },
+  {
+    "transparentColor": null,
+    "sha256": "cf136638b5d1d744fe4bf25eeb2e93e4766b6380cead9fa2987a47ee3ff53a43",
+    "bytes": 232576,
+    "sourceSha256": "cf136638b5d1d744fe4bf25eeb2e93e4766b6380cead9fa2987a47ee3ff53a43",
+    "id": 393,
+    "source": "ppt/media/image5.png"
+  },
+  {
+    "transparentColor": null,
+    "sha256": "c964cad850382536b6f62f52fe791d35a30fed563bbb9a8d711b381153398547",
+    "bytes": 160146,
+    "sourceSha256": "c964cad850382536b6f62f52fe791d35a30fed563bbb9a8d711b381153398547",
+    "id": 397,
+    "source": "ppt/media/image6.png"
+  },
+  {
+    "transparentColor": null,
+    "sha256": "bbafd71b11ff213107df5d7d6fd04f49e30bd994a569b95e57349ca42acdfb65",
+    "bytes": 280001,
+    "sourceSha256": "bbafd71b11ff213107df5d7d6fd04f49e30bd994a569b95e57349ca42acdfb65",
+    "id": 404,
+    "source": "ppt/media/image7.png"
+  },
+  {
+    "transparentColor": null,
+    "sha256": "986d8edc0d497d84e62e9589fa10e78e013aee5c1a0c3a549fe709d1fac294a9",
+    "bytes": 357218,
+    "sourceSha256": "986d8edc0d497d84e62e9589fa10e78e013aee5c1a0c3a549fe709d1fac294a9",
+    "id": 402,
+    "source": "ppt/media/image8.png"
+  },
+  {
+    "transparentColor": null,
+    "sha256": "9a303739945a7a0eb1922d9b9b250b7d47898b16765854b3860ab859504ac3fb",
+    "bytes": 27512,
+    "sourceSha256": "9a303739945a7a0eb1922d9b9b250b7d47898b16765854b3860ab859504ac3fb",
+    "id": 114,
+    "source": "ppt/media/image9.png"
+  },
+  {
+    "transparentColor": null,
+    "sha256": "db74e083b9195bc5f2f130208fc0a6299cb66bceb692b1f40d16de705088ae8c",
+    "bytes": 138938,
+    "sourceSha256": "db74e083b9195bc5f2f130208fc0a6299cb66bceb692b1f40d16de705088ae8c",
+    "id": 93,
+    "source": "ppt/media/image10.png"
+  },
+  {
+    "transparentColor": null,
+    "sha256": "50365ff7b755b0ff82050570ee398d1e8bed0fa38da5e3eabe384d595e36419e",
+    "bytes": 248907,
+    "sourceSha256": "50365ff7b755b0ff82050570ee398d1e8bed0fa38da5e3eabe384d595e36419e",
+    "id": 395,
+    "source": "ppt/media/image11.png"
+  },
+  {
+    "transparentColor": null,
+    "sha256": "323976dd59c0443520e421a5bf905f02ca4495e53d9e6f58d06cd60646f19c87",
+    "bytes": 61892,
+    "sourceSha256": "323976dd59c0443520e421a5bf905f02ca4495e53d9e6f58d06cd60646f19c87",
+    "id": 110,
+    "source": "ppt/media/image12.png"
+  },
+  {
+    "transparentColor": null,
+    "sha256": "db89c347c487438e4d34d4c64121a50c8d117e72de0b1b75766b575c5ff2948f",
+    "bytes": 59560,
+    "sourceSha256": "db89c347c487438e4d34d4c64121a50c8d117e72de0b1b75766b575c5ff2948f",
+    "id": 3,
+    "source": "ppt/media/image13.png"
+  },
+  {
+    "transparentColor": null,
+    "sha256": "22b2297f8a7973a5e15a4471d40299eaaa4dbc6348ef6243cd486af28f3ac6c6",
+    "bytes": 243421,
+    "sourceSha256": "22b2297f8a7973a5e15a4471d40299eaaa4dbc6348ef6243cd486af28f3ac6c6",
+    "id": 398,
+    "source": "ppt/media/image14.png"
+  },
+  {
+    "transparentColor": null,
+    "sha256": "6dd40b464ce1e2169b2754e2cf1d4bd19158358569488a848b7a22df328ec298",
+    "bytes": 240065,
+    "sourceSha256": "6dd40b464ce1e2169b2754e2cf1d4bd19158358569488a848b7a22df328ec298",
+    "id": 415,
+    "source": "ppt/media/image15.png"
+  },
+  {
+    "transparentColor": null,
+    "sha256": "85f8c22d9a38bd4d587cd5d00ecf43f381629470c47022f80b8ca307c13569f0",
+    "bytes": 262450,
+    "sourceSha256": "85f8c22d9a38bd4d587cd5d00ecf43f381629470c47022f80b8ca307c13569f0",
+    "id": 414,
+    "source": "ppt/media/image16.png"
+  },
+  {
+    "transparentColor": null,
+    "sha256": "bbc11e343c03a744e15d2d46d439e3bb54a23a077c94f775c5954cebcad1faad",
+    "bytes": 270216,
+    "sourceSha256": "bbc11e343c03a744e15d2d46d439e3bb54a23a077c94f775c5954cebcad1faad",
+    "id": 401,
+    "source": "ppt/media/image17.png"
+  },
+  {
+    "transparentColor": null,
+    "sha256": "77e5ae2eeac30cdbe27e02d13ab7fd21ccfd4fd762ab15467f42014a0d367eeb",
+    "bytes": 263219,
+    "sourceSha256": "77e5ae2eeac30cdbe27e02d13ab7fd21ccfd4fd762ab15467f42014a0d367eeb",
+    "id": 400,
+    "source": "ppt/media/image18.png"
+  },
+  {
+    "transparentColor": null,
+    "sha256": "aa4297b7c9e82bb557b899c7a6e0c39f074f9c188dc64681c7a77e545d877d04",
+    "bytes": 1518474,
+    "sourceSha256": "aa4297b7c9e82bb557b899c7a6e0c39f074f9c188dc64681c7a77e545d877d04",
+    "id": 411,
+    "source": "ppt/media/image19.png"
+  },
+  {
+    "transparentColor": null,
+    "sha256": "9f25de053c137396f755e34a3385fbc0bd8a1d83e4d9ee0b0264b05ea19cb551",
+    "bytes": 1923888,
+    "sourceSha256": "9f25de053c137396f755e34a3385fbc0bd8a1d83e4d9ee0b0264b05ea19cb551",
+    "id": 618,
+    "source": "ppt/media/image20.png"
+  },
+  {
+    "transparentColor": null,
+    "sha256": "09a835115853ee53e8ce0348b9a13a26dcb1d39f5cb2b9111498a8787958fffc",
+    "bytes": 1761948,
+    "sourceSha256": "09a835115853ee53e8ce0348b9a13a26dcb1d39f5cb2b9111498a8787958fffc",
+    "id": 408,
+    "source": "ppt/media/image21.png"
+  },
+  {
+    "transparentColor": null,
+    "sha256": "b724be2e6a300ec281d8690f4c368ca5c7bcf0d5b9e6bab8e371a18efb239cbc",
+    "bytes": 223929,
+    "sourceSha256": "b724be2e6a300ec281d8690f4c368ca5c7bcf0d5b9e6bab8e371a18efb239cbc",
+    "id": 399,
+    "source": "ppt/media/image22.png"
+  },
+  {
+    "transparentColor": null,
+    "sha256": "283281ffc7b962ca2f0eac04d2ccd29093ebb0d2f56f1c5aacf1047f0a4207d4",
+    "bytes": 4648,
+    "sourceSha256": "283281ffc7b962ca2f0eac04d2ccd29093ebb0d2f56f1c5aacf1047f0a4207d4",
+    "id": 97001,
+    "source": "ppt/media/image23.png"
+  },
+  {
+    "transparentColor": null,
+    "sha256": "508b56cd1613ec657f34a6f4a019cdc38866c5f968a75f8dbe6fe0dfbbe6e542",
+    "bytes": 260285,
+    "sourceSha256": "508b56cd1613ec657f34a6f4a019cdc38866c5f968a75f8dbe6fe0dfbbe6e542",
+    "id": 370,
+    "source": "ppt/media/image24.png"
+  },
+  {
+    "transparentColor": null,
+    "sha256": "0dc4798e6f4f696e47bf496199673b07caddedeb9b9b1bc4b0427f0884bda508",
+    "bytes": 281693,
+    "sourceSha256": "0dc4798e6f4f696e47bf496199673b07caddedeb9b9b1bc4b0427f0884bda508",
+    "id": 50,
+    "source": "ppt/media/image25.png"
+  },
+  {
+    "transparentColor": null,
+    "sha256": "18b7bbfd3a3f22f55181de93c1767237d2bba1647f9ee2a44d8ab5bdb91ac32d",
+    "bytes": 325170,
+    "sourceSha256": "18b7bbfd3a3f22f55181de93c1767237d2bba1647f9ee2a44d8ab5bdb91ac32d",
+    "id": 104,
+    "source": "ppt/media/image26.png"
+  },
+  {
+    "transparentColor": null,
+    "sha256": "6927a7f39c69fd367316db953a5d099d7dfb2c93523493daf233633004c38cc9",
+    "bytes": 302745,
+    "sourceSha256": "6927a7f39c69fd367316db953a5d099d7dfb2c93523493daf233633004c38cc9",
+    "id": 18,
+    "source": "ppt/media/image27.png"
+  },
+  {
+    "transparentColor": "FFFFFF",
+    "sha256": "63d7f21381e7b9ef0f5a0856165273d694d453a3e8359cffdfbadc908d87d5ad",
+    "bytes": 325,
+    "sourceSha256": "60f83d3e31714facdd94c126cb324383e6c8f55b1a50f68f402f17bca0d1cfac",
+    "id": 50531,
+    "source": "ppt/media/image28.png"
+  },
+  {
+    "transparentColor": "FFFFFF",
+    "sha256": "513d5f3b4823fc17c4afb2afc90fa55816a52d44dbb0bbcaea11b1396b93aacc",
+    "bytes": 1388,
+    "sourceSha256": "49bf169f51c45ff3948980fb501cb5bb05dbd9399cd2d0b012a942bb46a70094",
+    "id": 50545,
+    "source": "ppt/media/image29.png"
+  },
+  {
+    "transparentColor": "FFFFFF",
+    "sha256": "63d7f21381e7b9ef0f5a0856165273d694d453a3e8359cffdfbadc908d87d5ad",
+    "bytes": 325,
+    "sourceSha256": "60f83d3e31714facdd94c126cb324383e6c8f55b1a50f68f402f17bca0d1cfac",
+    "id": 50548,
+    "source": "ppt/media/image28.png"
+  },
+  {
+    "transparentColor": "FFFFFF",
+    "sha256": "63d7f21381e7b9ef0f5a0856165273d694d453a3e8359cffdfbadc908d87d5ad",
+    "bytes": 325,
+    "sourceSha256": "60f83d3e31714facdd94c126cb324383e6c8f55b1a50f68f402f17bca0d1cfac",
+    "id": 50555,
+    "source": "ppt/media/image28.png"
+  },
+  {
+    "transparentColor": "FFFFFF",
+    "sha256": "63d7f21381e7b9ef0f5a0856165273d694d453a3e8359cffdfbadc908d87d5ad",
+    "bytes": 325,
+    "sourceSha256": "60f83d3e31714facdd94c126cb324383e6c8f55b1a50f68f402f17bca0d1cfac",
+    "id": 50561,
+    "source": "ppt/media/image28.png"
+  },
+  {
+    "transparentColor": "FFFFFF",
+    "sha256": "63d7f21381e7b9ef0f5a0856165273d694d453a3e8359cffdfbadc908d87d5ad",
+    "bytes": 325,
+    "sourceSha256": "60f83d3e31714facdd94c126cb324383e6c8f55b1a50f68f402f17bca0d1cfac",
+    "id": 50565,
+    "source": "ppt/media/image28.png"
+  },
+  {
+    "transparentColor": "FFFFFF",
+    "sha256": "63d7f21381e7b9ef0f5a0856165273d694d453a3e8359cffdfbadc908d87d5ad",
+    "bytes": 325,
+    "sourceSha256": "60f83d3e31714facdd94c126cb324383e6c8f55b1a50f68f402f17bca0d1cfac",
+    "id": 50577,
+    "source": "ppt/media/image28.png"
+  },
+  {
+    "transparentColor": "FFFFFF",
+    "sha256": "513d5f3b4823fc17c4afb2afc90fa55816a52d44dbb0bbcaea11b1396b93aacc",
+    "bytes": 1388,
+    "sourceSha256": "49bf169f51c45ff3948980fb501cb5bb05dbd9399cd2d0b012a942bb46a70094",
+    "id": 50624,
+    "source": "ppt/media/image29.png"
+  },
+  {
+    "transparentColor": "FFFFFF",
+    "sha256": "513d5f3b4823fc17c4afb2afc90fa55816a52d44dbb0bbcaea11b1396b93aacc",
+    "bytes": 1388,
+    "sourceSha256": "49bf169f51c45ff3948980fb501cb5bb05dbd9399cd2d0b012a942bb46a70094",
+    "id": 50625,
+    "source": "ppt/media/image29.png"
+  },
+  {
+    "transparentColor": "FFFFFF",
+    "sha256": "513d5f3b4823fc17c4afb2afc90fa55816a52d44dbb0bbcaea11b1396b93aacc",
+    "bytes": 1388,
+    "sourceSha256": "49bf169f51c45ff3948980fb501cb5bb05dbd9399cd2d0b012a942bb46a70094",
+    "id": 50646,
+    "source": "ppt/media/image29.png"
+  },
+  {
+    "transparentColor": "FFFFFF",
+    "sha256": "e3629205ddf21ca80bbd5846064e7a785b97e4cbe4dc257b8d7f20f0e32f4851",
+    "bytes": 1653,
+    "sourceSha256": "158090d4a7f4e82e6607c2ba222bb7ffd9144f3b012c1ae0a56272459782cdc8",
+    "id": 50647,
+    "source": "ppt/media/image30.png"
+  },
+  {
+    "transparentColor": "FFFFFF",
+    "sha256": "63d7f21381e7b9ef0f5a0856165273d694d453a3e8359cffdfbadc908d87d5ad",
+    "bytes": 325,
+    "sourceSha256": "60f83d3e31714facdd94c126cb324383e6c8f55b1a50f68f402f17bca0d1cfac",
+    "id": 50671,
+    "source": "ppt/media/image28.png"
+  },
+  {
+    "transparentColor": "FFFFFF",
+    "sha256": "63d7f21381e7b9ef0f5a0856165273d694d453a3e8359cffdfbadc908d87d5ad",
+    "bytes": 325,
+    "sourceSha256": "60f83d3e31714facdd94c126cb324383e6c8f55b1a50f68f402f17bca0d1cfac",
+    "id": 99001,
+    "source": "ppt/media/image28.png"
+  },
+  {
+    "transparentColor": "FFFFFF",
+    "sha256": "63d7f21381e7b9ef0f5a0856165273d694d453a3e8359cffdfbadc908d87d5ad",
+    "bytes": 325,
+    "sourceSha256": "60f83d3e31714facdd94c126cb324383e6c8f55b1a50f68f402f17bca0d1cfac",
+    "id": 99002,
+    "source": "ppt/media/image28.png"
+  },
+  {
+    "transparentColor": "FFFFFF",
+    "sha256": "63d7f21381e7b9ef0f5a0856165273d694d453a3e8359cffdfbadc908d87d5ad",
+    "bytes": 325,
+    "sourceSha256": "60f83d3e31714facdd94c126cb324383e6c8f55b1a50f68f402f17bca0d1cfac",
+    "id": 35,
+    "source": "ppt/media/image28.png"
+  },
+  {
+    "transparentColor": "FFFFFF",
+    "sha256": "63d7f21381e7b9ef0f5a0856165273d694d453a3e8359cffdfbadc908d87d5ad",
+    "bytes": 325,
+    "sourceSha256": "60f83d3e31714facdd94c126cb324383e6c8f55b1a50f68f402f17bca0d1cfac",
+    "id": 75,
+    "source": "ppt/media/image28.png"
+  },
+  {
+    "transparentColor": "FFFFFF",
+    "sha256": "63d7f21381e7b9ef0f5a0856165273d694d453a3e8359cffdfbadc908d87d5ad",
+    "bytes": 325,
+    "sourceSha256": "60f83d3e31714facdd94c126cb324383e6c8f55b1a50f68f402f17bca0d1cfac",
+    "id": 76,
+    "source": "ppt/media/image28.png"
+  },
+  {
+    "transparentColor": "FFFFFF",
+    "sha256": "63d7f21381e7b9ef0f5a0856165273d694d453a3e8359cffdfbadc908d87d5ad",
+    "bytes": 325,
+    "sourceSha256": "60f83d3e31714facdd94c126cb324383e6c8f55b1a50f68f402f17bca0d1cfac",
+    "id": 77,
+    "source": "ppt/media/image28.png"
+  },
+  {
+    "transparentColor": "FFFFFF",
+    "sha256": "63d7f21381e7b9ef0f5a0856165273d694d453a3e8359cffdfbadc908d87d5ad",
+    "bytes": 325,
+    "sourceSha256": "60f83d3e31714facdd94c126cb324383e6c8f55b1a50f68f402f17bca0d1cfac",
+    "id": 82,
+    "source": "ppt/media/image28.png"
+  },
+  {
+    "transparentColor": null,
+    "sha256": "5adc9f41a000a296c2982060382c1be2142905c6b003e73dcf588360c609a0fb",
+    "bytes": 1017871,
+    "sourceSha256": "5adc9f41a000a296c2982060382c1be2142905c6b003e73dcf588360c609a0fb",
+    "id": 267,
+    "source": "ppt/media/image31.png"
+  },
+  {
+    "transparentColor": null,
+    "sha256": "a9146fc8c891132875949f47e2970cd7d4f0b382106034067efb98c4869240cf",
+    "bytes": 1360707,
+    "sourceSha256": "a9146fc8c891132875949f47e2970cd7d4f0b382106034067efb98c4869240cf",
+    "id": 184,
+    "source": "ppt/media/image32.png"
+  },
+  {
+    "transparentColor": null,
+    "sha256": "c1664f3e5f7bf0fb1da215139b3a1c4ffb0413d74311678a22de7741c08ef570",
+    "bytes": 557373,
+    "sourceSha256": "c1664f3e5f7bf0fb1da215139b3a1c4ffb0413d74311678a22de7741c08ef570",
+    "id": 268,
+    "source": "ppt/media/image33.png"
+  },
+  {
+    "transparentColor": null,
+    "sha256": "e6e9383a950d9b48cda10e67cc99b5115be622e390d762ce0e96235bf42c8ff0",
+    "bytes": 906446,
+    "sourceSha256": "e6e9383a950d9b48cda10e67cc99b5115be622e390d762ce0e96235bf42c8ff0",
+    "id": 288,
+    "source": "ppt/media/image34.png"
+  },
+  {
+    "transparentColor": "FFFFFF",
+    "sha256": "63d7f21381e7b9ef0f5a0856165273d694d453a3e8359cffdfbadc908d87d5ad",
+    "bytes": 325,
+    "sourceSha256": "60f83d3e31714facdd94c126cb324383e6c8f55b1a50f68f402f17bca0d1cfac",
+    "id": 176,
+    "source": "ppt/media/image28.png"
+  },
+  {
+    "transparentColor": "FFFFFF",
+    "sha256": "63d7f21381e7b9ef0f5a0856165273d694d453a3e8359cffdfbadc908d87d5ad",
+    "bytes": 325,
+    "sourceSha256": "60f83d3e31714facdd94c126cb324383e6c8f55b1a50f68f402f17bca0d1cfac",
+    "id": 313,
+    "source": "ppt/media/image28.png"
+  },
+  {
+    "transparentColor": null,
+    "sha256": "7a4018da7e358b38b1712f53b46dc6e321622b25f58ae3b14276ee8270cff27a",
+    "bytes": 296199,
+    "sourceSha256": "7a4018da7e358b38b1712f53b46dc6e321622b25f58ae3b14276ee8270cff27a",
+    "id": 331,
+    "source": "ppt/media/image35.png"
+  },
+  {
+    "transparentColor": null,
+    "sha256": "7af9b1099da130f46d44d1d654f44bbcbe0a521ac2536f8f147a886f2b7edfde",
+    "bytes": 211181,
+    "sourceSha256": "7af9b1099da130f46d44d1d654f44bbcbe0a521ac2536f8f147a886f2b7edfde",
+    "id": 389,
+    "source": "ppt/media/image36.png"
+  },
+  {
+    "transparentColor": null,
+    "sha256": "6613cf9d17e1ae96a92ebdebc5599e418872871780c04be40e046bb1b72489fc",
+    "bytes": 195379,
+    "sourceSha256": "6613cf9d17e1ae96a92ebdebc5599e418872871780c04be40e046bb1b72489fc",
+    "id": 390,
+    "source": "ppt/media/image37.png"
+  },
+  {
+    "transparentColor": null,
+    "sha256": "1197a38d40e320a0df129104773d2aa4f2927b07b7efea4840525c7bd3765f1e",
+    "bytes": 252517,
+    "sourceSha256": "1197a38d40e320a0df129104773d2aa4f2927b07b7efea4840525c7bd3765f1e",
+    "id": 391,
+    "source": "ppt/media/image38.png"
+  },
+  {
+    "transparentColor": null,
+    "sha256": "bd4165c2a4a11588906f5227d8cb974b1cc76b2e332a39d0794f13727594e9d2",
+    "bytes": 192477,
+    "sourceSha256": "bd4165c2a4a11588906f5227d8cb974b1cc76b2e332a39d0794f13727594e9d2",
+    "id": 394,
+    "source": "ppt/media/image39.png"
+  }
+]

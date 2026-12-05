@@ -2,10 +2,11 @@
 const fs = require('node:fs');
 const crypto = require('node:crypto');
 const muscle=process.argv.includes('--muscle');
-const folder=muscle?'muscle':'atlas';
+const plant=process.argv.includes('--plant');
+const folder=plant?'plant':muscle?'muscle':'atlas';
 const dir = 'dist/assets/'+folder+'/';
 const data = JSON.parse(fs.readFileSync(dir+'objects.json','utf8').replace(/^\uFEFF/,''));
-const mapping=JSON.parse(fs.readFileSync(muscle?'scripts/muscle-memberships.json':'scripts/atlas-memberships.json','utf8'));
+const mapping=JSON.parse(fs.readFileSync('scripts/'+folder+'-memberships.json','utf8'));
 const backgroundSource=data.objects.find(o=>o.id===mapping.backgroundId);
 const backgroundBounds=Object.fromEntries(['x','y','width','height'].map(key=>[key,backgroundSource[key]]));
 for(const o of data.objects){
@@ -23,14 +24,14 @@ for(const o of data.objects){
   const height=Math.abs(o.width*Math.sin(radians))+Math.abs(o.height*Math.cos(radians));
   o.x+=(o.width-width)/2;o.y+=(o.height-height)/2;o.width=width;o.height=height;
  }else if(translate){o.x=-Number(translate[1])*.75;o.y=-Number(translate[2])*.75;o.width=Number(size[1])*.75;o.height=Number(size[2])*.75;}
- o.background=o.id===mapping.backgroundId;
- o.decorative=muscle?false:o.id===266;
+ o.background=o.id===mapping.backgroundId||mapping.backgroundIds?.includes(o.id);
+ o.decorative=plant||muscle?false:o.id===266;
  o.referenceLink=mapping.referenceLinks?.[o.id]||null;
  // Office wraps this raster background in enormous clip rectangles and nested
  // transforms. Render the embedded original directly to avoid SVG clipping
  // differences between browsers and zoom levels; retain the source bounds.
  let assetBytes=Buffer.from(svg);
- if(o.background){
+ if(o.background&&!plant){
   const embedded=svg.match(/xlink:href="data:image\/(jpeg|png);base64,([^"]+)"/);
   if(!embedded)throw new Error('Missing original cell background image');
   assetBytes=Buffer.from(embedded[2],'base64');
@@ -39,6 +40,15 @@ for(const o of data.objects){
   o.asset='assets/'+folder+'/'+filename;
   // Source metadata is read afresh on every build, before SVG bounds conversion.
   Object.assign(o,backgroundBounds);
+ }
+ if(plant&&o.background&&o.type===13){
+  const embedded=svg.match(/xlink:href="data:image\/png;base64,([^"]+)"/);
+  if(!embedded)throw new Error('Missing plant background pixels '+o.id);
+  const bytes=Buffer.from(embedded[1],'base64'),w=bytes.readUInt32BE(16),h=bytes.readUInt32BE(20);
+  const crops=JSON.parse(fs.readFileSync('scripts/plant-backgrounds.json','utf8').replace(/^\uFEFF/,'')),crop=crops[o.id]||{l:0,t:0,r:0,b:0};
+  const x=w*crop.l/100000,y=h*crop.t/100000,cw=w*(1-(crop.l+crop.r)/100000),ch=h*(1-(crop.t+crop.b)/100000);
+  assetBytes=Buffer.from('<svg xmlns="http://www.w3.org/2000/svg" width="'+o.width+'" height="'+o.height+'" viewBox="'+[x,y,cw,ch].join(' ')+'" preserveAspectRatio="none"><image width="'+w+'" height="'+h+'" href="data:image/png;base64,'+embedded[1]+'"/></svg>');
+  o.asset='assets/plant/background-'+o.id+'.svg';fs.writeFileSync('dist/'+o.asset,assetBytes);
  }
  o.assetVersion=crypto.createHash('sha256').update(assetBytes).digest('hex').slice(0,12);
 }
@@ -54,7 +64,7 @@ data.coverage={
 };
 data.source=mapping.source;
 data.referenceAsset='assets/'+folder+'/reference.png';
-if(muscle){data.coverage={};for(const o of data.objects){o.sourceId=o.id;o.id+=10000;}data.bindings=mapping.bindings;data.availablePathways=mapping.availablePathways;}
+if(muscle||plant){data.coverage={};for(const o of data.objects){o.sourceId=o.id;o.id+=plant?1000000:10000;}data.bindings=mapping.bindings;data.availablePathways=mapping.availablePathways;}
 data.referenceVersion=crypto.createHash('sha256').update(fs.readFileSync(dir+'reference.png')).digest('hex').slice(0,12);
-fs.writeFileSync(muscle?'dist/muscle-data.js':'dist/atlas-data.js',(muscle?'const muscleAtlasData = ':'let atlasData = ')+JSON.stringify(data)+';\n');
+fs.writeFileSync(plant?'dist/plant-data.js':muscle?'dist/muscle-data.js':'dist/atlas-data.js',(plant?'const plantAtlasData = ':muscle?'const muscleAtlasData = ':'let atlasData = ')+JSON.stringify(data)+';\n');
 console.log(`Mapped ${data.objects.length} source objects`);

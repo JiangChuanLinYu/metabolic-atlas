@@ -1,0 +1,29 @@
+const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
+const c=vm.createContext({});for(const f of ['atlas-data','muscle-data','plant-data','course-data','map-update','muscle-course','plant-course','availability','route-data','route-update','muscle-routes','plant-routes'])vm.runInContext(fs.readFileSync('dist/'+f+'.js','utf8'),c);
+vm.runInContext("const state={group:'Plant',cell:'C₃ Photosynthetic Cell'};function available(p){return plantAtlasData.availablePathways.includes(p)&&isPathwayAvailable(p,state.group,state.cell)}",c);
+vm.runInContext(fs.readFileSync('dist/route-search.js','utf8').replace(/initRouteSearch\(\);\s*$/,''),c);const run=s=>vm.runInContext(s,c);
+test('plant layers are complete, independently namespaced and reachable by select-all',()=>{
+ const a=run('plantAtlasData');assert.equal(a.objects.length,1263);assert.equal(new Set(a.objects.map(o=>o.id)).size,1263);
+ for(const o of a.objects){assert.equal(o.id,o.sourceId+1000000);assert.ok(fs.existsSync('dist/'+o.asset));for(const k of ['x','y','width','height'])assert.ok(Number.isFinite(o[k]));if(!o.background&&!o.referenceLink)assert.ok(o.pathways.some(p=>run('available('+JSON.stringify(p)+')')),String(o.sourceId));}
+ for(const p of ['Light Reactions','Calvin–Benson Cycle','Photorespiration','Nitrogen Assimilation','Glyoxylate Cycle'])assert.ok(a.availablePathways.includes(p));
+ for(const p of ['Urea Cycle','Ketone Body Metabolism','Cori Cycle','Cholesterol Metabolism'])assert.ok(!a.availablePathways.includes(p));
+});
+test('plant clicks never inherit animal reaction meanings or hormonal regulation',()=>{
+ const {a,r,m}=run('({a:plantAtlasData,r:courseReactions,m:courseMetabolites})');
+ for(const o of a.objects){const rs=r.filter(r=>r.objects.includes(o.id)),ms=Object.values(m).filter(m=>m.ids.includes(o.id));assert.ok(rs.length+ms.length<=1,'ambiguous '+o.sourceId);if(o.referenceLink||o.background)assert.equal(rs.length+ms.length,0);}
+ for(const r of run('plantCourseRecords')){assert.ok(r.cells.includes('C₃ Photosynthetic Cell'));assert.ok(!r.regulation.some(e=>/insulin|glucagon|epinephrine/i.test(e.m)));}
+ assert.equal(r.find(r=>r.objects.includes(1012049)).id,'plant-rubisco-c');assert.equal(r.find(r=>r.objects.includes(1012195)).id,'plant-gs');
+});
+test('plant route graph includes carbon fixation, sugar entry and nitrogen assimilation',()=>{
+ const find=(a,b)=>run('findRoutes('+JSON.stringify(a)+','+JSON.stringify(b)+',routeEdges.filter(routeEdgeInCurrentCell)).routes');
+ for(const [a,b]of [['Ribulose 1,5-bisphosphate','3-Phosphoglycerate'],['Nitrate','Glutamate'],['Galactose','Pyruvate'],['Mannose','Pyruvate'],['Isocitrate','Glyoxylate']])assert.ok(find(a,b).length,a+' to '+b);
+ assert.equal(find('Acetyl-CoA','Acetoacetate').length,0);
+ const rs=run('courseReactions'),edges=run('routeEdges.filter(routeEdgeInCurrentCell)');for(const e of edges){const r=rs.find(r=>r.id===e.reaction);assert.ok(r&&r.metabolites.includes(e.from)&&r.metabolites.includes(e.to),e.reaction);assert.ok(!r.proposed);}
+});
+test('new plant structures are locally available and retain source links',()=>{
+ const structures=run('plantStructures');assert.ok(Object.keys(structures).length>=70);for(const s of Object.values(structures)){assert.ok(fs.existsSync('dist/'+s.structureImage));assert.match(s.structureUrl,/pubchem.ncbi.nlm.nih.gov/);}
+});
+
+test('plant cell background preserves cropped source pixels without Office clip paths',()=>{
+ const a=run('plantAtlasData'),o=a.objects.find(o=>o.sourceId===373),svg=fs.readFileSync('dist/'+o.asset,'utf8');assert.match(svg,/viewBox=/);assert.match(svg,/data:image\/png;base64/);assert.ok(!svg.includes('clipPath'));assert.ok(o.background);
+});

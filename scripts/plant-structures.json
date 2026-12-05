@@ -1,0 +1,314 @@
+{
+  "Ribulose 1,5-bisphosphate": {
+    "structureImage": "assets/structures/plant/123658.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/123658"
+  },
+  "ADP-Glucose": {
+    "structureImage": "assets/structures/plant/16500.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/16500"
+  },
+  "PPi": {
+    "structureImage": "assets/structures/plant/644102.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/644102"
+  },
+  "5-Phosphoribosylamine": {
+    "structureImage": "assets/structures/plant/439905.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/439905"
+  },
+  "PRPP": {
+    "structureImage": "assets/structures/plant/7339.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/7339"
+  },
+  "NH4+": {
+    "structureImage": "assets/structures/plant/223.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/223"
+  },
+  "Sucrose 6-phosphate": {
+    "structureImage": "assets/structures/plant/644101.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/644101"
+  },
+  "UDP-Glucose": {
+    "structureImage": "assets/structures/plant/8629.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/8629"
+  },
+  "Sucrose": {
+    "structureImage": "assets/structures/plant/5988.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/5988"
+  },
+  "UDP": {
+    "structureImage": "assets/structures/plant/6031.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/6031"
+  },
+  "2-Phosphoglycolate": {
+    "structureImage": "assets/structures/plant/529.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/529"
+  },
+  "Glycolate": {
+    "structureImage": "assets/structures/plant/757.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/757"
+  },
+  "Glyoxylate": {
+    "structureImage": "assets/structures/plant/760.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/760"
+  },
+  "Glycine": {
+    "structureImage": "assets/structures/plant/750.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/750"
+  },
+  "Hydroxypyruvate": {
+    "structureImage": "assets/structures/plant/964.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/964"
+  },
+  "Serine": {
+    "structureImage": "assets/structures/plant/5951.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/5951"
+  },
+  "Glycerate": {
+    "structureImage": "assets/structures/plant/4643312.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/4643312"
+  },
+  "Nitrate": {
+    "structureImage": "assets/structures/plant/943.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/943"
+  },
+  "5-Hydroxyisourate": {
+    "structureImage": "assets/structures/plant/250388.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/250388"
+  },
+  "Nitrite": {
+    "structureImage": "assets/structures/plant/946.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/946"
+  },
+  "Urate": {
+    "structureImage": "assets/structures/plant/1175.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/1175"
+  },
+  "Mannose 6-phosphate": {
+    "structureImage": "assets/structures/plant/6101690.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/6101690"
+  },
+  "Mevalonate": {
+    "structureImage": "assets/structures/plant/4478250.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/4478250"
+  },
+  "Allantoin": {
+    "structureImage": "assets/structures/plant/204.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/204"
+  },
+  "Squalene": {
+    "structureImage": "assets/structures/plant/638072.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/638072"
+  },
+  "Cycloartenol": {
+    "structureImage": "assets/structures/plant/92110.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/92110"
+  },
+  "Dihydroorotate": {
+    "structureImage": "assets/structures/plant/5461056.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/5461056"
+  },
+  "Xanthosine": {
+    "structureImage": "assets/structures/plant/64959.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/64959"
+  },
+  "Xanthine": {
+    "structureImage": "assets/structures/plant/1188.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/1188"
+  },
+  "Erythrose 4-phosphate": {
+    "structureImage": "assets/structures/plant/122357.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/122357"
+  },
+  "Maltose": {
+    "structureImage": "assets/structures/plant/439186.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/439186"
+  },
+  "Hypoxanthine": {
+    "structureImage": "assets/structures/plant/135398638.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/135398638"
+  },
+  "Allantoate": {
+    "structureImage": "assets/structures/plant/5287444.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/5287444"
+  },
+  "Ureidoglycolate": {
+    "structureImage": "assets/structures/plant/336.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/336"
+  },
+  "Acetate": {
+    "structureImage": "assets/structures/plant/175.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/175"
+  },
+  "UDP-Galactose": {
+    "structureImage": "assets/structures/plant/18068.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/18068"
+  },
+  "Galactose 1-phosphate": {
+    "structureImage": "assets/structures/plant/123912.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/123912"
+  },
+  "GTP": {
+    "structureImage": "assets/structures/plant/135398633.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/135398633"
+  },
+  "GDP": {
+    "structureImage": "assets/structures/plant/135398619.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/135398619"
+  },
+  "Orotate": {
+    "structureImage": "assets/structures/plant/1492348.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/1492348"
+  },
+  "OMP": {
+    "structureImage": "assets/structures/plant/160617.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/160617"
+  },
+  "dUDP": {
+    "structureImage": "assets/structures/plant/145729.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/145729"
+  },
+  "dUTP": {
+    "structureImage": "assets/structures/plant/65070.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/65070"
+  },
+  "dUMP": {
+    "structureImage": "assets/structures/plant/65063.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/65063"
+  },
+  "dTDP": {
+    "structureImage": "assets/structures/plant/164628.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/164628"
+  },
+  "dTTP": {
+    "structureImage": "assets/structures/plant/64968.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/64968"
+  },
+  "dTMP": {
+    "structureImage": "assets/structures/plant/9700.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/9700"
+  },
+  "Uridine": {
+    "structureImage": "assets/structures/plant/6029.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/6029"
+  },
+  "Uracil": {
+    "structureImage": "assets/structures/plant/1174.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/1174"
+  },
+  "Thymine": {
+    "structureImage": "assets/structures/plant/1135.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/1135"
+  },
+  "Dihydrouracil": {
+    "structureImage": "assets/structures/plant/649.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/649"
+  },
+  "3-Ureidopropionate": {
+    "structureImage": "assets/structures/plant/111.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/111"
+  },
+  "Dihydrothymine": {
+    "structureImage": "assets/structures/plant/93556.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/93556"
+  },
+  "3-Ureidoisobutyrate": {
+    "structureImage": "assets/structures/plant/160663.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/160663"
+  },
+  "PLP": {
+    "structureImage": "assets/structures/plant/1051.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/1051"
+  },
+  "Oxygen": {
+    "structureImage": "assets/structures/plant/977.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/977"
+  },
+  "Hydrogen peroxide": {
+    "structureImage": "assets/structures/plant/784.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/784"
+  },
+  "Water": {
+    "structureImage": "assets/structures/plant/962.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/962"
+  },
+  "Ribose": {
+    "structureImage": "assets/structures/plant/10975657.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/10975657"
+  },
+  "Adenine": {
+    "structureImage": "assets/structures/plant/190.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/190"
+  },
+  "Xylulose 5-phosphate": {
+    "structureImage": "assets/structures/plant/439190.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/439190"
+  },
+  "Sedoheptulose 7-phosphate": {
+    "structureImage": "assets/structures/plant/165007.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/165007"
+  },
+  "Guanine": {
+    "structureImage": "assets/structures/plant/135398634.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/135398634"
+  },
+  "Guanosine": {
+    "structureImage": "assets/structures/plant/135398635.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/135398635"
+  },
+  "Inosine": {
+    "structureImage": "assets/structures/plant/135398641.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/135398641"
+  },
+  "CMP": {
+    "structureImage": "assets/structures/plant/6131.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/6131"
+  },
+  "Thymidine": {
+    "structureImage": "assets/structures/plant/5789.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/5789"
+  },
+  "Cytidine": {
+    "structureImage": "assets/structures/plant/6175.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/6175"
+  },
+  "Methylene-THF": {
+    "structureImage": "assets/structures/plant/135398652.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/135398652"
+  },
+  "Dihydrofolate": {
+    "structureImage": "assets/structures/plant/135398604.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/135398604"
+  },
+  "Deoxyribose": {
+    "structureImage": "assets/structures/plant/9828112.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/9828112"
+  },
+  "Malonate semialdehyde": {
+    "structureImage": "assets/structures/plant/9543142.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/9543142"
+  },
+  "Methylmalonate semialdehyde": {
+    "structureImage": "assets/structures/plant/296.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/296"
+  },
+  "3-Hydroxypropionate": {
+    "structureImage": "assets/structures/plant/5459847.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/5459847"
+  },
+  "3-Hydroxypropionyl-CoA": {
+    "structureImage": "assets/structures/plant/11966171.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/11966171"
+  },
+  "Tetrahydrofolate": {
+    "structureImage": "assets/structures/plant/135444742.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/135444742"
+  },
+  "THF": {
+    "structureImage": "assets/structures/plant/135444742.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/135444742"
+  },
+  "DHF": {
+    "structureImage": "assets/structures/plant/135398604.png",
+    "structureUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/135398604"
+  }
+}

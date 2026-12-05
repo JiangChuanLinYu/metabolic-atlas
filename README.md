@@ -89,8 +89,16 @@ Diagram semantics: 13 reviewed repeated-metabolite or cross-region schematic lin
 
 ## Muscle diagram
 
-The selector now offers Hepatocyte and Skeletal Muscle Cell; the unfinished plant diagram is a disabled placeholder. Muscle uses its own 815-layer source drawing, geometry and bindings in `dist/muscle-data.js`, with IDs namespaced above 10000 to prevent collisions with liver objects. `scripts/muscle-memberships.json` records the reviewed pathway memberships, reference connectors and detail bindings. `dist/cell-atlases.js` switches the active drawing; query results always resolve IDs against that drawing.
+The selector offers Hepatocyte, Skeletal Muscle Cell and Plant Cell. Muscle uses its own 815-layer source drawing, geometry and bindings in `dist/muscle-data.js`, with IDs namespaced above 10000 to prevent collisions with liver objects. `scripts/muscle-memberships.json` records the reviewed pathway memberships, reference connectors and detail bindings. `dist/cell-atlases.js` switches the active drawing; query results always resolve IDs against that drawing.
 
 Export a new muscle source using `scripts/export-atlas.ps1 -Source <pptx-path> -AssetFolder muscle`, review the memberships/bindings, then run `node scripts/build-atlas.cjs --muscle` and `node scripts/version-assets.cjs`. Groups are expanded only in the read-only in-memory PowerPoint copy; original-resolution images and transparent-color effects are retained. The source PPT is never saved.
 
 Muscle-specific records cover ketone utilization (Ch17 slide 53), glutamine synthesis (Ch18 slide 16), creatine/phosphocreatine and GLUT4. Creatine, phosphocreatine and creatinine structure images come from PubChem CIDs 586, 9548602 and 588. Insulin/GLUT4 translocation cites UniProt P01308. The source artwork is retained; drawing a step does not enable a physiologically excluded complete pathway such as muscle gluconeogenesis. Hepatic ketogenesis and bacterial glutamine-synthetase regulation are not used for muscle queries.
+
+## Plant diagram
+
+Plant Cell uses the supplied `plant cell--last version.pptx` with 1,263 independent objects. Source IDs are offset by 1,000,000, and pathway memberships are maintained in `scripts/plant-memberships.json`. Plant reactions and their sources are maintained in `scripts/plant-course-records.json`; plant-specific reactions do not inherit mammalian hormonal regulation. Proposed reactions explicitly marked in the source are not used as established route-search edges.
+
+Rebuild with `node scripts/build-atlas.cjs --plant`, `node scripts/build-plant-course.cjs`, and `node scripts/version-assets.cjs`, then run `node --test tests/*.test.cjs`. The build preserves original background pixels and source crop rectangles from `scripts/plant-backgrounds.json`, avoiding Office SVG clipping. New small-molecule structure images and PubChem references are recorded in `scripts/plant-structures.json`.
+
+This source contains five WPS arc connectors represented as connector objects rather than ordinary arc shapes. For PowerPoint export, only the temporary copy was normalized to ordinary shape containers; arc geometry, coordinates and arrow styles were preserved. The original user file was not modified. Future re-exports must preserve these shape IDs and review connector semantics against the new drawing.

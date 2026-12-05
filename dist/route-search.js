@@ -41,7 +41,7 @@ function highlightRoutes(routes){
  const actual=map.clientWidth/atlasData.width;
  viewport.scrollTo({left:map.offsetLeft+(left+right)/2*actual-viewport.clientWidth/2,top:map.offsetTop+(top+bottom)/2*actual-viewport.clientHeight/2});
 }
-function routeEdgeInCurrentCell(e){return available(e.pathway)&&(!e.cells||e.cells.includes(state.cell))&&(state.cell!=='Skeletal Muscle Cell'||e.reaction!=='ketone');}
+function routeEdgeInCurrentCell(e){return (state.group!=='Plant'||e.cells?.includes(state.cell))&&available(e.pathway)&&(!e.cells||e.cells.includes(state.cell))&&(state.cell!=='Skeletal Muscle Cell'||e.reaction!=='ketone');}
 function submitRouteQuery(value,target=''){
  const result=document.getElementById('route-results');result.replaceChildren();result.hidden=false;
  clearRouteResults();

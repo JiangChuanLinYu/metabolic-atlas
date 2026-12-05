@@ -1,0 +1,5876 @@
+{
+  "source": "plant cell--last version.pptx",
+  "backgroundId": 373,
+  "backgroundIds": [
+    373,
+    156,
+    84,
+    110,
+    3,
+    114,
+    93,
+    97001
+  ],
+  "memberships": {
+    "2": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "3": [],
+    "4": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "5": [
+      "Purine Degradation"
+    ],
+    "6": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "7": [
+      "Photorespiration"
+    ],
+    "8": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "9": [
+      "Glyoxylate Cycle"
+    ],
+    "10": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "11": [
+      "Photorespiration"
+    ],
+    "12": [
+      "Deoxyribonucleotide Biosynthesis"
+    ],
+    "13": [
+      "Glycerophospholipid Biosynthesis",
+      "Triacylglycerol Metabolism"
+    ],
+    "14": [
+      "Glycerophospholipid Biosynthesis",
+      "Triacylglycerol Metabolism"
+    ],
+    "15": [
+      "Glycerophospholipid Biosynthesis",
+      "Triacylglycerol Metabolism"
+    ],
+    "16": [
+      "Glycerophospholipid Biosynthesis",
+      "Triacylglycerol Metabolism"
+    ],
+    "17": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "18": [
+      "Light Reactions"
+    ],
+    "19": [
+      "Glycerophospholipid Biosynthesis",
+      "Triacylglycerol Metabolism"
+    ],
+    "20": [
+      "Nitrogen Assimilation",
+      "Arginine Metabolism",
+      "Pyrimidine Biosynthesis"
+    ],
+    "21": [
+      "Nitrogen Assimilation",
+      "Arginine Metabolism",
+      "Pyrimidine Biosynthesis"
+    ],
+    "22": [
+      "Nitrogen Assimilation",
+      "Arginine Metabolism",
+      "Pyrimidine Biosynthesis"
+    ],
+    "23": [
+      "Nitrogen Assimilation",
+      "Arginine Metabolism",
+      "Pyrimidine Biosynthesis"
+    ],
+    "24": [
+      "Nitrogen Assimilation",
+      "Arginine Metabolism",
+      "Pyrimidine Biosynthesis"
+    ],
+    "25": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "26": [
+      "Fatty Acid β-Oxidation"
+    ],
+    "27": [
+      "Glycerophospholipid Biosynthesis",
+      "Triacylglycerol Metabolism"
+    ],
+    "28": [
+      "Glycerophospholipid Biosynthesis",
+      "Triacylglycerol Metabolism"
+    ],
+    "29": [
+      "Glycerophospholipid Biosynthesis",
+      "Triacylglycerol Metabolism"
+    ],
+    "30": [
+      "Glycerophospholipid Biosynthesis",
+      "Triacylglycerol Metabolism"
+    ],
+    "31": [
+      "Glycerophospholipid Biosynthesis",
+      "Triacylglycerol Metabolism"
+    ],
+    "32": [
+      "Glycerophospholipid Biosynthesis",
+      "Triacylglycerol Metabolism"
+    ],
+    "33": [
+      "Glycerophospholipid Biosynthesis",
+      "Triacylglycerol Metabolism"
+    ],
+    "34": [
+      "Glycerophospholipid Biosynthesis",
+      "Triacylglycerol Metabolism"
+    ],
+    "35": [
+      "Gluconeogenesis"
+    ],
+    "36": [
+      "Gluconeogenesis"
+    ],
+    "37": [
+      "Gluconeogenesis"
+    ],
+    "38": [
+      "Fatty Acid β-Oxidation"
+    ],
+    "39": [
+      "Fatty Acid β-Oxidation"
+    ],
+    "40": [
+      "Fatty Acid β-Oxidation"
+    ],
+    "41": [
+      "Fatty Acid β-Oxidation"
+    ],
+    "42": [
+      "Glyoxylate Cycle"
+    ],
+    "43": [
+      "Glyoxylate Cycle"
+    ],
+    "44": [
+      "Glyoxylate Cycle"
+    ],
+    "45": [
+      "Glyoxylate Cycle"
+    ],
+    "46": [
+      "Glyoxylate Cycle"
+    ],
+    "47": [
+      "Glyoxylate Cycle"
+    ],
+    "48": [
+      "Glyoxylate Cycle"
+    ],
+    "49": [
+      "Fatty Acid β-Oxidation"
+    ],
+    "50": [
+      "Light Reactions"
+    ],
+    "51": [
+      "Glyoxylate Cycle"
+    ],
+    "52": [
+      "Fermentation"
+    ],
+    "53": [
+      "Glyoxylate Cycle"
+    ],
+    "54": [
+      "Glyoxylate Cycle"
+    ],
+    "55": [
+      "Glyoxylate Cycle"
+    ],
+    "56": [
+      "Glyoxylate Cycle"
+    ],
+    "57": [
+      "Glyoxylate Cycle"
+    ],
+    "58": [
+      "Glyoxylate Cycle"
+    ],
+    "59": [
+      "Glyoxylate Cycle"
+    ],
+    "60": [
+      "Fatty Acid β-Oxidation"
+    ],
+    "62": [
+      "Glyoxylate Cycle"
+    ],
+    "63": [
+      "Glyoxylate Cycle"
+    ],
+    "64": [
+      "Glyoxylate Cycle"
+    ],
+    "65": [
+      "Fermentation"
+    ],
+    "66": [
+      "Glyoxylate Cycle"
+    ],
+    "67": [
+      "NADH Shuttles"
+    ],
+    "68": [
+      "NADH Shuttles"
+    ],
+    "69": [
+      "Fermentation"
+    ],
+    "70": [
+      "Glyoxylate Cycle"
+    ],
+    "71": [
+      "Glyoxylate Cycle"
+    ],
+    "72": [
+      "NADH Shuttles"
+    ],
+    "74": [
+      "Pyrimidine Degradation"
+    ],
+    "75": [
+      "Fermentation",
+      "Acetate Metabolism"
+    ],
+    "76": [
+      "Fermentation",
+      "Acetate Metabolism"
+    ],
+    "77": [
+      "Fermentation",
+      "Acetate Metabolism"
+    ],
+    "78": [
+      "Fermentation",
+      "Acetate Metabolism"
+    ],
+    "79": [
+      "Fermentation",
+      "Acetate Metabolism"
+    ],
+    "80": [
+      "Oxidative Phosphorylation"
+    ],
+    "81": [
+      "Photorespiration"
+    ],
+    "82": [
+      "Fermentation",
+      "Acetate Metabolism"
+    ],
+    "83": [
+      "Purine Degradation"
+    ],
+    "84": [],
+    "85": [
+      "Fermentation",
+      "Acetate Metabolism"
+    ],
+    "86": [
+      "Fermentation",
+      "Acetate Metabolism"
+    ],
+    "87": [
+      "Fermentation",
+      "Acetate Metabolism"
+    ],
+    "88": [
+      "Fermentation",
+      "Acetate Metabolism"
+    ],
+    "90": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "91": [
+      "Deoxyribonucleotide Biosynthesis"
+    ],
+    "92": [
+      "Nitrogen Assimilation"
+    ],
+    "93": [],
+    "94": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "95": [
+      "Purine Degradation"
+    ],
+    "96": [
+      "Purine Degradation"
+    ],
+    "97": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "98": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "99": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "100": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "101": [
+      "Purine Degradation"
+    ],
+    "102": [
+      "Purine Degradation",
+      "Glyoxylate Cycle"
+    ],
+    "103": [
+      "Deoxyribonucleotide Biosynthesis"
+    ],
+    "104": [
+      "Light Reactions"
+    ],
+    "105": [
+      "Pyrimidine Degradation"
+    ],
+    "106": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "107": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "108": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "109": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "110": [],
+    "111": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "112": [
+      "Fatty Acid β-Oxidation"
+    ],
+    "113": [
+      "Fatty Acid β-Oxidation"
+    ],
+    "114": [],
+    "115": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "116": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "117": [
+      "Pyrimidine Biosynthesis"
+    ],
+    "118": [
+      "Fatty Acid β-Oxidation"
+    ],
+    "119": [
+      "Fatty Acid β-Oxidation"
+    ],
+    "120": [
+      "Fatty Acid β-Oxidation"
+    ],
+    "121": [
+      "Pyrimidine Biosynthesis"
+    ],
+    "122": [
+      "Fatty Acid β-Oxidation"
+    ],
+    "123": [
+      "Fatty Acid β-Oxidation"
+    ],
+    "124": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "125": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "126": [
+      "Fatty Acid β-Oxidation"
+    ],
+    "127": [
+      "Fatty Acid β-Oxidation"
+    ],
+    "128": [
+      "Fatty Acid β-Oxidation"
+    ],
+    "129": [
+      "Fatty Acid β-Oxidation"
+    ],
+    "130": [
+      "Fatty Acid β-Oxidation"
+    ],
+    "131": [
+      "Fatty Acid β-Oxidation"
+    ],
+    "132": [
+      "Fatty Acid β-Oxidation"
+    ],
+    "133": [
+      "Fatty Acid β-Oxidation"
+    ],
+    "134": [
+      "Fatty Acid β-Oxidation"
+    ],
+    "135": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "136": [
+      "Fatty Acid β-Oxidation"
+    ],
+    "137": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "138": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "139": [
+      "Fatty Acid β-Oxidation"
+    ],
+    "140": [
+      "Fatty Acid β-Oxidation"
+    ],
+    "141": [
+      "Fatty Acid β-Oxidation"
+    ],
+    "142": [
+      "Fatty Acid β-Oxidation"
+    ],
+    "143": [
+      "Fatty Acid β-Oxidation"
+    ],
+    "144": [
+      "Fatty Acid β-Oxidation"
+    ],
+    "145": [
+      "Fatty Acid β-Oxidation"
+    ],
+    "146": [
+      "Fatty Acid β-Oxidation"
+    ],
+    "147": [
+      "Fatty Acid β-Oxidation"
+    ],
+    "148": [
+      "Pyrimidine Biosynthesis"
+    ],
+    "149": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "150": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "151": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "152": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "153": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "154": [
+      "Pyrimidine Biosynthesis"
+    ],
+    "155": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "156": [],
+    "157": [
+      "Pyrimidine Biosynthesis"
+    ],
+    "158": [
+      "Pyrimidine Degradation"
+    ],
+    "159": [
+      "Deoxyribonucleotide Biosynthesis"
+    ],
+    "160": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "161": [
+      "Pyrimidine Degradation"
+    ],
+    "162": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "163": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "164": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "165": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "166": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "167": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "168": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "169": [
+      "Pyrimidine Degradation"
+    ],
+    "170": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "171": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "172": [
+      "Calvin–Benson Cycle"
+    ],
+    "173": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "174": [
+      "Light Reactions"
+    ],
+    "175": [
+      "Fatty Acid β-Oxidation"
+    ],
+    "176": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "177": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "178": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "179": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "180": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "181": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "182": [
+      "Oxidative Phosphorylation"
+    ],
+    "183": [
+      "Oxidative Phosphorylation"
+    ],
+    "184": [
+      "Oxidative Phosphorylation"
+    ],
+    "185": [
+      "Oxidative Phosphorylation"
+    ],
+    "186": [
+      "Oxidative Phosphorylation"
+    ],
+    "187": [
+      "Oxidative Phosphorylation"
+    ],
+    "188": [
+      "Oxidative Phosphorylation"
+    ],
+    "189": [
+      "Oxidative Phosphorylation"
+    ],
+    "190": [
+      "Light Reactions"
+    ],
+    "191": [
+      "Oxidative Phosphorylation"
+    ],
+    "192": [
+      "Oxidative Phosphorylation"
+    ],
+    "193": [
+      "Oxidative Phosphorylation"
+    ],
+    "194": [
+      "Oxidative Phosphorylation"
+    ],
+    "195": [
+      "Oxidative Phosphorylation"
+    ],
+    "196": [
+      "Oxidative Phosphorylation"
+    ],
+    "197": [
+      "Oxidative Phosphorylation"
+    ],
+    "198": [
+      "Calvin–Benson Cycle"
+    ],
+    "199": [
+      "Light Reactions"
+    ],
+    "200": [
+      "NADH Shuttles"
+    ],
+    "201": [
+      "NADH Shuttles"
+    ],
+    "202": [
+      "NADH Shuttles"
+    ],
+    "203": [
+      "NADH Shuttles"
+    ],
+    "204": [
+      "Pyrimidine Degradation"
+    ],
+    "205": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "206": [
+      "Arginine Metabolism"
+    ],
+    "207": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "208": [
+      "NADH Shuttles"
+    ],
+    "209": [
+      "NADH Shuttles"
+    ],
+    "210": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "211": [
+      "NADH Shuttles"
+    ],
+    "212": [
+      "NADH Shuttles"
+    ],
+    "213": [
+      "NADH Shuttles"
+    ],
+    "214": [
+      "NADH Shuttles"
+    ],
+    "215": [
+      "Arginine Metabolism"
+    ],
+    "216": [
+      "NADH Shuttles"
+    ],
+    "217": [
+      "Oxidative Phosphorylation"
+    ],
+    "218": [
+      "Arginine Metabolism"
+    ],
+    "219": [
+      "Arginine Metabolism"
+    ],
+    "220": [
+      "Arginine Metabolism"
+    ],
+    "221": [
+      "Arginine Metabolism"
+    ],
+    "222": [
+      "Arginine Metabolism"
+    ],
+    "223": [
+      "Arginine Metabolism"
+    ],
+    "224": [
+      "Arginine Metabolism",
+      "Nitrogen Assimilation"
+    ],
+    "225": [
+      "Arginine Metabolism",
+      "Nitrogen Assimilation"
+    ],
+    "226": [
+      "Arginine Metabolism",
+      "Nitrogen Assimilation"
+    ],
+    "227": [
+      "Arginine Metabolism",
+      "Nitrogen Assimilation"
+    ],
+    "228": [
+      "Arginine Metabolism",
+      "Nitrogen Assimilation"
+    ],
+    "229": [
+      "Arginine Metabolism",
+      "Nitrogen Assimilation"
+    ],
+    "230": [
+      "Arginine Metabolism",
+      "Nitrogen Assimilation"
+    ],
+    "231": [
+      "Arginine Metabolism",
+      "Nitrogen Assimilation"
+    ],
+    "232": [
+      "Arginine Metabolism",
+      "Nitrogen Assimilation"
+    ],
+    "233": [
+      "Galactose Metabolism"
+    ],
+    "234": [
+      "Galactose Metabolism"
+    ],
+    "235": [
+      "Galactose Metabolism"
+    ],
+    "236": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "237": [
+      "Galactose Metabolism"
+    ],
+    "238": [
+      "Galactose Metabolism"
+    ],
+    "239": [
+      "Galactose Metabolism"
+    ],
+    "240": [
+      "Galactose Metabolism"
+    ],
+    "241": [
+      "Galactose Metabolism"
+    ],
+    "242": [
+      "Galactose Metabolism"
+    ],
+    "243": [
+      "Galactose Metabolism"
+    ],
+    "244": [
+      "Galactose Metabolism"
+    ],
+    "245": [
+      "Galactose Metabolism"
+    ],
+    "246": [
+      "Galactose Metabolism"
+    ],
+    "247": [
+      "Galactose Metabolism"
+    ],
+    "248": [
+      "Galactose Metabolism"
+    ],
+    "249": [
+      "Oxidative Phosphorylation"
+    ],
+    "250": [
+      "Oxidative Phosphorylation"
+    ],
+    "251": [
+      "Oxidative Phosphorylation"
+    ],
+    "252": [
+      "Oxidative Phosphorylation"
+    ],
+    "253": [
+      "Oxidative Phosphorylation"
+    ],
+    "254": [
+      "Oxidative Phosphorylation"
+    ],
+    "255": [
+      "Pyrimidine Degradation"
+    ],
+    "256": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "257": [
+      "Pyrimidine Degradation"
+    ],
+    "258": [
+      "Pyrimidine Degradation"
+    ],
+    "259": [
+      "Pyrimidine Degradation"
+    ],
+    "260": [
+      "Pyrimidine Degradation"
+    ],
+    "261": [
+      "Pyrimidine Degradation"
+    ],
+    "262": [
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
+    ],
+    "263": [
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
+    ],
+    "264": [
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
+    ],
+    "265": [
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
+    ],
+    "266": [
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
+    ],
+    "267": [
+      "Oxidative Phosphorylation"
+    ],
+    "268": [
+      "Oxidative Phosphorylation"
+    ],
+    "269": [
+      "Oxidative Phosphorylation"
+    ],
+    "270": [
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
+    ],
+    "271": [
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
+    ],
+    "272": [
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
+    ],
+    "273": [
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
+    ],
+    "274": [
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
+    ],
+    "275": [
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
+    ],
+    "276": [
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
+    ],
+    "277": [
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
+    ],
+    "278": [
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
+    ],
+    "279": [
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
+    ],
+    "280": [
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
+    ],
+    "281": [
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
+    ],
+    "282": [
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
+    ],
+    "283": [
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
+    ],
+    "284": [
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
+    ],
+    "285": [
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
+    ],
+    "286": [
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
+    ],
+    "287": [
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
+    ],
+    "288": [
+      "Oxidative Phosphorylation"
+    ],
+    "289": [
+      "Oxidative Phosphorylation"
+    ],
+    "290": [
+      "Oxidative Phosphorylation"
+    ],
+    "291": [
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
+    ],
+    "292": [
+      "Oxidative Phosphorylation"
+    ],
+    "293": [
+      "Oxidative Phosphorylation"
+    ],
+    "294": [
+      "Oxidative Phosphorylation"
+    ],
+    "295": [
+      "Oxidative Phosphorylation"
+    ],
+    "296": [
+      "Oxidative Phosphorylation"
+    ],
+    "297": [
+      "Oxidative Phosphorylation"
+    ],
+    "298": [
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
+    ],
+    "299": [
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
+    ],
+    "300": [
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
+    ],
+    "301": [
+      "Pyrimidine Degradation"
+    ],
+    "302": [
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
+    ],
+    "303": [
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
+    ],
+    "304": [
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
+    ],
+    "305": [
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
+    ],
+    "306": [
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
+    ],
+    "307": [
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
+    ],
+    "308": [
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
+    ],
+    "309": [
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
+    ],
+    "310": [
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
+    ],
+    "311": [
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
+    ],
+    "312": [
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
+    ],
+    "313": [
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
+    ],
+    "314": [
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
+    ],
+    "315": [
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
+    ],
+    "316": [
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
+    ],
+    "317": [
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
+    ],
+    "318": [
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
+    ],
+    "320": [
+      "Gluconeogenesis",
+      "Anaplerotic Reactions"
+    ],
+    "321": [
+      "Pyrimidine Degradation"
+    ],
+    "322": [
+      "Pentose Phosphate Pathway"
+    ],
+    "323": [
+      "Pentose Phosphate Pathway"
+    ],
+    "324": [
+      "Pyrimidine Degradation"
+    ],
+    "325": [
+      "Pyrimidine Degradation"
+    ],
+    "326": [
+      "Pyrimidine Degradation"
+    ],
+    "327": [
+      "Pyrimidine Degradation"
+    ],
+    "328": [
+      "Pyrimidine Degradation"
+    ],
+    "329": [
+      "Deoxyribonucleotide Biosynthesis"
+    ],
+    "330": [
+      "Deoxyribonucleotide Biosynthesis"
+    ],
+    "331": [
+      "Light Reactions"
+    ],
+    "332": [
+      "Deoxyribonucleotide Biosynthesis"
+    ],
+    "333": [
+      "Deoxyribonucleotide Biosynthesis"
+    ],
+    "334": [
+      "Deoxyribonucleotide Biosynthesis"
+    ],
+    "335": [
+      "Deoxyribonucleotide Biosynthesis"
+    ],
+    "336": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "337": [
+      "Pyrimidine Degradation"
+    ],
+    "338": [
+      "Pyrimidine Degradation"
+    ],
+    "339": [
+      "Deoxyribonucleotide Biosynthesis"
+    ],
+    "340": [
+      "Deoxyribonucleotide Biosynthesis"
+    ],
+    "341": [
+      "Deoxyribonucleotide Biosynthesis"
+    ],
+    "342": [
+      "Deoxyribonucleotide Biosynthesis"
+    ],
+    "343": [
+      "Deoxyribonucleotide Biosynthesis"
+    ],
+    "344": [
+      "Glycolysis",
+      "Gluconeogenesis"
+    ],
+    "345": [
+      "Deoxyribonucleotide Biosynthesis"
+    ],
+    "346": [
+      "Glycolysis",
+      "Gluconeogenesis"
+    ],
+    "347": [
+      "Glycolysis",
+      "Gluconeogenesis"
+    ],
+    "348": [
+      "Deoxyribonucleotide Biosynthesis"
+    ],
+    "349": [
+      "Deoxyribonucleotide Biosynthesis"
+    ],
+    "350": [
+      "Deoxyribonucleotide Biosynthesis"
+    ],
+    "351": [
+      "Deoxyribonucleotide Biosynthesis"
+    ],
+    "352": [
+      "Deoxyribonucleotide Biosynthesis"
+    ],
+    "353": [
+      "Deoxyribonucleotide Biosynthesis"
+    ],
+    "354": [
+      "Deoxyribonucleotide Biosynthesis"
+    ],
+    "355": [
+      "Deoxyribonucleotide Biosynthesis"
+    ],
+    "356": [
+      "Pyrimidine Degradation"
+    ],
+    "357": [
+      "Pyrimidine Degradation"
+    ],
+    "358": [
+      "Pyrimidine Degradation"
+    ],
+    "359": [
+      "Pyrimidine Degradation"
+    ],
+    "360": [
+      "Pyrimidine Degradation"
+    ],
+    "361": [
+      "Pyrimidine Degradation"
+    ],
+    "362": [
+      "Pyrimidine Degradation"
+    ],
+    "363": [
+      "Pyrimidine Degradation"
+    ],
+    "364": [
+      "Pyrimidine Degradation"
+    ],
+    "365": [
+      "Pyrimidine Degradation"
+    ],
+    "366": [
+      "Pyrimidine Degradation"
+    ],
+    "367": [
+      "Pyrimidine Degradation"
+    ],
+    "368": [
+      "Pyrimidine Degradation"
+    ],
+    "369": [
+      "Pyrimidine Degradation"
+    ],
+    "370": [
+      "Light Reactions"
+    ],
+    "371": [
+      "Light Reactions"
+    ],
+    "372": [
+      "Light Reactions"
+    ],
+    "373": [],
+    "374": [
+      "Pyrimidine Degradation"
+    ],
+    "375": [
+      "Light Reactions"
+    ],
+    "376": [
+      "Amino Acid Catabolism"
+    ],
+    "377": [
+      "Amino Acid Catabolism"
+    ],
+    "378": [
+      "Amino Acid Catabolism"
+    ],
+    "379": [
+      "Amino Acid Catabolism"
+    ],
+    "380": [
+      "Amino Acid Catabolism"
+    ],
+    "381": [
+      "Amino Acid Catabolism"
+    ],
+    "382": [
+      "Amino Acid Catabolism"
+    ],
+    "383": [
+      "Amino Acid Catabolism"
+    ],
+    "384": [
+      "Amino Acid Catabolism"
+    ],
+    "385": [
+      "Amino Acid Catabolism"
+    ],
+    "386": [
+      "Pyrimidine Degradation"
+    ],
+    "387": [
+      "Pyrimidine Degradation"
+    ],
+    "388": [
+      "Light Reactions"
+    ],
+    "389": [
+      "Light Reactions"
+    ],
+    "390": [
+      "Light Reactions"
+    ],
+    "391": [
+      "Light Reactions"
+    ],
+    "393": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "394": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "395": [
+      "Photorespiration"
+    ],
+    "397": [
+      "Nitrogen Assimilation"
+    ],
+    "398": [
+      "Oxidative Phosphorylation"
+    ],
+    "399": [
+      "Pyruvate Oxidation"
+    ],
+    "400": [
+      "Anaplerotic Reactions"
+    ],
+    "401": [
+      "Anaplerotic Reactions"
+    ],
+    "402": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "404": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "408": [
+      "Anaplerotic Reactions"
+    ],
+    "409": [
+      "Anaplerotic Reactions"
+    ],
+    "410": [
+      "NADH Shuttles"
+    ],
+    "411": [
+      "NADH Shuttles"
+    ],
+    "412": [
+      "Anaplerotic Reactions"
+    ],
+    "413": [
+      "Anaplerotic Reactions"
+    ],
+    "414": [
+      "Oxidative Phosphorylation"
+    ],
+    "415": [
+      "Pyrimidine Biosynthesis"
+    ],
+    "416": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "417": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "419": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "420": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "421": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "422": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "423": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "424": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "425": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "426": [
+      "Nitrogen Assimilation"
+    ],
+    "428": [
+      "Purine Biosynthesis"
+    ],
+    "429": [
+      "Purine Biosynthesis"
+    ],
+    "430": [
+      "Pyrimidine Degradation"
+    ],
+    "431": [
+      "Pyrimidine Degradation"
+    ],
+    "432": [
+      "Purine Degradation"
+    ],
+    "435": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "440": [],
+    "481": [
+      "Oxidative Phosphorylation"
+    ],
+    "509": [
+      "Oxidative Phosphorylation"
+    ],
+    "510": [
+      "Oxidative Phosphorylation"
+    ],
+    "515": [
+      "Oxidative Phosphorylation"
+    ],
+    "516": [
+      "Oxidative Phosphorylation"
+    ],
+    "517": [
+      "Oxidative Phosphorylation"
+    ],
+    "518": [
+      "Aromatic Amino Acid Biosynthesis"
+    ],
+    "519": [
+      "Oxidative Phosphorylation"
+    ],
+    "523": [
+      "Aromatic Amino Acid Biosynthesis"
+    ],
+    "618": [
+      "Citric Acid Cycle"
+    ],
+    "872": [
+      "Fermentation",
+      "Acetate Metabolism"
+    ],
+    "877": [
+      "Fermentation",
+      "Acetate Metabolism"
+    ],
+    "878": [
+      "Fermentation",
+      "Acetate Metabolism"
+    ],
+    "881": [
+      "Fermentation",
+      "Acetate Metabolism"
+    ],
+    "882": [
+      "Fermentation",
+      "Acetate Metabolism"
+    ],
+    "883": [
+      "Fermentation",
+      "Acetate Metabolism"
+    ],
+    "885": [
+      "Fermentation",
+      "Acetate Metabolism"
+    ],
+    "886": [
+      "Fermentation",
+      "Acetate Metabolism"
+    ],
+    "887": [
+      "Fermentation",
+      "Acetate Metabolism"
+    ],
+    "889": [
+      "Fermentation",
+      "Acetate Metabolism"
+    ],
+    "891": [
+      "Fermentation",
+      "Acetate Metabolism"
+    ],
+    "892": [
+      "Fermentation",
+      "Acetate Metabolism"
+    ],
+    "893": [
+      "Fermentation",
+      "Acetate Metabolism"
+    ],
+    "1051": [
+      "Oxidative Phosphorylation"
+    ],
+    "1058": [
+      "Oxidative Phosphorylation"
+    ],
+    "1061": [
+      "Oxidative Phosphorylation"
+    ],
+    "1066": [
+      "Oxidative Phosphorylation"
+    ],
+    "1067": [
+      "Oxidative Phosphorylation"
+    ],
+    "1068": [
+      "Oxidative Phosphorylation"
+    ],
+    "1069": [
+      "Oxidative Phosphorylation"
+    ],
+    "1070": [
+      "Oxidative Phosphorylation"
+    ],
+    "1071": [
+      "Oxidative Phosphorylation"
+    ],
+    "1072": [
+      "Oxidative Phosphorylation"
+    ],
+    "1073": [
+      "Oxidative Phosphorylation"
+    ],
+    "1074": [
+      "Oxidative Phosphorylation"
+    ],
+    "12002": [
+      "Light Reactions"
+    ],
+    "12003": [
+      "Light Reactions"
+    ],
+    "12004": [
+      "Light Reactions"
+    ],
+    "12005": [
+      "Light Reactions"
+    ],
+    "12006": [
+      "Light Reactions"
+    ],
+    "12007": [
+      "Light Reactions"
+    ],
+    "12008": [
+      "Light Reactions"
+    ],
+    "12009": [
+      "Light Reactions"
+    ],
+    "12010": [
+      "Light Reactions"
+    ],
+    "12011": [
+      "Light Reactions"
+    ],
+    "12012": [
+      "Light Reactions"
+    ],
+    "12013": [
+      "Light Reactions"
+    ],
+    "12014": [
+      "Light Reactions"
+    ],
+    "12015": [
+      "Light Reactions"
+    ],
+    "12016": [
+      "Light Reactions"
+    ],
+    "12018": [
+      "Light Reactions"
+    ],
+    "12019": [
+      "Light Reactions"
+    ],
+    "12020": [
+      "Light Reactions"
+    ],
+    "12021": [
+      "Light Reactions"
+    ],
+    "12022": [
+      "Light Reactions"
+    ],
+    "12024": [
+      "Light Reactions"
+    ],
+    "12025": [
+      "Light Reactions"
+    ],
+    "12026": [
+      "Light Reactions"
+    ],
+    "12027": [
+      "Light Reactions"
+    ],
+    "12028": [
+      "Light Reactions"
+    ],
+    "12031": [
+      "Light Reactions"
+    ],
+    "12032": [
+      "Light Reactions"
+    ],
+    "12033": [
+      "Light Reactions"
+    ],
+    "12034": [
+      "Light Reactions"
+    ],
+    "12035": [
+      "Light Reactions"
+    ],
+    "12038": [
+      "Light Reactions"
+    ],
+    "12039": [
+      "Light Reactions"
+    ],
+    "12041": [
+      "Light Reactions"
+    ],
+    "12042": [
+      "Light Reactions"
+    ],
+    "12043": [
+      "Calvin–Benson Cycle"
+    ],
+    "12044": [
+      "Calvin–Benson Cycle"
+    ],
+    "12045": [
+      "Calvin–Benson Cycle"
+    ],
+    "12046": [
+      "Calvin–Benson Cycle"
+    ],
+    "12047": [
+      "Calvin–Benson Cycle"
+    ],
+    "12048": [
+      "Calvin–Benson Cycle"
+    ],
+    "12049": [
+      "Calvin–Benson Cycle"
+    ],
+    "12050": [
+      "Calvin–Benson Cycle"
+    ],
+    "12052": [
+      "Calvin–Benson Cycle"
+    ],
+    "12053": [
+      "Calvin–Benson Cycle"
+    ],
+    "12054": [
+      "Calvin–Benson Cycle"
+    ],
+    "12056": [
+      "Calvin–Benson Cycle"
+    ],
+    "12057": [
+      "Calvin–Benson Cycle"
+    ],
+    "12058": [
+      "Calvin–Benson Cycle"
+    ],
+    "12059": [
+      "Calvin–Benson Cycle"
+    ],
+    "12060": [
+      "Calvin–Benson Cycle"
+    ],
+    "12062": [
+      "Calvin–Benson Cycle"
+    ],
+    "12063": [
+      "Calvin–Benson Cycle"
+    ],
+    "12064": [
+      "Calvin–Benson Cycle"
+    ],
+    "12065": [
+      "Calvin–Benson Cycle"
+    ],
+    "12066": [
+      "Calvin–Benson Cycle"
+    ],
+    "12067": [
+      "Calvin–Benson Cycle"
+    ],
+    "12068": [
+      "Calvin–Benson Cycle"
+    ],
+    "12070": [
+      "Calvin–Benson Cycle"
+    ],
+    "12071": [
+      "Calvin–Benson Cycle"
+    ],
+    "12072": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "12073": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "12074": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "12075": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "12076": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "12077": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "12078": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "12079": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "12080": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "12081": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "12083": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "12084": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "12085": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "12087": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "12088": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "12089": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "12090": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "12091": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "12092": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "12093": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "12094": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "12095": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "12097": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "12098": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "12100": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "12101": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "12102": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "12103": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "12104": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "12153": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "12154": [
+      "Purine Biosynthesis"
+    ],
+    "12155": [
+      "Purine Biosynthesis"
+    ],
+    "12156": [
+      "Purine Biosynthesis"
+    ],
+    "12157": [
+      "Purine Biosynthesis"
+    ],
+    "12158": [
+      "Purine Biosynthesis"
+    ],
+    "12159": [
+      "Purine Biosynthesis"
+    ],
+    "12160": [
+      "Purine Biosynthesis"
+    ],
+    "12161": [
+      "Purine Biosynthesis"
+    ],
+    "12162": [
+      "Purine Biosynthesis"
+    ],
+    "12164": [
+      "Purine Biosynthesis"
+    ],
+    "12165": [
+      "Purine Biosynthesis"
+    ],
+    "12166": [
+      "Purine Biosynthesis"
+    ],
+    "12167": [
+      "Purine Biosynthesis"
+    ],
+    "12168": [
+      "Purine Biosynthesis"
+    ],
+    "12170": [
+      "Purine Biosynthesis"
+    ],
+    "12172": [
+      "Purine Biosynthesis"
+    ],
+    "12173": [
+      "Purine Biosynthesis"
+    ],
+    "12174": [
+      "Purine Biosynthesis"
+    ],
+    "12175": [
+      "Purine Biosynthesis"
+    ],
+    "12176": [
+      "Purine Biosynthesis"
+    ],
+    "12177": [
+      "Purine Biosynthesis"
+    ],
+    "12178": [
+      "Purine Biosynthesis"
+    ],
+    "12180": [
+      "Purine Biosynthesis"
+    ],
+    "12181": [
+      "Purine Biosynthesis"
+    ],
+    "12182": [
+      "Purine Biosynthesis"
+    ],
+    "12183": [
+      "Purine Biosynthesis"
+    ],
+    "12184": [
+      "Purine Biosynthesis"
+    ],
+    "12185": [
+      "Purine Biosynthesis"
+    ],
+    "12191": [
+      "Nitrogen Assimilation"
+    ],
+    "12192": [
+      "Nitrogen Assimilation"
+    ],
+    "12193": [
+      "Nitrogen Assimilation"
+    ],
+    "12194": [
+      "Nitrogen Assimilation"
+    ],
+    "12195": [
+      "Nitrogen Assimilation"
+    ],
+    "12196": [
+      "Nitrogen Assimilation"
+    ],
+    "12198": [
+      "Nitrogen Assimilation"
+    ],
+    "12199": [
+      "Nitrogen Assimilation"
+    ],
+    "12200": [
+      "Nitrogen Assimilation"
+    ],
+    "12201": [
+      "Nitrogen Assimilation"
+    ],
+    "12202": [
+      "Nitrogen Assimilation"
+    ],
+    "12204": [
+      "Nitrogen Assimilation"
+    ],
+    "12205": [
+      "Nitrogen Assimilation"
+    ],
+    "12207": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "12209": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "12210": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "12211": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "12212": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "12213": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "12214": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "12215": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "12217": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "12218": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "12225": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "12226": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "12227": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "12229": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "12230": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "12239": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "12240": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "12242": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "12243": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "12244": [
+      "Starch & Sucrose Metabolism",
+      "Galactose Metabolism"
+    ],
+    "12245": [
+      "Starch & Sucrose Metabolism",
+      "Galactose Metabolism"
+    ],
+    "12246": [
+      "Starch & Sucrose Metabolism",
+      "Galactose Metabolism"
+    ],
+    "12248": [
+      "Starch & Sucrose Metabolism",
+      "Galactose Metabolism"
+    ],
+    "12249": [
+      "Starch & Sucrose Metabolism",
+      "Galactose Metabolism"
+    ],
+    "12250": [
+      "Starch & Sucrose Metabolism",
+      "Galactose Metabolism"
+    ],
+    "12251": [
+      "Starch & Sucrose Metabolism",
+      "Galactose Metabolism"
+    ],
+    "12253": [
+      "Starch & Sucrose Metabolism",
+      "Galactose Metabolism"
+    ],
+    "12254": [
+      "Starch & Sucrose Metabolism",
+      "Galactose Metabolism"
+    ],
+    "12255": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "12256": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "12257": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "12259": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "12260": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "12261": [
+      "Photorespiration"
+    ],
+    "12262": [
+      "Photorespiration"
+    ],
+    "12269": [
+      "Photorespiration"
+    ],
+    "12270": [
+      "Photorespiration"
+    ],
+    "12274": [
+      "Photorespiration"
+    ],
+    "12275": [
+      "Photorespiration"
+    ],
+    "12276": [
+      "Photorespiration"
+    ],
+    "12278": [
+      "Photorespiration"
+    ],
+    "12279": [
+      "Photorespiration"
+    ],
+    "12280": [
+      "Photorespiration"
+    ],
+    "12281": [
+      "Photorespiration"
+    ],
+    "12282": [
+      "Photorespiration"
+    ],
+    "12283": [
+      "Photorespiration"
+    ],
+    "12284": [
+      "Photorespiration"
+    ],
+    "12285": [
+      "Photorespiration"
+    ],
+    "12287": [
+      "Photorespiration"
+    ],
+    "12288": [
+      "Photorespiration"
+    ],
+    "12289": [
+      "Photorespiration"
+    ],
+    "12290": [
+      "Photorespiration"
+    ],
+    "12291": [
+      "Photorespiration"
+    ],
+    "12293": [
+      "Photorespiration"
+    ],
+    "12294": [
+      "Photorespiration"
+    ],
+    "12295": [
+      "Photorespiration"
+    ],
+    "12296": [
+      "Photorespiration"
+    ],
+    "12298": [
+      "Photorespiration"
+    ],
+    "12300": [
+      "Photorespiration"
+    ],
+    "12302": [
+      "Photorespiration"
+    ],
+    "12303": [
+      "Photorespiration"
+    ],
+    "12304": [
+      "Photorespiration"
+    ],
+    "12305": [
+      "Photorespiration"
+    ],
+    "12306": [
+      "Photorespiration"
+    ],
+    "12307": [
+      "Photorespiration"
+    ],
+    "12311": [
+      "Photorespiration"
+    ],
+    "12312": [
+      "Photorespiration"
+    ],
+    "12313": [
+      "Photorespiration"
+    ],
+    "12314": [
+      "Photorespiration"
+    ],
+    "12316": [
+      "Photorespiration"
+    ],
+    "12317": [
+      "Photorespiration"
+    ],
+    "12324": [
+      "Photorespiration"
+    ],
+    "12334": [
+      "Photorespiration"
+    ],
+    "12335": [
+      "Photorespiration"
+    ],
+    "12336": [
+      "Photorespiration"
+    ],
+    "12338": [
+      "Photorespiration"
+    ],
+    "12339": [
+      "Photorespiration"
+    ],
+    "12340": [
+      "Nitrogen Assimilation"
+    ],
+    "12341": [
+      "Nitrogen Assimilation"
+    ],
+    "12342": [
+      "Nitrogen Assimilation"
+    ],
+    "12343": [
+      "Nitrogen Assimilation"
+    ],
+    "12344": [
+      "Nitrogen Assimilation"
+    ],
+    "12345": [
+      "Nitrogen Assimilation"
+    ],
+    "12347": [
+      "Nitrogen Assimilation"
+    ],
+    "12348": [
+      "Nitrogen Assimilation"
+    ],
+    "12350": [
+      "Nitrogen Assimilation"
+    ],
+    "12351": [
+      "Nitrogen Assimilation"
+    ],
+    "12352": [
+      "Nitrogen Assimilation"
+    ],
+    "12353": [
+      "Nitrogen Assimilation"
+    ],
+    "12355": [
+      "Nitrogen Assimilation"
+    ],
+    "12356": [
+      "Nitrogen Assimilation"
+    ],
+    "12357": [
+      "Purine Degradation"
+    ],
+    "12358": [
+      "Purine Degradation"
+    ],
+    "12359": [
+      "Purine Degradation"
+    ],
+    "12360": [
+      "Purine Degradation"
+    ],
+    "12361": [
+      "Purine Degradation"
+    ],
+    "12362": [
+      "Purine Degradation"
+    ],
+    "12364": [
+      "Purine Degradation"
+    ],
+    "12366": [
+      "Purine Degradation"
+    ],
+    "12367": [
+      "Purine Degradation"
+    ],
+    "12368": [
+      "Purine Degradation"
+    ],
+    "12369": [
+      "Purine Degradation"
+    ],
+    "12370": [
+      "Photorespiration"
+    ],
+    "12371": [
+      "Photorespiration"
+    ],
+    "12373": [
+      "Photorespiration"
+    ],
+    "12374": [
+      "Photorespiration"
+    ],
+    "12375": [
+      "Photorespiration"
+    ],
+    "12376": [
+      "Photorespiration"
+    ],
+    "12378": [
+      "Photorespiration"
+    ],
+    "12379": [
+      "Photorespiration"
+    ],
+    "12380": [
+      "Photorespiration"
+    ],
+    "12381": [
+      "Photorespiration"
+    ],
+    "12489": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "12490": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "12493": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "12494": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "12495": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "12498": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "12515": [
+      "Fermentation"
+    ],
+    "12516": [
+      "Fermentation"
+    ],
+    "12519": [
+      "Fermentation"
+    ],
+    "12520": [
+      "Fermentation"
+    ],
+    "12527": [
+      "Fermentation"
+    ],
+    "12529": [
+      "Fermentation"
+    ],
+    "12530": [
+      "Fermentation"
+    ],
+    "12532": [
+      "Fermentation"
+    ],
+    "12533": [
+      "Fermentation"
+    ],
+    "12541": [
+      "Mannose Metabolism"
+    ],
+    "12542": [
+      "Mannose Metabolism"
+    ],
+    "12544": [
+      "Mannose Metabolism"
+    ],
+    "12545": [
+      "Mannose Metabolism"
+    ],
+    "12546": [
+      "Mannose Metabolism"
+    ],
+    "12548": [
+      "Mannose Metabolism"
+    ],
+    "12549": [
+      "Mannose Metabolism"
+    ],
+    "12550": [
+      "Mannose Metabolism"
+    ],
+    "12551": [
+      "Mannose Metabolism"
+    ],
+    "12552": [
+      "Fructose Metabolism"
+    ],
+    "12553": [
+      "Fructose Metabolism"
+    ],
+    "12554": [
+      "Fructose Metabolism"
+    ],
+    "12555": [
+      "Fructose Metabolism"
+    ],
+    "12557": [
+      "Fructose Metabolism"
+    ],
+    "12558": [
+      "Fructose Metabolism"
+    ],
+    "12579": [
+      "Triacylglycerol Metabolism"
+    ],
+    "12581": [
+      "Triacylglycerol Metabolism"
+    ],
+    "12582": [
+      "Triacylglycerol Metabolism"
+    ],
+    "12583": [
+      "Triacylglycerol Metabolism"
+    ],
+    "12585": [
+      "Triacylglycerol Metabolism"
+    ],
+    "12586": [
+      "Triacylglycerol Metabolism"
+    ],
+    "12587": [
+      "Triacylglycerol Metabolism"
+    ],
+    "12588": [
+      "Triacylglycerol Metabolism"
+    ],
+    "12589": [
+      "Triacylglycerol Metabolism"
+    ],
+    "12591": [
+      "Triacylglycerol Metabolism"
+    ],
+    "12592": [
+      "Triacylglycerol Metabolism"
+    ],
+    "12661": [
+      "Glyoxylate Cycle"
+    ],
+    "12662": [
+      "Glyoxylate Cycle"
+    ],
+    "12663": [
+      "Glycerophospholipid Biosynthesis",
+      "Triacylglycerol Metabolism"
+    ],
+    "12664": [
+      "Glycerophospholipid Biosynthesis",
+      "Triacylglycerol Metabolism"
+    ],
+    "12665": [
+      "Glycerophospholipid Biosynthesis",
+      "Triacylglycerol Metabolism"
+    ],
+    "12666": [
+      "Glycerophospholipid Biosynthesis",
+      "Triacylglycerol Metabolism"
+    ],
+    "12667": [
+      "Glycerophospholipid Biosynthesis",
+      "Triacylglycerol Metabolism"
+    ],
+    "12670": [
+      "Glycerophospholipid Biosynthesis",
+      "Triacylglycerol Metabolism"
+    ],
+    "12672": [
+      "Glycerophospholipid Biosynthesis",
+      "Triacylglycerol Metabolism"
+    ],
+    "12675": [
+      "Glycerophospholipid Biosynthesis",
+      "Triacylglycerol Metabolism"
+    ],
+    "12681": [
+      "Glycerophospholipid Biosynthesis",
+      "Triacylglycerol Metabolism"
+    ],
+    "12682": [
+      "Glycerophospholipid Biosynthesis",
+      "Triacylglycerol Metabolism"
+    ],
+    "12684": [
+      "Glycerophospholipid Biosynthesis",
+      "Triacylglycerol Metabolism"
+    ],
+    "12687": [
+      "Glycerophospholipid Biosynthesis",
+      "Triacylglycerol Metabolism"
+    ],
+    "12692": [
+      "Glycerophospholipid Biosynthesis",
+      "Triacylglycerol Metabolism"
+    ],
+    "12694": [
+      "Glycerophospholipid Biosynthesis",
+      "Triacylglycerol Metabolism"
+    ],
+    "12695": [
+      "Glycerophospholipid Biosynthesis",
+      "Triacylglycerol Metabolism"
+    ],
+    "12697": [
+      "Glycerophospholipid Biosynthesis",
+      "Triacylglycerol Metabolism"
+    ],
+    "12700": [
+      "Glycerophospholipid Biosynthesis",
+      "Triacylglycerol Metabolism"
+    ],
+    "12701": [
+      "Glycerophospholipid Biosynthesis",
+      "Triacylglycerol Metabolism"
+    ],
+    "12706": [
+      "Phytosterol Biosynthesis"
+    ],
+    "12707": [
+      "Phytosterol Biosynthesis"
+    ],
+    "12708": [
+      "Phytosterol Biosynthesis"
+    ],
+    "12709": [
+      "Phytosterol Biosynthesis"
+    ],
+    "12710": [
+      "Phytosterol Biosynthesis"
+    ],
+    "12711": [
+      "Phytosterol Biosynthesis"
+    ],
+    "12712": [
+      "Phytosterol Biosynthesis"
+    ],
+    "12713": [
+      "Phytosterol Biosynthesis"
+    ],
+    "12714": [
+      "Phytosterol Biosynthesis"
+    ],
+    "12715": [
+      "Phytosterol Biosynthesis"
+    ],
+    "12716": [
+      "Phytosterol Biosynthesis"
+    ],
+    "12718": [
+      "Phytosterol Biosynthesis"
+    ],
+    "12720": [
+      "Phytosterol Biosynthesis"
+    ],
+    "12721": [
+      "Phytosterol Biosynthesis"
+    ],
+    "12726": [
+      "Phytosterol Biosynthesis"
+    ],
+    "12727": [
+      "Phytosterol Biosynthesis"
+    ],
+    "12728": [
+      "Phytosterol Biosynthesis"
+    ],
+    "12730": [
+      "Phytosterol Biosynthesis"
+    ],
+    "12732": [
+      "Phytosterol Biosynthesis"
+    ],
+    "12733": [
+      "Phytosterol Biosynthesis"
+    ],
+    "12734": [
+      "Phytosterol Biosynthesis"
+    ],
+    "12736": [
+      "Phytosterol Biosynthesis"
+    ],
+    "12738": [
+      "Phytosterol Biosynthesis"
+    ],
+    "12739": [
+      "Phytosterol Biosynthesis"
+    ],
+    "12740": [
+      "Phytosterol Biosynthesis"
+    ],
+    "12741": [
+      "Phytosterol Biosynthesis"
+    ],
+    "12742": [
+      "Phytosterol Biosynthesis"
+    ],
+    "12743": [
+      "Phytosterol Biosynthesis"
+    ],
+    "12767": [
+      "Pyrimidine Biosynthesis"
+    ],
+    "12768": [
+      "Pyrimidine Biosynthesis"
+    ],
+    "12770": [
+      "Pyrimidine Biosynthesis"
+    ],
+    "12771": [
+      "Pyrimidine Biosynthesis"
+    ],
+    "12772": [
+      "Pyrimidine Biosynthesis"
+    ],
+    "12789": [
+      "Pyrimidine Biosynthesis"
+    ],
+    "12790": [
+      "Pyrimidine Biosynthesis"
+    ],
+    "12791": [
+      "Pyrimidine Biosynthesis"
+    ],
+    "12794": [
+      "Pyrimidine Biosynthesis"
+    ],
+    "12798": [
+      "Pyrimidine Biosynthesis"
+    ],
+    "12944": [
+      "Purine Degradation"
+    ],
+    "12945": [
+      "Purine Degradation"
+    ],
+    "12946": [
+      "Purine Degradation"
+    ],
+    "12947": [
+      "Purine Degradation"
+    ],
+    "12948": [
+      "Purine Degradation"
+    ],
+    "12949": [
+      "Purine Degradation"
+    ],
+    "12950": [
+      "Purine Degradation"
+    ],
+    "12951": [
+      "Purine Degradation"
+    ],
+    "12953": [
+      "Purine Degradation"
+    ],
+    "12954": [
+      "Purine Degradation"
+    ],
+    "12955": [
+      "Purine Degradation"
+    ],
+    "12956": [
+      "Purine Degradation"
+    ],
+    "12957": [
+      "Purine Degradation"
+    ],
+    "12959": [
+      "Purine Degradation"
+    ],
+    "12960": [
+      "Purine Degradation"
+    ],
+    "12961": [
+      "Purine Degradation"
+    ],
+    "12962": [
+      "Purine Degradation"
+    ],
+    "12963": [
+      "Purine Degradation"
+    ],
+    "12965": [
+      "Purine Degradation"
+    ],
+    "12966": [
+      "Purine Degradation"
+    ],
+    "12967": [
+      "Purine Degradation"
+    ],
+    "12968": [
+      "Purine Degradation"
+    ],
+    "12969": [
+      "Purine Degradation"
+    ],
+    "12971": [
+      "Purine Degradation"
+    ],
+    "12972": [
+      "Purine Degradation"
+    ],
+    "12973": [
+      "Purine Degradation"
+    ],
+    "12974": [
+      "Purine Degradation"
+    ],
+    "12975": [
+      "Purine Degradation"
+    ],
+    "12976": [
+      "Purine Degradation"
+    ],
+    "12977": [
+      "Purine Degradation"
+    ],
+    "12979": [
+      "Purine Degradation"
+    ],
+    "12980": [
+      "Purine Degradation"
+    ],
+    "12981": [
+      "Purine Degradation"
+    ],
+    "12982": [
+      "Purine Degradation"
+    ],
+    "12983": [
+      "Purine Degradation"
+    ],
+    "12985": [
+      "Purine Degradation"
+    ],
+    "12986": [
+      "Purine Degradation"
+    ],
+    "12988": [
+      "Purine Degradation"
+    ],
+    "13007": [
+      "Pentose Phosphate Pathway"
+    ],
+    "13008": [
+      "Pentose Phosphate Pathway"
+    ],
+    "13009": [
+      "Pentose Phosphate Pathway"
+    ],
+    "13011": [
+      "Pentose Phosphate Pathway"
+    ],
+    "13012": [
+      "Pentose Phosphate Pathway"
+    ],
+    "13013": [
+      "Pentose Phosphate Pathway"
+    ],
+    "13016": [
+      "Pentose Phosphate Pathway"
+    ],
+    "13019": [
+      "Pentose Phosphate Pathway"
+    ],
+    "13022": [
+      "Pentose Phosphate Pathway"
+    ],
+    "13027": [
+      "Pentose Phosphate Pathway"
+    ],
+    "13054": [
+      "Arginine Metabolism"
+    ],
+    "13055": [
+      "Arginine Metabolism"
+    ],
+    "13056": [
+      "Arginine Metabolism"
+    ],
+    "13057": [
+      "Arginine Metabolism"
+    ],
+    "13058": [
+      "Arginine Metabolism"
+    ],
+    "13059": [
+      "Arginine Metabolism"
+    ],
+    "13062": [
+      "Arginine Metabolism"
+    ],
+    "13063": [
+      "Arginine Metabolism"
+    ],
+    "13064": [
+      "Arginine Metabolism"
+    ],
+    "13066": [
+      "Arginine Metabolism"
+    ],
+    "13067": [
+      "Arginine Metabolism"
+    ],
+    "13069": [
+      "Arginine Metabolism"
+    ],
+    "13071": [
+      "Arginine Metabolism"
+    ],
+    "13152": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "13153": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "13154": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "13155": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "13156": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "13158": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "13159": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "13167": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "13168": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "13169": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "13170": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "13171": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "13174": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "13175": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "13176": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "13177": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "13178": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "13180": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "13181": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "13182": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "13183": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "13184": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "13291": [
+      "Purine Degradation"
+    ],
+    "13292": [
+      "Purine Degradation"
+    ],
+    "13293": [
+      "Purine Degradation"
+    ],
+    "13294": [
+      "Purine Degradation"
+    ],
+    "13295": [
+      "Purine Degradation"
+    ],
+    "13296": [
+      "Purine Degradation"
+    ],
+    "13297": [
+      "Purine Degradation"
+    ],
+    "13298": [
+      "Purine Degradation"
+    ],
+    "13299": [
+      "Purine Degradation"
+    ],
+    "13300": [
+      "Purine Degradation"
+    ],
+    "13302": [
+      "Purine Degradation"
+    ],
+    "13303": [
+      "Purine Degradation"
+    ],
+    "13304": [
+      "Purine Degradation"
+    ],
+    "13305": [
+      "Purine Degradation"
+    ],
+    "13306": [
+      "Purine Degradation"
+    ],
+    "13308": [
+      "Purine Degradation"
+    ],
+    "13309": [
+      "Purine Degradation"
+    ],
+    "13352": [
+      "Acetate Metabolism"
+    ],
+    "13353": [
+      "Acetate Metabolism"
+    ],
+    "13355": [
+      "Acetate Metabolism"
+    ],
+    "13356": [
+      "Acetate Metabolism"
+    ],
+    "13357": [
+      "Purine Degradation"
+    ],
+    "13359": [
+      "Purine Degradation"
+    ],
+    "13360": [
+      "Purine Degradation"
+    ],
+    "13361": [
+      "Purine Degradation"
+    ],
+    "13363": [
+      "Purine Degradation"
+    ],
+    "13364": [
+      "Purine Degradation"
+    ],
+    "13365": [
+      "Purine Degradation"
+    ],
+    "13367": [
+      "Purine Degradation"
+    ],
+    "13368": [
+      "Purine Degradation"
+    ],
+    "13369": [
+      "Purine Degradation"
+    ],
+    "13371": [
+      "Purine Degradation"
+    ],
+    "13372": [
+      "Purine Degradation"
+    ],
+    "13373": [
+      "Purine Degradation"
+    ],
+    "13374": [
+      "Purine Degradation"
+    ],
+    "13375": [
+      "Purine Degradation"
+    ],
+    "13376": [
+      "Purine Degradation"
+    ],
+    "13377": [
+      "Purine Degradation"
+    ],
+    "13379": [
+      "Purine Degradation"
+    ],
+    "13380": [
+      "Purine Degradation"
+    ],
+    "13381": [
+      "Purine Degradation"
+    ],
+    "13382": [
+      "Purine Degradation"
+    ],
+    "13383": [
+      "Purine Degradation"
+    ],
+    "13385": [
+      "Purine Degradation"
+    ],
+    "13386": [
+      "Purine Degradation"
+    ],
+    "13387": [
+      "Purine Degradation"
+    ],
+    "13388": [
+      "Purine Degradation"
+    ],
+    "13389": [
+      "Purine Degradation"
+    ],
+    "13391": [
+      "Purine Degradation"
+    ],
+    "13392": [
+      "Purine Degradation"
+    ],
+    "13394": [],
+    "50522": [
+      "Glycolysis",
+      "Gluconeogenesis"
+    ],
+    "50525": [
+      "Glycolysis"
+    ],
+    "50526": [
+      "Glycolysis"
+    ],
+    "50527": [
+      "Glycolysis"
+    ],
+    "50528": [
+      "Glycolysis"
+    ],
+    "50529": [
+      "Glycolysis",
+      "Gluconeogenesis",
+      "Pentose Phosphate Pathway",
+      "Galactose Metabolism"
+    ],
+    "50530": [
+      "Glycolysis",
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism",
+      "Fructose Metabolism"
+    ],
+    "50531": [
+      "Glycolysis",
+      "Gluconeogenesis",
+      "Galactose Metabolism",
+      "Mannose Metabolism",
+      "Fructose Metabolism"
+    ],
+    "50532": [
+      "Glycolysis",
+      "Gluconeogenesis",
+      "Galactose Metabolism",
+      "Mannose Metabolism",
+      "Fructose Metabolism"
+    ],
+    "50533": [
+      "Glycolysis",
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism",
+      "Fructose Metabolism"
+    ],
+    "50534": [
+      "Glycolysis",
+      "Mannose Metabolism",
+      "Galactose Metabolism",
+      "Fructose Metabolism"
+    ],
+    "50535": [
+      "Glycolysis",
+      "Mannose Metabolism",
+      "Galactose Metabolism",
+      "Fructose Metabolism"
+    ],
+    "50536": [
+      "Glycolysis",
+      "Mannose Metabolism",
+      "Galactose Metabolism",
+      "Fructose Metabolism"
+    ],
+    "50537": [
+      "Glycolysis",
+      "Mannose Metabolism",
+      "Galactose Metabolism",
+      "Fructose Metabolism"
+    ],
+    "50538": [
+      "Gluconeogenesis"
+    ],
+    "50539": [
+      "Gluconeogenesis"
+    ],
+    "50540": [
+      "Gluconeogenesis"
+    ],
+    "50541": [
+      "Gluconeogenesis"
+    ],
+    "50543": [
+      "Glycolysis",
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism",
+      "Fructose Metabolism"
+    ],
+    "50544": [
+      "Glycolysis",
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism",
+      "Fructose Metabolism"
+    ],
+    "50545": [
+      "Glycolysis",
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism",
+      "Fructose Metabolism"
+    ],
+    "50546": [
+      "Glycolysis",
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism",
+      "Fructose Metabolism"
+    ],
+    "50547": [
+      "Glycolysis",
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism",
+      "Fructose Metabolism"
+    ],
+    "50548": [
+      "Glycolysis",
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism",
+      "Fructose Metabolism"
+    ],
+    "50549": [
+      "Glycolysis",
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism",
+      "Fructose Metabolism"
+    ],
+    "50550": [
+      "Glycolysis",
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism",
+      "Fructose Metabolism"
+    ],
+    "50553": [
+      "Glycolysis",
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism",
+      "Fructose Metabolism"
+    ],
+    "50554": [
+      "Glycolysis",
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism",
+      "Fructose Metabolism"
+    ],
+    "50555": [
+      "Glycolysis",
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism",
+      "Fructose Metabolism"
+    ],
+    "50556": [
+      "Glycolysis",
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism",
+      "Fructose Metabolism"
+    ],
+    "50557": [
+      "Glycolysis",
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism",
+      "Fructose Metabolism"
+    ],
+    "50558": [
+      "Glycolysis",
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism",
+      "Fructose Metabolism"
+    ],
+    "50559": [
+      "Glycolysis",
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism",
+      "Fructose Metabolism"
+    ],
+    "50560": [
+      "Glycolysis",
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism",
+      "Fructose Metabolism"
+    ],
+    "50561": [
+      "Glycolysis",
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism",
+      "Fructose Metabolism"
+    ],
+    "50562": [
+      "Glycolysis",
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism",
+      "Fructose Metabolism"
+    ],
+    "50563": [
+      "Glycolysis",
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism",
+      "Fructose Metabolism"
+    ],
+    "50564": [
+      "Glycolysis",
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism",
+      "Fructose Metabolism"
+    ],
+    "50565": [
+      "Glycolysis",
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism",
+      "Fructose Metabolism"
+    ],
+    "50566": [
+      "Glycolysis",
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism",
+      "Fructose Metabolism"
+    ],
+    "50567": [
+      "Glycolysis",
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism",
+      "Fructose Metabolism"
+    ],
+    "50568": [
+      "Glycolysis",
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism",
+      "Fructose Metabolism"
+    ],
+    "50569": [
+      "Glycolysis",
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism",
+      "Fructose Metabolism"
+    ],
+    "50570": [
+      "Glycolysis",
+      "Mannose Metabolism",
+      "Galactose Metabolism",
+      "Fructose Metabolism"
+    ],
+    "50571": [
+      "Glycolysis",
+      "Gluconeogenesis",
+      "Pyruvate Oxidation",
+      "Mannose Metabolism",
+      "Galactose Metabolism",
+      "Fructose Metabolism"
+    ],
+    "50572": [
+      "Glycolysis",
+      "Mannose Metabolism",
+      "Galactose Metabolism",
+      "Fructose Metabolism"
+    ],
+    "50574": [
+      "Glycolysis",
+      "Mannose Metabolism",
+      "Galactose Metabolism",
+      "Fructose Metabolism"
+    ],
+    "50575": [
+      "Glycolysis",
+      "Mannose Metabolism",
+      "Galactose Metabolism",
+      "Fructose Metabolism"
+    ],
+    "50576": [
+      "Triacylglycerol Metabolism",
+      "Glycerophospholipid Biosynthesis"
+    ],
+    "50577": [
+      "Triacylglycerol Metabolism",
+      "Glycerophospholipid Biosynthesis"
+    ],
+    "50578": [
+      "Triacylglycerol Metabolism"
+    ],
+    "50579": [
+      "Triacylglycerol Metabolism",
+      "Glycerophospholipid Biosynthesis"
+    ],
+    "50580": [
+      "Triacylglycerol Metabolism",
+      "Glycerophospholipid Biosynthesis"
+    ],
+    "50581": [
+      "Triacylglycerol Metabolism",
+      "Glycerophospholipid Biosynthesis"
+    ],
+    "50582": [
+      "Triacylglycerol Metabolism",
+      "Glycerophospholipid Biosynthesis"
+    ],
+    "50583": [
+      "Triacylglycerol Metabolism",
+      "Glycerophospholipid Biosynthesis"
+    ],
+    "50584": [
+      "Triacylglycerol Metabolism",
+      "Glycerophospholipid Biosynthesis"
+    ],
+    "50586": [
+      "Triacylglycerol Metabolism",
+      "Glycerophospholipid Biosynthesis"
+    ],
+    "50587": [
+      "Triacylglycerol Metabolism",
+      "Glycerophospholipid Biosynthesis"
+    ],
+    "50589": [
+      "Pyruvate Oxidation"
+    ],
+    "50590": [
+      "Pyruvate Oxidation"
+    ],
+    "50591": [
+      "Pyruvate Oxidation"
+    ],
+    "50592": [
+      "Pyruvate Oxidation",
+      "Gluconeogenesis"
+    ],
+    "50593": [
+      "Pyruvate Oxidation"
+    ],
+    "50594": [
+      "Pyruvate Oxidation"
+    ],
+    "50595": [
+      "Pyruvate Oxidation"
+    ],
+    "50596": [
+      "Pyruvate Oxidation",
+      "Citric Acid Cycle",
+      "Fatty Acid β-Oxidation"
+    ],
+    "50597": [
+      "Pyruvate Oxidation"
+    ],
+    "50601": [
+      "Pyruvate Oxidation"
+    ],
+    "50602": [
+      "Pyruvate Oxidation"
+    ],
+    "50603": [
+      "Pyruvate Oxidation"
+    ],
+    "50604": [
+      "Pyruvate Oxidation"
+    ],
+    "50605": [
+      "Pyruvate Oxidation"
+    ],
+    "50606": [
+      "Pyruvate Oxidation"
+    ],
+    "50607": [
+      "Glycolysis",
+      "Gluconeogenesis",
+      "Mannose Metabolism",
+      "Galactose Metabolism"
+    ],
+    "50608": [
+      "Citric Acid Cycle",
+      "Gluconeogenesis",
+      "NADH Shuttles"
+    ],
+    "50609": [
+      "Citric Acid Cycle",
+      "NADH Shuttles",
+      "Gluconeogenesis"
+    ],
+    "50610": [
+      "Citric Acid Cycle"
+    ],
+    "50611": [
+      "Citric Acid Cycle"
+    ],
+    "50612": [
+      "Citric Acid Cycle"
+    ],
+    "50613": [
+      "Citric Acid Cycle"
+    ],
+    "50614": [
+      "Citric Acid Cycle"
+    ],
+    "50615": [
+      "Citric Acid Cycle",
+      "NADH Shuttles"
+    ],
+    "50616": [
+      "Citric Acid Cycle",
+      "Fatty Acid β-Oxidation"
+    ],
+    "50617": [
+      "Citric Acid Cycle"
+    ],
+    "50619": [
+      "Citric Acid Cycle"
+    ],
+    "50620": [
+      "Citric Acid Cycle"
+    ],
+    "50621": [
+      "Citric Acid Cycle"
+    ],
+    "50622": [
+      "Citric Acid Cycle"
+    ],
+    "50623": [
+      "Citric Acid Cycle"
+    ],
+    "50624": [
+      "Citric Acid Cycle"
+    ],
+    "50625": [
+      "Citric Acid Cycle"
+    ],
+    "50626": [
+      "Citric Acid Cycle"
+    ],
+    "50627": [
+      "Citric Acid Cycle"
+    ],
+    "50628": [
+      "Citric Acid Cycle"
+    ],
+    "50629": [
+      "Citric Acid Cycle"
+    ],
+    "50630": [
+      "Citric Acid Cycle"
+    ],
+    "50631": [
+      "Citric Acid Cycle"
+    ],
+    "50632": [
+      "Citric Acid Cycle"
+    ],
+    "50633": [
+      "Citric Acid Cycle"
+    ],
+    "50634": [
+      "Citric Acid Cycle"
+    ],
+    "50635": [
+      "Citric Acid Cycle"
+    ],
+    "50636": [
+      "Citric Acid Cycle"
+    ],
+    "50637": [
+      "Citric Acid Cycle"
+    ],
+    "50638": [
+      "Citric Acid Cycle"
+    ],
+    "50639": [
+      "Citric Acid Cycle"
+    ],
+    "50640": [
+      "Citric Acid Cycle"
+    ],
+    "50641": [
+      "Citric Acid Cycle"
+    ],
+    "50642": [
+      "Citric Acid Cycle"
+    ],
+    "50643": [
+      "Citric Acid Cycle"
+    ],
+    "50644": [
+      "Citric Acid Cycle"
+    ],
+    "50645": [
+      "Citric Acid Cycle"
+    ],
+    "50646": [
+      "Citric Acid Cycle"
+    ],
+    "50647": [
+      "Citric Acid Cycle"
+    ],
+    "50650": [
+      "Citric Acid Cycle"
+    ],
+    "50651": [
+      "Citric Acid Cycle"
+    ],
+    "50652": [
+      "Citric Acid Cycle"
+    ],
+    "50653": [
+      "Citric Acid Cycle"
+    ],
+    "50654": [
+      "Citric Acid Cycle"
+    ],
+    "50655": [
+      "Citric Acid Cycle"
+    ],
+    "50656": [
+      "Citric Acid Cycle"
+    ],
+    "50657": [
+      "Citric Acid Cycle"
+    ],
+    "50658": [
+      "Citric Acid Cycle"
+    ],
+    "50659": [
+      "Citric Acid Cycle"
+    ],
+    "50660": [
+      "Citric Acid Cycle"
+    ],
+    "50662": [
+      "Citric Acid Cycle"
+    ],
+    "50663": [
+      "Citric Acid Cycle"
+    ],
+    "50664": [
+      "Citric Acid Cycle"
+    ],
+    "50666": [
+      "Citric Acid Cycle",
+      "Gluconeogenesis"
+    ],
+    "50667": [
+      "Citric Acid Cycle"
+    ],
+    "50668": [
+      "Citric Acid Cycle"
+    ],
+    "50669": [
+      "Citric Acid Cycle"
+    ],
+    "50670": [
+      "Citric Acid Cycle",
+      "Gluconeogenesis"
+    ],
+    "50671": [
+      "Pentose Phosphate Pathway"
+    ],
+    "50672": [
+      "Pentose Phosphate Pathway"
+    ],
+    "50673": [
+      "Pentose Phosphate Pathway"
+    ],
+    "50674": [
+      "Pentose Phosphate Pathway"
+    ],
+    "50675": [
+      "Pentose Phosphate Pathway"
+    ],
+    "50676": [
+      "Pentose Phosphate Pathway"
+    ],
+    "50677": [
+      "Pentose Phosphate Pathway"
+    ],
+    "50678": [
+      "Pentose Phosphate Pathway"
+    ],
+    "50679": [
+      "Pentose Phosphate Pathway"
+    ],
+    "50680": [
+      "Pentose Phosphate Pathway"
+    ],
+    "50681": [
+      "Pentose Phosphate Pathway"
+    ],
+    "50683": [
+      "Pentose Phosphate Pathway"
+    ],
+    "50684": [
+      "Pentose Phosphate Pathway"
+    ],
+    "50685": [
+      "Pentose Phosphate Pathway"
+    ],
+    "50686": [
+      "Pentose Phosphate Pathway"
+    ],
+    "50687": [
+      "Pentose Phosphate Pathway"
+    ],
+    "50688": [
+      "Pentose Phosphate Pathway"
+    ],
+    "50689": [
+      "Pentose Phosphate Pathway"
+    ],
+    "50690": [
+      "Pentose Phosphate Pathway"
+    ],
+    "50691": [
+      "Pentose Phosphate Pathway"
+    ],
+    "50692": [
+      "Pentose Phosphate Pathway"
+    ],
+    "50698": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "50699": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "50700": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "97001": [],
+    "98001": [
+      "Citric Acid Cycle"
+    ],
+    "98150": [
+      "Pyruvate Oxidation"
+    ],
+    "98162": [
+      "Citric Acid Cycle"
+    ],
+    "99001": [],
+    "99002": [],
+    "99008": [
+      "Purine Degradation"
+    ],
+    "99009": [
+      "Purine Degradation"
+    ],
+    "99010": [
+      "Purine Degradation"
+    ],
+    "99011": [
+      "Purine Degradation"
+    ],
+    "99012": [
+      "Purine Degradation"
+    ],
+    "99014": [
+      "Purine Degradation"
+    ],
+    "99025": [
+      "Glyoxylate Cycle"
+    ],
+    "99026": [
+      "Glyoxylate Cycle"
+    ],
+    "99027": [
+      "Glyoxylate Cycle"
+    ],
+    "99035": [
+      "Purine Biosynthesis"
+    ],
+    "99036": [
+      "Arginine Metabolism"
+    ],
+    "99038": [
+      "Arginine Metabolism"
+    ],
+    "99039": [
+      "Arginine Metabolism"
+    ],
+    "99040": [
+      "Arginine Metabolism"
+    ],
+    "99045": [
+      "Pyrimidine Biosynthesis"
+    ],
+    "99046": [
+      "Pyrimidine Biosynthesis"
+    ],
+    "99048": [
+      "Pyrimidine Biosynthesis"
+    ],
+    "99050": [
+      "Light Reactions"
+    ],
+    "199001": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "199002": [
+      "Fatty Acid Biosynthesis"
+    ],
+    "199111": [
+      "Purine Degradation"
+    ],
+    "210001": [
+      "Pyrimidine Biosynthesis"
+    ],
+    "210002": [
+      "Pyrimidine Biosynthesis"
+    ],
+    "210003": [
+      "Pyrimidine Biosynthesis"
+    ],
+    "210004": [
+      "Pyrimidine Biosynthesis"
+    ],
+    "210005": [
+      "Pyrimidine Biosynthesis"
+    ],
+    "210006": [
+      "Pyrimidine Biosynthesis"
+    ],
+    "210007": [
+      "Pyrimidine Biosynthesis"
+    ],
+    "210008": [
+      "Deoxyribonucleotide Biosynthesis"
+    ],
+    "210009": [
+      "Deoxyribonucleotide Biosynthesis"
+    ],
+    "210010": [
+      "Deoxyribonucleotide Biosynthesis"
+    ],
+    "210011": [
+      "Deoxyribonucleotide Biosynthesis"
+    ],
+    "210012": [
+      "Deoxyribonucleotide Biosynthesis"
+    ],
+    "210013": [
+      "Deoxyribonucleotide Biosynthesis"
+    ],
+    "210014": [
+      "Pyrimidine Degradation"
+    ],
+    "210015": [
+      "Pyrimidine Degradation"
+    ],
+    "210016": [
+      "Pyrimidine Degradation"
+    ],
+    "210017": [
+      "Pyrimidine Degradation"
+    ],
+    "210018": [
+      "Pyrimidine Degradation"
+    ],
+    "210019": [
+      "Pyrimidine Degradation"
+    ],
+    "210020": [
+      "Pyrimidine Degradation"
+    ],
+    "210021": [
+      "Pyrimidine Degradation"
+    ],
+    "210022": [
+      "Pyrimidine Degradation"
+    ],
+    "210023": [
+      "Pyrimidine Degradation"
+    ],
+    "210024": [
+      "Pyrimidine Degradation"
+    ],
+    "210025": [
+      "Pyrimidine Degradation"
+    ],
+    "210026": [
+      "Pyrimidine Degradation"
+    ],
+    "210027": [
+      "Pyrimidine Degradation"
+    ],
+    "210028": [
+      "Pyrimidine Degradation"
+    ],
+    "210029": [
+      "Pyrimidine Biosynthesis"
+    ],
+    "210030": [
+      "Pyrimidine Biosynthesis"
+    ],
+    "210031": [
+      "Pyrimidine Biosynthesis"
+    ],
+    "210032": [
+      "Pyrimidine Biosynthesis"
+    ],
+    "210033": [
+      "Pyrimidine Biosynthesis"
+    ],
+    "210034": [
+      "Pyrimidine Biosynthesis"
+    ],
+    "210035": [
+      "Pyrimidine Biosynthesis"
+    ],
+    "210036": [
+      "Pyrimidine Biosynthesis"
+    ],
+    "210037": [
+      "Pyrimidine Biosynthesis"
+    ],
+    "210038": [
+      "Pyrimidine Biosynthesis"
+    ],
+    "210039": [
+      "Pyrimidine Biosynthesis"
+    ],
+    "210040": [
+      "Pyrimidine Biosynthesis"
+    ],
+    "210041": [
+      "Pyrimidine Biosynthesis"
+    ],
+    "210042": [
+      "Pyrimidine Biosynthesis"
+    ],
+    "210043": [
+      "Pyrimidine Biosynthesis"
+    ],
+    "210048": [
+      "Pyrimidine Biosynthesis"
+    ],
+    "210049": [
+      "Pyrimidine Biosynthesis"
+    ],
+    "210050": [
+      "Pyrimidine Biosynthesis"
+    ],
+    "210051": [
+      "Pyrimidine Biosynthesis"
+    ],
+    "210052": [
+      "Deoxyribonucleotide Biosynthesis"
+    ],
+    "210053": [
+      "Deoxyribonucleotide Biosynthesis"
+    ],
+    "210058": [
+      "Deoxyribonucleotide Biosynthesis"
+    ],
+    "210059": [
+      "Deoxyribonucleotide Biosynthesis"
+    ],
+    "210060": [
+      "Deoxyribonucleotide Biosynthesis"
+    ],
+    "210062": [
+      "Deoxyribonucleotide Biosynthesis"
+    ],
+    "210063": [
+      "Deoxyribonucleotide Biosynthesis"
+    ],
+    "210064": [
+      "Deoxyribonucleotide Biosynthesis"
+    ],
+    "210067": [
+      "Deoxyribonucleotide Biosynthesis"
+    ],
+    "210068": [
+      "Deoxyribonucleotide Biosynthesis"
+    ],
+    "210074": [
+      "Deoxyribonucleotide Biosynthesis"
+    ],
+    "210078": [
+      "Pyrimidine Degradation"
+    ],
+    "210080": [
+      "Pyrimidine Degradation"
+    ],
+    "210083": [
+      "Pyrimidine Degradation"
+    ],
+    "210084": [
+      "Pyrimidine Degradation"
+    ],
+    "210085": [
+      "Pyrimidine Degradation"
+    ],
+    "210086": [
+      "Pyrimidine Degradation"
+    ],
+    "210087": [
+      "Pyrimidine Degradation"
+    ],
+    "210088": [
+      "Pyrimidine Degradation"
+    ],
+    "224001": [
+      "Pyrimidine Degradation"
+    ],
+    "224002": [
+      "Pyrimidine Degradation"
+    ],
+    "224003": [
+      "Pyrimidine Degradation"
+    ],
+    "224004": [
+      "Pyrimidine Degradation"
+    ],
+    "224006": [
+      "Pyrimidine Degradation"
+    ],
+    "224007": [
+      "Pyrimidine Degradation"
+    ],
+    "224008": [
+      "Pyrimidine Degradation"
+    ],
+    "224009": [
+      "Pyrimidine Degradation"
+    ],
+    "224010": [
+      "Pyrimidine Degradation"
+    ],
+    "224012": [
+      "Pyrimidine Degradation"
+    ],
+    "224013": [
+      "Pyrimidine Degradation"
+    ],
+    "224014": [
+      "Pyrimidine Degradation"
+    ],
+    "224015": [
+      "Pyrimidine Degradation"
+    ],
+    "224017": [
+      "Pyrimidine Degradation"
+    ],
+    "224018": [
+      "Pyrimidine Degradation"
+    ],
+    "224019": [
+      "Pyrimidine Degradation"
+    ],
+    "224020": [
+      "Pyrimidine Degradation"
+    ],
+    "224021": [
+      "Pyrimidine Degradation"
+    ],
+    "224022": [
+      "Pyrimidine Degradation"
+    ],
+    "224023": [
+      "Pyrimidine Degradation"
+    ],
+    "224025": [
+      "Pyrimidine Degradation"
+    ],
+    "224027": [
+      "Pyrimidine Degradation"
+    ],
+    "224030": [
+      "Pyrimidine Degradation"
+    ],
+    "224037": [
+      "Pyrimidine Degradation"
+    ],
+    "224038": [
+      "Pyrimidine Degradation"
+    ],
+    "224055": [
+      "Pyrimidine Degradation"
+    ],
+    "224056": [
+      "Pyrimidine Degradation"
+    ],
+    "224057": [
+      "Pyrimidine Degradation"
+    ],
+    "224058": [
+      "Pyrimidine Degradation"
+    ],
+    "224059": [
+      "Pyrimidine Degradation"
+    ],
+    "224060": [
+      "Pyrimidine Degradation"
+    ],
+    "224061": [
+      "Pyrimidine Degradation"
+    ],
+    "224062": [
+      "Pyrimidine Degradation"
+    ],
+    "224063": [
+      "Pyrimidine Degradation"
+    ],
+    "224064": [
+      "Pyrimidine Degradation"
+    ],
+    "224065": [
+      "Pyrimidine Degradation"
+    ],
+    "224066": [
+      "Pyrimidine Degradation"
+    ],
+    "224067": [
+      "Pyrimidine Degradation"
+    ],
+    "224068": [
+      "Pyrimidine Degradation"
+    ],
+    "224069": [
+      "Pyrimidine Degradation"
+    ],
+    "224070": [
+      "Pyrimidine Degradation"
+    ],
+    "224071": [
+      "Pyrimidine Degradation"
+    ],
+    "224072": [
+      "Pyrimidine Degradation"
+    ],
+    "224073": [
+      "Pyrimidine Degradation"
+    ],
+    "224074": [
+      "Pyrimidine Degradation"
+    ],
+    "224075": [
+      "Pyrimidine Degradation"
+    ],
+    "224076": [
+      "Pyrimidine Degradation"
+    ],
+    "224077": [
+      "Pyrimidine Degradation"
+    ],
+    "224078": [
+      "Pyrimidine Degradation"
+    ],
+    "224079": [
+      "Pyrimidine Degradation"
+    ],
+    "224080": [
+      "Pyrimidine Degradation"
+    ],
+    "224081": [
+      "Pyrimidine Degradation"
+    ],
+    "224084": [
+      "Pyrimidine Degradation"
+    ],
+    "224085": [
+      "Pyrimidine Degradation"
+    ],
+    "224090": [
+      "Pyrimidine Degradation"
+    ],
+    "227001": [
+      "Pyrimidine Degradation"
+    ],
+    "227003": [
+      "Pyrimidine Degradation"
+    ],
+    "227004": [
+      "Pyrimidine Degradation"
+    ],
+    "227005": [
+      "Pyrimidine Degradation"
+    ],
+    "227006": [
+      "Pyrimidine Degradation"
+    ],
+    "227007": [
+      "Pyrimidine Degradation"
+    ],
+    "227009": [
+      "Pyrimidine Degradation"
+    ],
+    "227010": [
+      "Pyrimidine Degradation"
+    ],
+    "227014": [
+      "Pyrimidine Degradation"
+    ],
+    "227015": [
+      "Pyrimidine Degradation"
+    ],
+    "227016": [
+      "Pyrimidine Degradation"
+    ],
+    "227019": [
+      "Pyrimidine Degradation"
+    ],
+    "227020": [
+      "Pyrimidine Degradation"
+    ],
+    "227021": [
+      "Pyrimidine Degradation"
+    ],
+    "227023": [
+      "Pyrimidine Degradation"
+    ],
+    "227024": [
+      "Pyrimidine Degradation"
+    ],
+    "227028": [
+      "Pyrimidine Degradation"
+    ],
+    "227029": [
+      "Pyrimidine Degradation"
+    ],
+    "540001": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "540002": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "540003": [
+      "Starch & Sucrose Metabolism"
+    ],
+    "540004": [
+      "Fermentation"
+    ],
+    "540005": [
+      "Fermentation"
+    ],
+    "540019": [
+      "Arginine Metabolism"
+    ],
+    "540020": [
+      "Arginine Metabolism"
+    ],
+    "540021": [
+      "Pyrimidine Biosynthesis"
+    ],
+    "540022": [
+      "Pyrimidine Biosynthesis"
+    ]
+  },
+  "referenceLinks": {
+    "440": "Repeated metabolite / compartment connection",
+    "13394": "Repeated metabolite / compartment connection",
+    "99001": "Repeated metabolite / compartment connection",
+    "99002": "Repeated metabolite / compartment connection"
+  },
+  "bindings": {
+    "reactions": {
+      "plant-psii": [
+        12008,
+        18
+      ],
+      "plant-b6f": [
+        12015,
+        50
+      ],
+      "plant-psi": [
+        12022,
+        104
+      ],
+      "plant-fnr": [
+        12027,
+        391
+      ],
+      "plant-photo-atp": [
+        12038,
+        174,
+        199,
+        370,
+        99050
+      ],
+      "plant-rubisco-c": [
+        12049
+      ],
+      "plant-calvin-pgk": [
+        12053,
+        12052,
+        172
+      ],
+      "plant-calvin-gapdh": [
+        12059,
+        198
+      ],
+      "plant-calvin-regeneration": [
+        12065
+      ],
+      "plant-prk": [
+        12067,
+        12066
+      ],
+      "plant-plastid-ald": [
+        12080
+      ],
+      "plant-plastid-tpi": [
+        12104,
+        12103
+      ],
+      "plant-plastid-fbp": [
+        12084,
+        12083
+      ],
+      "plant-plastid-pgi": [
+        12090,
+        12089
+      ],
+      "plant-plastid-pgm": [
+        12092
+      ],
+      "plant-agpase": [
+        12094,
+        12093,
+        90
+      ],
+      "plant-starch-synthase": [
+        12100
+      ],
+      "plant-amylase": [
+        13170,
+        13169
+      ],
+      "plant-dpe2": [
+        13177,
+        13176,
+        179
+      ],
+      "plant-starch-phosphorylase": [
+        13183,
+        13182
+      ],
+      "plant-sucrose-ald": [
+        12212
+      ],
+      "plant-sucrose-fbp": [
+        12214
+      ],
+      "plant-sucrose-pgm": [
+        12248,
+        12091
+      ],
+      "plant-sucrose-udpg": [
+        12250
+      ],
+      "plant-sps": [
+        12256
+      ],
+      "plant-spp": [
+        12226
+      ],
+      "plant-rubisco-o": [
+        12269
+      ],
+      "plant-pglp": [
+        12275,
+        12274
+      ],
+      "plant-gox": [
+        12284
+      ],
+      "plant-ggat": [
+        12290
+      ],
+      "plant-gdc": [
+        12375
+      ],
+      "plant-sgat": [
+        12307
+      ],
+      "plant-hpr": [
+        12313
+      ],
+      "plant-glyk": [
+        12335,
+        12334
+      ],
+      "plant-nr": [
+        12344
+      ],
+      "plant-nir": [
+        12352,
+        12351
+      ],
+      "plant-gs": [
+        12195,
+        12194
+      ],
+      "plant-gogat": [
+        12201,
+        12200
+      ],
+      "plant-otc": [
+        13059,
+        13058
+      ],
+      "plant-ass": [
+        13063,
+        13062,
+        206,
+        220
+      ],
+      "plant-asl": [
+        13069
+      ],
+      "plant-arginase": [
+        221
+      ],
+      "plant-urease": [
+        224
+      ],
+      "plant-cps": [
+        21,
+        20
+      ],
+      "plant-galk": [
+        238,
+        237,
+        241
+      ],
+      "plant-usp": [
+        243,
+        242,
+        246
+      ],
+      "plant-gale": [
+        248,
+        247
+      ],
+      "plant-mannose-hk": [
+        12545
+      ],
+      "plant-mpi": [
+        12551
+      ],
+      "plant-fructokinase": [
+        12554
+      ],
+      "plant-pdc": [
+        12516
+      ],
+      "plant-adh": [
+        878
+      ],
+      "plant-ldh": [
+        12529
+      ],
+      "plant-aldh1": [
+        885
+      ],
+      "plant-aldh2": [
+        893
+      ],
+      "plant-acss": [
+        13352
+      ],
+      "plant-glyox-cs": [
+        48
+      ],
+      "plant-glyox-aco": [
+        54
+      ],
+      "plant-icl": [
+        56
+      ],
+      "plant-ms": [
+        59
+      ],
+      "plant-glyox-mdh": [
+        63
+      ],
+      "plant-acox": [
+        131
+      ],
+      "plant-ech": [
+        122
+      ],
+      "plant-had": [
+        126
+      ],
+      "plant-kat": [
+        175
+      ],
+      "plant-acc": [
+        107,
+        402,
+        106
+      ],
+      "plant-mcat": [
+        115,
+        404
+      ],
+      "plant-kas": [
+        256,
+        155,
+        167
+      ],
+      "plant-kar": [
+        125,
+        124
+      ],
+      "plant-had-acp": [
+        10,
+        4
+      ],
+      "plant-enr": [
+        25,
+        17
+      ],
+      "plant-fat": [
+        151,
+        150
+      ],
+      "plant-sterol-thiolase": [
+        12715
+      ],
+      "plant-sterol-hmgcs": [
+        12721
+      ],
+      "plant-sterol-hmgcr": [
+        12727
+      ],
+      "plant-sterol-mva": [
+        12733
+      ],
+      "plant-sterol-sqs": [
+        12739
+      ],
+      "plant-sterol-cas": [
+        12741
+      ],
+      "plant-sterol-mod": [
+        12743
+      ],
+      "plant-gpat": [
+        12701,
+        13
+      ],
+      "plant-lpat": [
+        12675,
+        19
+      ],
+      "plant-pap": [
+        12681,
+        30
+      ],
+      "plant-dgat": [
+        12687,
+        32
+      ],
+      "plant-phospholipids": [
+        12694,
+        27
+      ],
+      "plant-prpps": [
+        12161,
+        12160
+      ],
+      "plant-ppat": [
+        12167,
+        12166
+      ],
+      "plant-purine-ring": [
+        12173,
+        12172
+      ],
+      "plant-adss": [
+        12177,
+        12176
+      ],
+      "plant-adsl": [
+        12183,
+        12182
+      ],
+      "plant-ampd": [
+        12956
+      ],
+      "plant-impdh": [
+        12962
+      ],
+      "plant-xmpp": [
+        12968
+      ],
+      "plant-xnh": [
+        12976
+      ],
+      "plant-xdh": [
+        12982
+      ],
+      "plant-uox": [
+        12361
+      ],
+      "plant-hiu": [
+        12367
+      ],
+      "plant-aln": [
+        13295
+      ],
+      "plant-aah": [
+        13299
+      ],
+      "plant-uah": [
+        13305
+      ],
+      "plant-atcase": [
+        12767,
+        99046
+      ],
+      "plant-dhoase": [
+        12789,
+        540022
+      ],
+      "plant-dhodh": [
+        12794,
+        415
+      ],
+      "plant-oprt": [
+        210030,
+        210029
+      ],
+      "plant-ompdc": [
+        210035,
+        210034
+      ],
+      "plant-umpk": [
+        210039,
+        210038
+      ],
+      "plant-ctps": [
+        210049,
+        210048
+      ],
+      "plant-rnr": [
+        210058
+      ],
+      "plant-ndpk": [
+        210060
+      ],
+      "plant-dut": [
+        210062
+      ],
+      "plant-tyms": [
+        210067
+      ],
+      "plant-dtmpk": [
+        330
+      ],
+      "plant-dtdpk": [
+        210074,
+        210043,
+        210059,
+        357
+      ],
+      "plant-nsh": [
+        210084,
+        210083
+      ],
+      "plant-pyd1-u": [
+        224006,
+        210086
+      ],
+      "plant-pyd1-t": [
+        338,
+        210088
+      ],
+      "plant-pyd2-u": [
+        224008
+      ],
+      "plant-pyd2-t": [
+        224018,
+        224007,
+        224017,
+        356
+      ],
+      "plant-pyd3-u": [
+        224012
+      ],
+      "plant-pyd3-t": [
+        224022,
+        224021
+      ],
+      "plant-shared-hk": [
+        50525,
+        50528,
+        178
+      ],
+      "plant-shared-pgi": [
+        50531,
+        50532
+      ],
+      "plant-shared-pfk": [
+        50534,
+        50537
+      ],
+      "plant-shared-fbp": [
+        50538,
+        50539,
+        50540
+      ],
+      "plant-shared-tpi": [
+        50545,
+        50546
+      ],
+      "plant-shared-ald": [
+        50547
+      ],
+      "plant-shared-gapdh": [
+        50548,
+        50550,
+        50555,
+        50556
+      ],
+      "plant-shared-pgk": [
+        50558,
+        50561,
+        50562
+      ],
+      "plant-shared-pgm": [
+        50565,
+        50564
+      ],
+      "plant-shared-eno": [
+        50567,
+        50569
+      ],
+      "plant-shared-pk": [
+        50570,
+        50572
+      ],
+      "plant-shared-pdh": [
+        50595,
+        50597,
+        50606
+      ],
+      "plant-shared-cs": [
+        50617,
+        50619,
+        50621,
+        50623
+      ],
+      "plant-shared-aco": [
+        50624,
+        50625,
+        50626,
+        50628,
+        50630,
+        50631
+      ],
+      "plant-shared-idh": [
+        50633,
+        50634,
+        50636,
+        50637
+      ],
+      "plant-shared-akg": [
+        50638,
+        50639,
+        50641,
+        50643,
+        50645,
+        50646,
+        50647,
+        50650
+      ],
+      "plant-shared-scs": [
+        50651,
+        50653,
+        50654,
+        50657
+      ],
+      "plant-shared-sdh": [
+        50658,
+        50659
+      ],
+      "plant-shared-fum": [
+        50662,
+        50664
+      ],
+      "plant-shared-mdh": [
+        50667,
+        50668,
+        50670
+      ],
+      "plant-shared-g6pd": [
+        50671,
+        50672,
+        50675
+      ],
+      "plant-shared-lactonase": [
+        50677,
+        50678,
+        50680
+      ],
+      "plant-shared-6pgd": [
+        50683,
+        50686,
+        50691
+      ],
+      "plant-shared-rpi": [
+        50689,
+        50692,
+        13011
+      ],
+      "plant-shared-pgmut": [
+        50699,
+        50700
+      ],
+      "plant-shared-glycerol-kinase": [
+        50584
+      ],
+      "plant-shared-gmps": [],
+      "plant-shared-pc": [
+        265
+      ],
+      "plant-shared-me": [
+        309
+      ],
+      "plant-shared-dhfr": [
+        342
+      ],
+      "plant-shared-shmt": [
+        354
+      ],
+      "plant-shared-pepck": [
+        274,
+        278
+      ],
+      "plant-shared-cyt-mdh": [
+        298
+      ],
+      "plant-shared-acl": [
+        12494
+      ],
+      "plant-shared-complex1": [
+        197
+      ],
+      "plant-shared-complex3": [
+        269
+      ],
+      "plant-shared-resp": [
+        510
+      ],
+      "plant-aprt": [
+        12950
+      ],
+      "plant-hprt": [
+        13360
+      ],
+      "plant-gprt": [
+        13368
+      ],
+      "plant-gmps": [
+        13376
+      ],
+      "plant-gmpp": [
+        13382
+      ],
+      "plant-gda": [
+        13388
+      ],
+      "plant-inh": [
+        99010
+      ],
+      "plant-lipase": [
+        12582
+      ],
+      "plant-acs": [
+        12588
+      ],
+      "plant-decr": [
+        142
+      ],
+      "plant-eci": [
+        147
+      ],
+      "plant-tkt1": [
+        13013
+      ],
+      "plant-tal": [
+        13019
+      ],
+      "plant-tkt2": [
+        13027
+      ],
+      "plant-elongase": [
+        13155
+      ],
+      "plant-acetyltransferase": [
+        170
+      ],
+      "plant-cdd": [
+        210080
+      ],
+      "plant-tk": [
+        103
+      ],
+      "plant-tnsh": [
+        224001
+      ],
+      "plant-agt2": [
+        224030
+      ],
+      "plant-bat": [
+        227003
+      ],
+      "plant-aldh6-m": [
+        227005
+      ],
+      "plant-aldh6-a": [
+        227029
+      ],
+      "plant-prop-ox": [
+        227014
+      ],
+      "plant-prop-hyd": [
+        227019
+      ],
+      "plant-hdh1": [
+        227024
+      ],
+      "plant-tpt": [
+        12239,
+        393
+      ],
+      "plant-plgg1": [
+        12296,
+        395
+      ],
+      "plant-nitr": [
+        12350,
+        397,
+        426
+      ],
+      "plant-mex1": [
+        13174,
+        394
+      ],
+      "plant-sweet": [
+        540003
+      ],
+      "plant-succinate-trans": [
+        12662
+      ],
+      "plant-glycine-trans": [
+        12373
+      ],
+      "plant-serine-trans": [
+        12381
+      ],
+      "plant-arginine-trans": [
+        230
+      ],
+      "plant-ornithine-trans": [
+        231
+      ],
+      "plant-ammonium-trans": [
+        232
+      ],
+      "plant-urate-trans": [
+        12988
+      ],
+      "plant-glyoxylate-trans": [
+        102
+      ],
+      "plant-mpc": [
+        50589,
+        399
+      ],
+      "plant-aac": [
+        515,
+        398
+      ],
+      "plant-pic": [
+        516,
+        414
+      ],
+      "plant-citrate-trans": [
+        409,
+        408
+      ],
+      "plant-dic": [
+        412,
+        401
+      ],
+      "plant-dtc": [
+        413,
+        400
+      ],
+      "plant-cat": [
+        12300,
+        60
+      ],
+      "plant-gpd2": [
+        410,
+        411
+      ],
+      "plant-gpd1": [
+        50583
+      ]
+    },
+    "molecules": {
+      "Glucose": [
+        50522,
+        13175
+      ],
+      "Glucose 6-phosphate": [
+        50529,
+        12075,
+        12244
+      ],
+      "Fructose 6-phosphate": [
+        50530,
+        12074,
+        12257,
+        13022
+      ],
+      "Fructose 1,6-bisphosphate": [
+        50533,
+        12073,
+        12207
+      ],
+      "Glyceraldehyde 3-phosphate": [
+        50543,
+        12046,
+        12081,
+        13016
+      ],
+      "Dihydroxyacetone phosphate": [
+        50544,
+        12072,
+        211
+      ],
+      "1,3-Bisphosphoglycerate": [
+        50549,
+        12045
+      ],
+      "3-Phosphoglycerate": [
+        50557,
+        12044
+      ],
+      "2-Phosphoglycerate": [
+        50563
+      ],
+      "Phosphoenolpyruvate": [
+        50566,
+        271
+      ],
+      "Pyruvate": [
+        50571,
+        50592
+      ],
+      "Glycerol 3-phosphate": [
+        50576,
+        12663,
+        209
+      ],
+      "Glycerol": [
+        50581,
+        12585
+      ],
+      "Acetyl-CoA": [
+        50596,
+        12490,
+        12706,
+        12716,
+        42,
+        94,
+        420
+      ],
+      "Oxaloacetate": [
+        50608,
+        43,
+        276
+      ],
+      "L-Malate": [
+        50609,
+        57,
+        287
+      ],
+      "Fumarate": [
+        50610,
+        12184,
+        99040
+      ],
+      "Succinate": [
+        50611,
+        99026
+      ],
+      "Citrate": [
+        50612,
+        12489,
+        44,
+        116
+      ],
+      "cis-Aconitate": [
+        50613
+      ],
+      "Isocitrate": [
+        50614,
+        45
+      ],
+      "α-Ketoglutarate": [
+        50615,
+        12293
+      ],
+      "Succinyl-CoA": [
+        50616
+      ],
+      "6-Phosphogluconolactone": [
+        50676
+      ],
+      "6-Phosphogluconate": [
+        50681
+      ],
+      "Ribulose 5-phosphate": [
+        50688,
+        12047
+      ],
+      "Ribose 5-phosphate": [
+        50690,
+        12154
+      ],
+      "Glucose 1-phosphate": [
+        50698,
+        12076,
+        12245
+      ],
+      "ATP": [
+        50526,
+        50535,
+        50586,
+        12041,
+        12054,
+        12068,
+        12095,
+        12162,
+        12336,
+        12546,
+        12555,
+        1061,
+        1067,
+        180,
+        239,
+        263,
+        210040,
+        224064,
+        224067,
+        224070,
+        224079,
+        159,
+        50560,
+        50574,
+        12734
+      ],
+      "ADP": [
+        50527,
+        50536,
+        50587,
+        12056,
+        12070,
+        12101,
+        12338,
+        12548,
+        12557,
+        519,
+        1051,
+        181,
+        240,
+        210041,
+        224065,
+        224068,
+        224071,
+        224080,
+        334,
+        50559,
+        50575
+      ],
+      "Pi": [
+        50541,
+        12087,
+        12217,
+        12229,
+        12278,
+        12684,
+        12770,
+        12971,
+        13184,
+        13385,
+        1069,
+        1070,
+        99038,
+        158,
+        257,
+        301,
+        224062,
+        12240,
+        12242
+      ],
+      "NAD+": [
+        50579,
+        50602,
+        50640,
+        50666,
+        12316,
+        12347,
+        12532,
+        12963,
+        12983,
+        127,
+        64,
+        881,
+        891,
+        85,
+        187,
+        300,
+        364
+      ],
+      "CoA-SH": [
+        50603,
+        50620,
+        50642,
+        50656,
+        12672,
+        12718,
+        15,
+        34,
+        51,
+        205,
+        227021,
+        421
+      ],
+      "CO2": [
+        50604,
+        50635,
+        50644,
+        50687,
+        12050,
+        12368,
+        12519,
+        98001,
+        273,
+        281,
+        307,
+        210036
+      ],
+      "FAD": [
+        50660,
+        208
+      ],
+      "NADP+": [
+        50673,
+        50684,
+        144,
+        305,
+        137,
+        164,
+        345
+      ],
+      "NADPH": [
+        12025
+      ],
+      "Ribulose 1,5-bisphosphate": [
+        12043
+      ],
+      "ADP-Glucose": [
+        12077
+      ],
+      "Starch": [
+        12078
+      ],
+      "PPi": [
+        12097,
+        12253,
+        12697,
+        12953,
+        13363,
+        13371,
+        245,
+        210032,
+        210064
+      ],
+      "PRPP": [
+        12155,
+        12951,
+        13361,
+        13369,
+        210031
+      ],
+      "5-Phosphoribosylamine": [
+        12156
+      ],
+      "IMP": [
+        12157,
+        12946
+      ],
+      "Adenylosuccinate": [
+        12158
+      ],
+      "AMP": [
+        12159,
+        12164,
+        12945
+      ],
+      "Glutamine": [
+        12168,
+        12192
+      ],
+      "NH4+": [
+        12191,
+        12959,
+        13391,
+        224056
+      ],
+      "Sucrose 6-phosphate": [
+        12209
+      ],
+      "Sucrose": [
+        12210,
+        540001
+      ],
+      "UDP-Glucose": [
+        12246
+      ],
+      "UTP": [
+        12251,
+        244,
+        210004
+      ],
+      "UDP": [
+        12259,
+        210003
+      ],
+      "2-Phosphoglycolate": [
+        12261
+      ],
+      "Glycolate": [
+        12262,
+        12280
+      ],
+      "Glyoxylate": [
+        12281,
+        13293,
+        46
+      ],
+      "Glycine": [
+        12282,
+        350,
+        12370
+      ],
+      "Glutamate": [
+        12291,
+        12193
+      ],
+      "Serine": [
+        12303,
+        12371,
+        352
+      ],
+      "Hydroxypyruvate": [
+        12304
+      ],
+      "Glycerate": [
+        12305,
+        12324
+      ],
+      "Nitrate": [
+        12340
+      ],
+      "Nitrite": [
+        12341,
+        12342
+      ],
+      "Reduced ferredoxin": [
+        12353
+      ],
+      "Oxidized ferredoxin": [
+        12355,
+        12204
+      ],
+      "Urate": [
+        12357,
+        12974
+      ],
+      "5-Hydroxyisourate": [
+        12358
+      ],
+      "Allantoin": [
+        12359
+      ],
+      "L-Lactate": [
+        12527,
+        52
+      ],
+      "Mannose": [
+        12541
+      ],
+      "Mannose 6-phosphate": [
+        12542
+      ],
+      "Fructose": [
+        12552
+      ],
+      "Fatty acids": [
+        12579
+      ],
+      "Lysophosphatidate": [
+        12664
+      ],
+      "Phosphatidate": [
+        12665
+      ],
+      "Diacylglycerol": [
+        12666
+      ],
+      "Triacylglycerol": [
+        12667
+      ],
+      "Glycerophospholipids": [
+        12692
+      ],
+      "CTP": [
+        12695,
+        210005
+      ],
+      "Acetoacetyl-CoA": [
+        12707
+      ],
+      "HMG-CoA": [
+        12708
+      ],
+      "Mevalonate": [
+        12709
+      ],
+      "IPP / DMAPP": [
+        12710
+      ],
+      "Squalene": [
+        12711
+      ],
+      "Cycloartenol": [
+        12712
+      ],
+      "Phytosterols": [
+        12713
+      ],
+      "Aspartate": [
+        12768
+      ],
+      "Dihydroorotate": [
+        12772
+      ],
+      "XMP": [
+        12947
+      ],
+      "Xanthosine": [
+        12948
+      ],
+      "Xanthine": [
+        12973
+      ],
+      "Erythrose 4-phosphate": [
+        13009
+      ],
+      "Maltose": [
+        13167,
+        13168
+      ],
+      "Allantoate": [
+        13291
+      ],
+      "Ureidoglycolate": [
+        13292
+      ],
+      "Hypoxanthine": [
+        13357
+      ],
+      "GMP": [
+        13374
+      ],
+      "Ornithine": [
+        13054,
+        218
+      ],
+      "Citrulline": [
+        13055
+      ],
+      "Argininosuccinate": [
+        13056
+      ],
+      "Arginine": [
+        13057,
+        215
+      ],
+      "Fatty acyl-CoA": [
+        112,
+        26
+      ],
+      "trans-Δ2-Enoyl-CoA": [
+        118
+      ],
+      "L-3-Hydroxyacyl-CoA": [
+        119
+      ],
+      "3-Ketoacyl-CoA": [
+        120
+      ],
+      "Ethanol": [
+        872,
+        65
+      ],
+      "Acetaldehyde": [
+        877,
+        887
+      ],
+      "Acetate": [
+        883,
+        889
+      ],
+      "Carbamoyl aspartate": [
+        540021,
+        99045
+      ],
+      "Urea": [
+        540019,
+        222
+      ],
+      "Carbamoyl phosphate": [
+        99036
+      ],
+      "Galactose": [
+        233
+      ],
+      "Galactose 1-phosphate": [
+        234
+      ],
+      "UDP-Galactose": [
+        235
+      ],
+      "GTP": [
+        272,
+        284
+      ],
+      "GDP": [
+        280,
+        311
+      ],
+      "β-Ketoacyl-ACP": [
+        97
+      ],
+      "Hydroxyacyl-ACP": [
+        98
+      ],
+      "Enoyl-ACP": [
+        99
+      ],
+      "Acyl-ACP": [
+        100
+      ],
+      "Malonyl-CoA": [
+        160
+      ],
+      "Orotate": [
+        157
+      ],
+      "OMP": [
+        210001
+      ],
+      "UMP": [
+        210002
+      ],
+      "CDP": [
+        210006
+      ],
+      "dUDP": [
+        210008
+      ],
+      "dUTP": [
+        210009
+      ],
+      "dUMP": [
+        210010
+      ],
+      "dTMP": [
+        210011
+      ],
+      "dTDP": [
+        210012
+      ],
+      "dTTP": [
+        210013
+      ],
+      "Uridine": [
+        210015
+      ],
+      "Uracil": [
+        210016,
+        210019
+      ],
+      "Thymine": [
+        210018,
+        210021
+      ],
+      "Dihydrouracil": [
+        210020,
+        210025
+      ],
+      "Dihydrothymine": [
+        210022,
+        210028
+      ],
+      "3-Ureidopropionate": [
+        210023
+      ],
+      "β-Alanine": [
+        210024
+      ],
+      "3-Ureidoisobutyrate": [
+        210026
+      ],
+      "β-Aminoisobutyrate": [
+        210027
+      ],
+      "Propionyl-CoA": [
+        224038
+      ],
+      "PLP": [
+        355
+      ],
+      "Water": [
+        50568,
+        50622,
+        50627,
+        50629,
+        50663,
+        50679,
+        12002,
+        12085,
+        12215,
+        12227,
+        12276,
+        12298,
+        12583,
+        12682,
+        12790,
+        12957,
+        12969,
+        12977,
+        13171,
+        13296,
+        13300,
+        13306,
+        13383,
+        13389,
+        99012,
+        36,
+        123,
+        296,
+        226,
+        2,
+        152,
+        95,
+        210063,
+        105,
+        255,
+        261,
+        224002,
+        224010,
+        224013,
+        224020,
+        224023,
+        224055,
+        224058,
+        224061,
+        224084,
+        224090,
+        227020,
+        374,
+        430
+      ],
+      "Proton": [
+        50593,
+        50594,
+        12016,
+        12018,
+        12034,
+        12035,
+        1073,
+        1074,
+        192,
+        195,
+        196,
+        295
+      ],
+      "Plastocyanin": [
+        12004
+      ],
+      "Ferredoxin": [
+        12005
+      ],
+      "Oxygen": [
+        12270,
+        12285,
+        12362,
+        132,
+        293
+      ],
+      "Hydrogen peroxide": [
+        12287,
+        12364,
+        133,
+        227016
+      ],
+      "Acyl-CoA": [
+        12670,
+        14,
+        33
+      ],
+      "Adenine": [
+        12944
+      ],
+      "Ribose": [
+        12979,
+        99011,
+        224059
+      ],
+      "Xylulose 5-phosphate": [
+        13007,
+        322
+      ],
+      "Sedoheptulose 7-phosphate": [
+        13008
+      ],
+      "18-Carbon acyl-CoA": [
+        13152
+      ],
+      "Very-long-chain acyl-CoA": [
+        13153
+      ],
+      "Glucan": [
+        13178
+      ],
+      "Extended glucan": [
+        13180
+      ],
+      "Guanine": [
+        13365
+      ],
+      "Guanosine": [
+        13373
+      ],
+      "Inosine": [
+        99008
+      ],
+      "cis-Δ3-Enoyl-CoA": [
+        136
+      ],
+      "2,4-Dienoyl-CoA": [
+        139
+      ],
+      "trans-Δ3-Enoyl-CoA": [
+        140
+      ],
+      "Ubiquinone": [
+        201,
+        72,
+        191,
+        154
+      ],
+      "Ubiquinol": [
+        203,
+        193,
+        148
+      ],
+      "Bicarbonate": [
+        262
+      ],
+      "Biotin": [
+        266
+      ],
+      "ACP": [
+        153
+      ],
+      "Acyl-malonyl-ACP": [
+        168
+      ],
+      "CMP": [
+        210007
+      ],
+      "Cytidine": [
+        210014
+      ],
+      "Thymidine": [
+        210017
+      ],
+      "Methylene-THF": [
+        210068
+      ],
+      "Dihydrofolate": [
+        329
+      ],
+      "Deoxyribose": [
+        224003
+      ],
+      "Malonate semialdehyde": [
+        224027
+      ],
+      "Methylmalonate semialdehyde": [
+        224037
+      ],
+      "3-Hydroxypropionyl-CoA": [
+        227009
+      ],
+      "3-Hydroxypropionate": [
+        227010
+      ],
+      "Tetrahydrofolate": [
+        340
+      ]
+    },
+    "groups": {
+      "22": [
+        "Bicarbonate",
+        "ATP"
+      ],
+      "108": [
+        "Bicarbonate",
+        "ATP"
+      ],
+      "227": [
+        "NH4+",
+        "CO2"
+      ],
+      "367": [
+        "CoA-SH",
+        "NAD+"
+      ],
+      "377": [
+        "Alanine",
+        "Serine",
+        "Cysteine",
+        "Threonine",
+        "Glycine",
+        "Tryptophan"
+      ],
+      "378": [
+        "Alanine",
+        "Cysteine",
+        "Tryptophan"
+      ],
+      "380": [
+        "Asparagine",
+        "Aspartate"
+      ],
+      "382": [
+        "Phenylalanine",
+        "Tyrosine"
+      ],
+      "384": [
+        "Isoleucine",
+        "Methionine",
+        "Threonine",
+        "Valine"
+      ],
+      "518": [
+        "Tryptophan",
+        "Phenylalanine",
+        "Tyrosine"
+      ],
+      "12003": [
+        "Plastoquinone",
+        "Plastoquinol"
+      ],
+      "12170": [
+        "Glutamate",
+        "PPi"
+      ],
+      "12174": [
+        "Glutamine",
+        "Aspartate",
+        "Glycine"
+      ],
+      "12178": [
+        "Aspartate",
+        "GTP"
+      ],
+      "12196": [
+        "Glutamate",
+        "ATP"
+      ],
+      "12202": [
+        "Reduced ferredoxin",
+        "α-Ketoglutarate"
+      ],
+      "12376": [
+        "Tetrahydrofolate",
+        "NAD+"
+      ],
+      "12495": [
+        "CoA-SH",
+        "ATP"
+      ],
+      "12589": [
+        "CoA-SH",
+        "ATP"
+      ],
+      "12591": [
+        "PPi",
+        "AMP"
+      ],
+      "12730": [
+        "CoA-SH",
+        "NADP+"
+      ],
+      "13064": [
+        "Aspartate",
+        "ATP"
+      ],
+      "13066": [
+        "PPi",
+        "AMP"
+      ],
+      "13158": [
+        "NADP+",
+        "CO2"
+      ],
+      "13302": [
+        "NH4+",
+        "CO2"
+      ],
+      "13308": [
+        "NH4+",
+        "CO2"
+      ],
+      "13353": [
+        "CoA-SH",
+        "ATP"
+      ],
+      "13355": [
+        "PPi",
+        "AMP"
+      ],
+      "13377": [
+        "Glutamine",
+        "ATP",
+        "Water"
+      ],
+      "13379": [
+        "Glutamate",
+        "PPi",
+        "AMP"
+      ],
+      "50553": [
+        "NAD+",
+        "Pi"
+      ],
+      "50554": [
+        "NADH",
+        "Proton"
+      ],
+      "50580": [
+        "NADH",
+        "Proton"
+      ],
+      "50605": [
+        "TPP",
+        "Lipoate",
+        "FAD"
+      ],
+      "50652": [
+        "GDP",
+        "ADP",
+        "Pi"
+      ],
+      "50655": [
+        "GTP",
+        "ATP"
+      ],
+      "50669": [
+        "NAD+",
+        "NADP+"
+      ],
+      "210050": [
+        "Glutamine",
+        "ATP",
+        "Water"
+      ],
+      "224014": [
+        "NH4+",
+        "CO2"
+      ],
+      "227001": [
+        "NH4+",
+        "CO2"
+      ],
+      "227006": [
+        "CoA-SH",
+        "NAD+"
+      ]
+    }
+  },
+  "availablePathways": [
+    "Fatty Acid Biosynthesis",
+    "Purine Degradation",
+    "Photorespiration",
+    "Glyoxylate Cycle",
+    "Deoxyribonucleotide Biosynthesis",
+    "Glycerophospholipid Biosynthesis",
+    "Triacylglycerol Metabolism",
+    "Light Reactions",
+    "Nitrogen Assimilation",
+    "Arginine Metabolism",
+    "Pyrimidine Biosynthesis",
+    "Fatty Acid β-Oxidation",
+    "Gluconeogenesis",
+    "Fermentation",
+    "NADH Shuttles",
+    "Pyrimidine Degradation",
+    "Acetate Metabolism",
+    "Oxidative Phosphorylation",
+    "Starch & Sucrose Metabolism",
+    "Calvin–Benson Cycle",
+    "Galactose Metabolism",
+    "Anaplerotic Reactions",
+    "Pentose Phosphate Pathway",
+    "Glycolysis",
+    "Amino Acid Catabolism",
+    "Pyruvate Oxidation",
+    "Purine Biosynthesis",
+    "Aromatic Amino Acid Biosynthesis",
+    "Citric Acid Cycle",
+    "Mannose Metabolism",
+    "Fructose Metabolism",
+    "Phytosterol Biosynthesis"
+  ]
+}

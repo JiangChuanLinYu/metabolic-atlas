@@ -39,7 +39,7 @@ test('restored invalid choices recover and valid extensions remain visible',()=>
   const a=app({group:'Animal',cell:'Hepatocyte',path:'Fructose Metabolism'});
   assert.equal(a.run('state.extra.has(0)'),true);
 });
-test('unfinished plant context cannot replace a completed diagram',()=>{const a=app();a.run("changeContext('Plant','General Plant Cell')");assert.equal(a.run('state.cell'),'Hepatocyte');});
+test('unknown plant profiles cannot replace a completed diagram',()=>{const a=app();a.run("changeContext('Plant','General Plant Cell')");assert.equal(a.run('state.cell'),'Hepatocyte');});
 
 test('hepatic ethanol diagram is selectable in the liver context',()=>{
  const a=app();assert.equal(a.run("available('Ethanol Metabolism')"),true);
@@ -52,4 +52,9 @@ test('animal menu has only liver and muscle contexts and removed saved cells rec
  const a=app();assert.deepEqual(Array.from(a.run('cells.Animal')),['Hepatocyte','Skeletal Muscle Cell']);
  assert.equal(app({group:'Animal',cell:'Renal Cell / Renal Cortex',path:'Glycolysis'}).run('state.cell'),'Hepatocyte');
  a.run("changeContext('Animal','Cardiomyocyte')");assert.equal(a.run('state.cell'),'Hepatocyte');
+});
+
+test('plant cell can be selected and restored with photosynthetic pathways',()=>{
+ const a=app();a.run("changeContext('Plant','C₃ Photosynthetic Cell')");assert.equal(a.run('state.cell'),'C₃ Photosynthetic Cell');assert.equal(a.run("available('Light Reactions')"),true);assert.equal(a.run("available('Urea Cycle')"),false);
+ assert.equal(app({group:'Plant',cell:'C₃ Photosynthetic Cell',path:'Light Reactions'}).run('state.cell'),'C₃ Photosynthetic Cell');
 });
