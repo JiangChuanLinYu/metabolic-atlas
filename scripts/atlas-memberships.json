@@ -1542,8 +1542,7 @@
     ],
     "440": [],
     "441": [
-      "Triacylglycerol Metabolism",
-      "Glycerophospholipid Biosynthesis"
+      "Triacylglycerol Metabolism"
     ],
     "442": [
       "Triacylglycerol Metabolism",
@@ -2097,7 +2096,8 @@
       "Triacylglycerol Metabolism"
     ],
     "576": [
-      "Triacylglycerol Metabolism"
+      "Triacylglycerol Metabolism",
+      "Glycerophospholipid Biosynthesis"
     ],
     "577": [
       "Triacylglycerol Metabolism"
@@ -2622,33 +2622,27 @@
     ],
     "706": [
       "Triacylglycerol Metabolism",
-      "Lipoprotein Transport",
-      "Fatty Acid β-Oxidation"
+      "Lipoprotein Transport"
     ],
     "707": [
       "Triacylglycerol Metabolism",
-      "Lipoprotein Transport",
-      "Fatty Acid β-Oxidation"
+      "Lipoprotein Transport"
     ],
     "708": [
       "Triacylglycerol Metabolism",
-      "Lipoprotein Transport",
-      "Fatty Acid β-Oxidation"
+      "Lipoprotein Transport"
     ],
     "709": [
       "Triacylglycerol Metabolism",
-      "Lipoprotein Transport",
-      "Fatty Acid β-Oxidation"
+      "Lipoprotein Transport"
     ],
     "710": [
       "Triacylglycerol Metabolism",
-      "Lipoprotein Transport",
-      "Fatty Acid β-Oxidation"
+      "Lipoprotein Transport"
     ],
     "711": [
       "Triacylglycerol Metabolism",
-      "Lipoprotein Transport",
-      "Fatty Acid β-Oxidation"
+      "Lipoprotein Transport"
     ],
     "712": [
       "Triacylglycerol Metabolism",
@@ -2656,20 +2650,18 @@
     ],
     "713": [
       "Triacylglycerol Metabolism",
-      "Lipoprotein Transport",
-      "Fatty Acid β-Oxidation"
+      "Lipoprotein Transport"
     ],
     "714": [
       "Triacylglycerol Metabolism",
-      "Lipoprotein Transport",
-      "Fatty Acid β-Oxidation"
+      "Lipoprotein Transport"
     ],
     "715": [
       "Purine Biosynthesis"
     ],
     "716": [
       "Triacylglycerol Metabolism",
-      "Fatty Acid β-Oxidation"
+      "Lipoprotein Transport"
     ],
     "717": [
       "Triacylglycerol Metabolism"
