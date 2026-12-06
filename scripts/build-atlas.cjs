@@ -64,8 +64,8 @@ data.coverage={
  'Gluconeogenesis':'Source diagram',
  'Glycogen Metabolism':'Source diagram',
  'Ketone Body Metabolism':'Ketogenesis in the supplied drawing; ketolysis is not drawn.',
- 'Cori Cycle':'Partial: lactate branch only, not the complete interorgan cycle.',
- 'Glucose–Alanine Cycle':'Partial: alanine branch only, not the complete interorgan cycle.'
+ 'Cori Cycle':'Hepatic branch from blood lactate to glucose release.',
+ 'Glucose–Alanine Cycle':'Hepatic branch from muscle-derived alanine to glucose release.'
 };
 data.source=mapping.source;
 data.referenceAsset='assets/'+folder+'/reference.png';

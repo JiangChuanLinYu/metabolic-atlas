@@ -27,7 +27,7 @@ test('PEP connector highlights as visual context and remains outside reaction bi
  const a=vm.runInContext('atlasData',c),o=a.objects.find(o=>o.id===255);
  assert.ok(o.referenceLink);
  assert.deepEqual(Array.from(o.pathways),[]);
- assert.deepEqual(Array.from(o.referenceHighlightPathways),['Gluconeogenesis']);
+ assert.deepEqual(Array.from(o.referenceHighlightPathways),['Gluconeogenesis','Cori Cycle','Glucose–Alanine Cycle']);
  assert.equal(vm.runInContext('courseReactions',c).some(r=>r.objects.includes(255)),false);
 });
 test('hepatic blood glucose follows its GLUT2 diagram rather than glycolysis',()=>{

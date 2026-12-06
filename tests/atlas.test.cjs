@@ -31,7 +31,7 @@ test('glycolysis and gluconeogenesis share reversible steps but not hexokinase o
   assert.ok(obj(id).pathways.includes('Gluconeogenesis'));
  }
  for(const id of [528,537,572])assert.ok(!obj(id).pathways.includes('Gluconeogenesis'));
- assert.deepEqual(Array.from(obj(540).pathways),['Gluconeogenesis']);
+ assert.deepEqual(Array.from(obj(540).pathways),['Gluconeogenesis','Cori Cycle','Glucose–Alanine Cycle']);
  assert.equal(data.coverage.Gluconeogenesis,'Source diagram');
 });
 

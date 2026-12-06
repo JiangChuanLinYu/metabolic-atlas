@@ -121,7 +121,7 @@ courseReaction('aa-glycys','Glycine and cysteine biosynthesis (multiple steps)',
 courseReaction('aa-asn','Asparagine synthetase','Aspartate + glutamine + ATP → asparagine + glutamate + AMP + PPi',['Aspartate','Glutamine','ATP','Asparagine','Glutamate','AMP','PPi'],'Ch22',25,[600]);
 courseReaction('aa-aromatic','Aromatic amino acid biosynthesis (multiple steps)','PEP and erythrose 4-phosphate supply the aromatic amino acid pathway in plants and microbes',['Phosphoenolpyruvate','Tryptophan','Phenylalanine','Tyrosine'],'Ch22',30,[523]);
 courseReaction('aa-glu-family','Glutamate-family amino acid biosynthesis (multiple steps)','Glutamate → glutamine, proline or arginine',['Glutamate','Glutamine','Proline','Arginine'],'Ch22',25,[661]);
-bindReaction('alt',[551]);bindReaction('ast',[599]);
+bindReaction('alt',[551]);bindReaction('ast',[599]);bindReaction('ldh',[862]);
 for(const id of ['fas','aa-serine','aa-glycys','aa-aromatic','aa-glu-family'])courseReactions.find(r=>r.id===id).summary=true;
 courseMetabolites['Serine'].reference=['Ch22',25];
 for(const id of ['aa-serine','aa-glycys','aa-asn','aa-aromatic','aa-glu-family'])for(const name of courseReactions.find(r=>r.id===id).metabolites)bindCompound(name,[]);

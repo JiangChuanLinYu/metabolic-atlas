@@ -12,7 +12,9 @@
         "Glycolysis",
         "Gluconeogenesis",
         "Mannose Metabolism",
-        "Galactose Metabolism"
+        "Galactose Metabolism",
+        "Cori Cycle",
+        "Glucose–Alanine Cycle"
       ]
     },
     {
@@ -27,7 +29,9 @@
         "Gluconeogenesis",
         "Mannose Metabolism",
         "Galactose Metabolism",
-        "Triacylglycerol Metabolism"
+        "Triacylglycerol Metabolism",
+        "Cori Cycle",
+        "Glucose–Alanine Cycle"
       ]
     },
     {
@@ -39,7 +43,9 @@
         87
       ],
       "pathways": [
-        "Gluconeogenesis"
+        "Gluconeogenesis",
+        "Cori Cycle",
+        "Glucose–Alanine Cycle"
       ]
     },
     {
@@ -53,7 +59,9 @@
         "Citric Acid Cycle",
         "Gluconeogenesis",
         "NADH Shuttles",
-        "Triacylglycerol Metabolism"
+        "Triacylglycerol Metabolism",
+        "Cori Cycle",
+        "Glucose–Alanine Cycle"
       ]
     },
     {
@@ -91,7 +99,9 @@
         "Citric Acid Cycle",
         "Gluconeogenesis",
         "NADH Shuttles",
-        "Triacylglycerol Metabolism"
+        "Triacylglycerol Metabolism",
+        "Cori Cycle",
+        "Glucose–Alanine Cycle"
       ]
     },
     {

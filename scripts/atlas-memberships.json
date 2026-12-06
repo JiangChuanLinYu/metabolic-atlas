@@ -19,13 +19,15 @@
       "Nitrogen Transport"
     ],
     "7": [
-      "Amino Acid Catabolism"
+      "Amino Acid Catabolism",
+      "Glucose–Alanine Cycle"
     ],
     "8": [
       "Amino Acid Catabolism"
     ],
     "9": [
-      "Amino Acid Catabolism"
+      "Amino Acid Catabolism",
+      "Glucose–Alanine Cycle"
     ],
     "10": [
       "Amino Acid Catabolism"
@@ -58,24 +60,21 @@
       "Glucose–Alanine Cycle"
     ],
     "18": [
-      "Amino Acid Catabolism",
-      "Glucose–Alanine Cycle"
+      "Amino Acid Catabolism"
     ],
     "19": [
       "Amino Acid Catabolism",
       "Nitrogen Transport"
     ],
     "20": [
-      "Amino Acid Catabolism",
-      "Glucose–Alanine Cycle"
+      "Amino Acid Catabolism"
     ],
     "21": [
       "Amino Acid Catabolism",
       "Glucose–Alanine Cycle"
     ],
     "22": [
-      "Amino Acid Catabolism",
-      "Glucose–Alanine Cycle"
+      "Amino Acid Catabolism"
     ],
     "23": [
       "Amino Acid Catabolism",
@@ -181,7 +180,9 @@
       "Urea Cycle"
     ],
     "50": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "51": [
       "Urea Cycle"
@@ -202,7 +203,9 @@
       "Urea Cycle"
     ],
     "57": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "58": [
       "Urea Cycle"
@@ -259,7 +262,9 @@
       "Urea Cycle"
     ],
     "76": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "77": [
       "Urea Cycle"
@@ -293,7 +298,9 @@
       "Urea Cycle"
     ],
     "87": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "88": [
       "Urea Cycle"
@@ -318,7 +325,9 @@
       "Urea Cycle"
     ],
     "94": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "95": [
       "Amino Acid Catabolism",
@@ -347,7 +356,9 @@
       "NADH Shuttles"
     ],
     "101": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "102": [
       "Urea Cycle",
@@ -412,10 +423,14 @@
       "NADH Shuttles"
     ],
     "117": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "118": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "119": [
       "Urea Cycle",
@@ -423,7 +438,9 @@
       "Amino Acid Catabolism"
     ],
     "120": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "121": [
       "Urea Cycle"
@@ -432,7 +449,9 @@
       "Urea Cycle"
     ],
     "123": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "124": [
       "Urea Cycle"
@@ -443,10 +462,14 @@
       "Amino Acid Catabolism"
     ],
     "126": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "127": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "128": [
       "Urea Cycle",
@@ -467,19 +490,29 @@
       "Amino Acid Catabolism"
     ],
     "133": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "134": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "135": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "136": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "137": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "138": [
       "NADH Shuttles",
@@ -490,19 +523,29 @@
       "Amino Acid Catabolism"
     ],
     "140": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "141": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "142": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "143": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "144": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "145": [
       "Urea Cycle",
@@ -518,7 +561,9 @@
       "Amino Acid Catabolism"
     ],
     "148": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "149": [
       "Amino Acid Catabolism",
@@ -541,7 +586,9 @@
       "Nitrogen Transport"
     ],
     "154": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "155": [
       "Amino Acid Catabolism",
@@ -601,7 +648,9 @@
       "Amino Acid Catabolism"
     ],
     "172": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "173": [
       "Amino Acid Catabolism"
@@ -625,7 +674,9 @@
       "Amino Acid Catabolism"
     ],
     "180": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "181": [
       "Fatty Acid Biosynthesis"
@@ -792,37 +843,51 @@
     "221": [
       "Gluconeogenesis",
       "Anaplerotic Reactions",
-      "Citrate Shuttle"
+      "Citrate Shuttle",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "222": [
       "Gluconeogenesis",
       "Anaplerotic Reactions",
-      "Citrate Shuttle"
+      "Citrate Shuttle",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "223": [
       "Gluconeogenesis",
       "Anaplerotic Reactions",
-      "Citrate Shuttle"
+      "Citrate Shuttle",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "224": [
       "Gluconeogenesis",
       "Anaplerotic Reactions",
-      "Citrate Shuttle"
+      "Citrate Shuttle",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "225": [
       "Gluconeogenesis",
       "Anaplerotic Reactions",
-      "Citrate Shuttle"
+      "Citrate Shuttle",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "226": [
       "Gluconeogenesis",
       "Anaplerotic Reactions",
-      "Citrate Shuttle"
+      "Citrate Shuttle",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "227": [
       "Gluconeogenesis",
       "Anaplerotic Reactions",
-      "Citrate Shuttle"
+      "Citrate Shuttle",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "228": [
       "Fatty Acid Biosynthesis"
@@ -830,40 +895,58 @@
     "229": [
       "Gluconeogenesis",
       "Anaplerotic Reactions",
-      "Citrate Shuttle"
+      "Citrate Shuttle",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "230": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "231": [
       "Fatty Acid Biosynthesis"
     ],
     "232": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "233": [
       "Fatty Acid Biosynthesis"
     ],
     "234": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "235": [
       "Fatty Acid Biosynthesis"
     ],
     "236": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "237": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "238": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "239": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "240": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "241": [
       "Citric Acid Cycle",
@@ -873,7 +956,9 @@
       "Citric Acid Cycle",
       "Gluconeogenesis",
       "NADH Shuttles",
-      "Triacylglycerol Metabolism"
+      "Triacylglycerol Metabolism",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "243": [
       "Fatty Acid Biosynthesis"
@@ -920,38 +1005,54 @@
     "255": [],
     "256": [
       "Gluconeogenesis",
-      "Anaplerotic Reactions"
+      "Anaplerotic Reactions",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "257": [
       "Gluconeogenesis",
-      "Anaplerotic Reactions"
+      "Anaplerotic Reactions",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "258": [
       "Gluconeogenesis",
-      "Anaplerotic Reactions"
+      "Anaplerotic Reactions",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "259": [
       "Gluconeogenesis",
-      "Anaplerotic Reactions"
+      "Anaplerotic Reactions",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "260": [
       "Fatty Acid Biosynthesis"
     ],
     "261": [
       "Gluconeogenesis",
-      "Anaplerotic Reactions"
+      "Anaplerotic Reactions",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "262": [
       "Gluconeogenesis",
-      "Anaplerotic Reactions"
+      "Anaplerotic Reactions",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "263": [
       "Gluconeogenesis",
-      "Anaplerotic Reactions"
+      "Anaplerotic Reactions",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "264": [
       "Gluconeogenesis",
-      "Anaplerotic Reactions"
+      "Anaplerotic Reactions",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "265": [
       "Urea Cycle",
@@ -1196,7 +1297,9 @@
       "Gluconeogenesis",
       "Mannose Metabolism",
       "Galactose Metabolism",
-      "Triacylglycerol Metabolism"
+      "Triacylglycerol Metabolism",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "334": [
       "Fructose Metabolism"
@@ -1232,7 +1335,9 @@
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism"
+      "Galactose Metabolism",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "345": [
       "Fatty Acid Biosynthesis"
@@ -1241,13 +1346,17 @@
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism"
+      "Galactose Metabolism",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "347": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism"
+      "Galactose Metabolism",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "348": [
       "Fructose Metabolism"
@@ -1781,11 +1890,15 @@
       "Galactose Metabolism"
     ],
     "521": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "522": [
       "Glycolysis",
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "523": [
       "Aromatic Amino Acid Biosynthesis"
@@ -1810,29 +1923,39 @@
       "Gluconeogenesis",
       "Pentose Phosphate Pathway",
       "Glycogen Metabolism",
-      "Galactose Metabolism"
+      "Galactose Metabolism",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "530": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism"
+      "Galactose Metabolism",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "531": [
       "Glycolysis",
       "Gluconeogenesis",
-      "Galactose Metabolism"
+      "Galactose Metabolism",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "532": [
       "Glycolysis",
       "Gluconeogenesis",
-      "Galactose Metabolism"
+      "Galactose Metabolism",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "533": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism"
+      "Galactose Metabolism",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "534": [
       "Glycolysis",
@@ -1855,16 +1978,24 @@
       "Galactose Metabolism"
     ],
     "538": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "539": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "540": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "541": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "542": [
       "Amino Acid Biosynthesis"
@@ -1874,54 +2005,70 @@
       "Gluconeogenesis",
       "Mannose Metabolism",
       "Galactose Metabolism",
-      "Triacylglycerol Metabolism"
+      "Triacylglycerol Metabolism",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "544": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
       "Galactose Metabolism",
-      "Triacylglycerol Metabolism"
+      "Triacylglycerol Metabolism",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "545": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
       "Galactose Metabolism",
-      "Triacylglycerol Metabolism"
+      "Triacylglycerol Metabolism",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "546": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
       "Galactose Metabolism",
-      "Triacylglycerol Metabolism"
+      "Triacylglycerol Metabolism",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "547": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism"
+      "Galactose Metabolism",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "548": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism"
+      "Galactose Metabolism",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "549": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
       "Galactose Metabolism",
-      "Triacylglycerol Metabolism"
+      "Triacylglycerol Metabolism",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "550": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
       "Galactose Metabolism",
-      "Triacylglycerol Metabolism"
+      "Triacylglycerol Metabolism",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "551": [
       "Amino Acid Biosynthesis"
@@ -1931,98 +2078,126 @@
       "Gluconeogenesis",
       "Mannose Metabolism",
       "Galactose Metabolism",
-      "Triacylglycerol Metabolism"
+      "Triacylglycerol Metabolism",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "553": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
       "Galactose Metabolism",
-      "Triacylglycerol Metabolism"
+      "Triacylglycerol Metabolism",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "554": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
       "Galactose Metabolism",
-      "Triacylglycerol Metabolism"
+      "Triacylglycerol Metabolism",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "555": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
       "Galactose Metabolism",
-      "Triacylglycerol Metabolism"
+      "Triacylglycerol Metabolism",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "556": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
       "Galactose Metabolism",
-      "Triacylglycerol Metabolism"
+      "Triacylglycerol Metabolism",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "557": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
       "Galactose Metabolism",
-      "Triacylglycerol Metabolism"
+      "Triacylglycerol Metabolism",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "558": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
       "Galactose Metabolism",
-      "Triacylglycerol Metabolism"
+      "Triacylglycerol Metabolism",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "559": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
       "Galactose Metabolism",
-      "Triacylglycerol Metabolism"
+      "Triacylglycerol Metabolism",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "560": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
       "Galactose Metabolism",
-      "Triacylglycerol Metabolism"
+      "Triacylglycerol Metabolism",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "561": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
       "Galactose Metabolism",
-      "Triacylglycerol Metabolism"
+      "Triacylglycerol Metabolism",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "562": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
       "Galactose Metabolism",
-      "Triacylglycerol Metabolism"
+      "Triacylglycerol Metabolism",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "563": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
       "Galactose Metabolism",
-      "Triacylglycerol Metabolism"
+      "Triacylglycerol Metabolism",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "564": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
       "Galactose Metabolism",
-      "Triacylglycerol Metabolism"
+      "Triacylglycerol Metabolism",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "565": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
       "Galactose Metabolism",
-      "Triacylglycerol Metabolism"
+      "Triacylglycerol Metabolism",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "566": [
       "Glycolysis",
@@ -2030,28 +2205,36 @@
       "Mannose Metabolism",
       "Galactose Metabolism",
       "Anaplerotic Reactions",
-      "Triacylglycerol Metabolism"
+      "Triacylglycerol Metabolism",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "567": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
       "Galactose Metabolism",
-      "Triacylglycerol Metabolism"
+      "Triacylglycerol Metabolism",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "568": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
       "Galactose Metabolism",
-      "Triacylglycerol Metabolism"
+      "Triacylglycerol Metabolism",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "569": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
       "Galactose Metabolism",
-      "Triacylglycerol Metabolism"
+      "Triacylglycerol Metabolism",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "570": [
       "Glycolysis",
@@ -2137,49 +2320,63 @@
       "Anaplerotic Reactions",
       "Gluconeogenesis",
       "Citrate Shuttle",
-      "Triacylglycerol Metabolism"
+      "Triacylglycerol Metabolism",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "589": [
       "Pyruvate Oxidation",
       "Anaplerotic Reactions",
       "Gluconeogenesis",
       "Citrate Shuttle",
-      "Triacylglycerol Metabolism"
+      "Triacylglycerol Metabolism",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "590": [
       "Pyruvate Oxidation",
       "Anaplerotic Reactions",
       "Gluconeogenesis",
       "Citrate Shuttle",
-      "Triacylglycerol Metabolism"
+      "Triacylglycerol Metabolism",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "591": [
       "Pyruvate Oxidation",
       "Anaplerotic Reactions",
       "Gluconeogenesis",
       "Citrate Shuttle",
-      "Triacylglycerol Metabolism"
+      "Triacylglycerol Metabolism",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "592": [
       "Pyruvate Oxidation",
       "Gluconeogenesis",
       "Anaplerotic Reactions",
       "Citrate Shuttle",
-      "Triacylglycerol Metabolism"
+      "Triacylglycerol Metabolism",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "593": [
       "Pyruvate Oxidation",
       "Anaplerotic Reactions",
       "Gluconeogenesis",
       "Citrate Shuttle",
-      "Triacylglycerol Metabolism"
+      "Triacylglycerol Metabolism",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "594": [
       "Pyruvate Oxidation",
       "Anaplerotic Reactions",
       "Gluconeogenesis",
       "Citrate Shuttle",
-      "Triacylglycerol Metabolism"
+      "Triacylglycerol Metabolism",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "595": [
       "Pyruvate Oxidation",
@@ -2235,7 +2432,9 @@
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism"
+      "Galactose Metabolism",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "608": [
       "Citric Acid Cycle",
@@ -2243,14 +2442,18 @@
       "NADH Shuttles",
       "Anaplerotic Reactions",
       "Citrate Shuttle",
-      "Triacylglycerol Metabolism"
+      "Triacylglycerol Metabolism",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "609": [
       "Citric Acid Cycle",
       "Urea Cycle",
       "NADH Shuttles",
       "Gluconeogenesis",
-      "Triacylglycerol Metabolism"
+      "Triacylglycerol Metabolism",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "610": [
       "Citric Acid Cycle",
@@ -2490,13 +2693,17 @@
       "Citric Acid Cycle",
       "Gluconeogenesis",
       "NADH Shuttles",
-      "Triacylglycerol Metabolism"
+      "Triacylglycerol Metabolism",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "667": [
       "Citric Acid Cycle",
       "Gluconeogenesis",
       "NADH Shuttles",
-      "Triacylglycerol Metabolism"
+      "Triacylglycerol Metabolism",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "668": [
       "Citric Acid Cycle",
@@ -2510,7 +2717,9 @@
       "Citric Acid Cycle",
       "Gluconeogenesis",
       "NADH Shuttles",
-      "Triacylglycerol Metabolism"
+      "Triacylglycerol Metabolism",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "671": [
       "Pentose Phosphate Pathway"
@@ -3199,7 +3408,7 @@
       "Ketone Body Metabolism"
     ],
     "862": [
-      "Ketone Body Metabolism"
+      "Cori Cycle"
     ],
     "863": [
       "Purine Biosynthesis"
@@ -3826,6 +4035,9 @@
     "1065": "Glutamate"
   },
   "referenceHighlightPathways": {
+    "29": [
+      "Glucose–Alanine Cycle"
+    ],
     "105": [
       "NADH Shuttles"
     ],
@@ -3837,7 +4049,17 @@
       "Triacylglycerol Metabolism"
     ],
     "255": [
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
+    ],
+    "416": [
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
+    ],
+    "417": [
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "435": [
       "Citrate Shuttle"
