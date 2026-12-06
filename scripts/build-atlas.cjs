@@ -54,6 +54,16 @@ for(const o of data.objects){
   assetBytes=Buffer.from('<svg xmlns="http://www.w3.org/2000/svg" width="'+o.width+'" height="'+o.height+'" viewBox="'+[x,y,cw,ch].join(' ')+'" preserveAspectRatio="none"><image width="'+w+'" height="'+h+'" href="data:image/png;base64,'+embedded[1]+'"/></svg>');
   o.asset='assets/plant/background-'+o.id+'.svg';fs.writeFileSync('dist/'+o.asset,assetBytes);
  }
+ if(plant&&Object.hasOwn(require('./plant-picture-crops.json'),o.id)){
+  const raw=JSON.parse(fs.readFileSync(dir+'objects.json','utf8')).objects.find(item=>item.id===o.id);
+  const embedded=svg.match(/xlink:href="data:image\/png;base64,([^"]+)"/);
+  if(!embedded)throw new Error('Missing transparent plant picture '+o.id);
+  const bytes=Buffer.from(embedded[1],'base64'),pw=bytes.readUInt32BE(16),ph=bytes.readUInt32BE(20);
+  const crop=require('./plant-picture-crops.json')[o.id],l=crop.l||0,t=crop.t||0,r=crop.r||0,b=crop.b||0;
+  const view=[pw*l/100000,ph*t/100000,pw*(1-(l+r)/100000),ph*(1-(t+b)/100000)];
+  assetBytes=Buffer.from('<svg xmlns="http://www.w3.org/2000/svg" width="'+o.width+'" height="'+o.height+'" viewBox="0 0 '+o.width+' '+o.height+'"><g transform="translate('+o.width/2+' '+o.height/2+') rotate('+raw.rotation+')"><svg x="'+(-raw.width/2)+'" y="'+(-raw.height/2)+'" width="'+raw.width+'" height="'+raw.height+'" viewBox="'+view.join(' ')+'" preserveAspectRatio="'+(o.id===267?'xMidYMid meet':'none')+'"><image width="'+pw+'" height="'+ph+'" href="data:image/png;base64,'+embedded[1]+'"/></svg></g></svg>');
+  o.asset='assets/plant/picture-'+o.id+'.svg';fs.writeFileSync('dist/'+o.asset,assetBytes);
+ }
  o.assetVersion=crypto.createHash('sha256').update(assetBytes).digest('hex').slice(0,12);
 }
 data.coverage={
