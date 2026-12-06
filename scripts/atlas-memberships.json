@@ -336,11 +336,17 @@
     ],
     "96": [
       "Urea Cycle",
-      "NADH Shuttles"
+      "NADH Shuttles",
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "97": [
       "Urea Cycle",
-      "NADH Shuttles"
+      "NADH Shuttles",
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "98": [
       "Urea Cycle",
@@ -349,11 +355,17 @@
     ],
     "99": [
       "Urea Cycle",
-      "NADH Shuttles"
+      "NADH Shuttles",
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "100": [
       "Urea Cycle",
-      "NADH Shuttles"
+      "NADH Shuttles",
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "101": [
       "Gluconeogenesis",
@@ -362,11 +374,17 @@
     ],
     "102": [
       "Urea Cycle",
-      "NADH Shuttles"
+      "NADH Shuttles",
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "103": [
       "Urea Cycle",
-      "NADH Shuttles"
+      "NADH Shuttles",
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "104": [
       "Urea Cycle",
@@ -375,19 +393,31 @@
     "105": [],
     "106": [
       "Urea Cycle",
-      "NADH Shuttles"
+      "NADH Shuttles",
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "107": [
       "Urea Cycle",
-      "NADH Shuttles"
+      "NADH Shuttles",
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "108": [
       "Urea Cycle",
-      "NADH Shuttles"
+      "NADH Shuttles",
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "109": [
       "Urea Cycle",
-      "NADH Shuttles"
+      "NADH Shuttles",
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "110": [
       "Urea Cycle",
@@ -396,7 +426,10 @@
     ],
     "111": [
       "Urea Cycle",
-      "NADH Shuttles"
+      "NADH Shuttles",
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "112": [
       "Urea Cycle",
@@ -2556,7 +2589,10 @@
     "632": [
       "Citric Acid Cycle",
       "NADH Shuttles",
-      "Triacylglycerol Metabolism"
+      "Triacylglycerol Metabolism",
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "633": [
       "Citric Acid Cycle",
@@ -4039,7 +4075,10 @@
       "Glucose–Alanine Cycle"
     ],
     "105": [
-      "NADH Shuttles"
+      "NADH Shuttles",
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
     ],
     "130": [
       "NADH Shuttles"
@@ -4049,6 +4088,21 @@
       "Triacylglycerol Metabolism"
     ],
     "255": [
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
+    ],
+    "273": [
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
+    ],
+    "274": [
+      "Gluconeogenesis",
+      "Cori Cycle",
+      "Glucose–Alanine Cycle"
+    ],
+    "275": [
       "Gluconeogenesis",
       "Cori Cycle",
       "Glucose–Alanine Cycle"
