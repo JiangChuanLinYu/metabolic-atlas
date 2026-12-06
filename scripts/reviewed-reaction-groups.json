@@ -61,7 +61,8 @@
         "NADH Shuttles",
         "Triacylglycerol Metabolism",
         "Cori Cycle",
-        "Glucose–Alanine Cycle"
+        "Glucose–Alanine Cycle",
+        "Citrate Shuttle"
       ]
     },
     {
@@ -101,7 +102,8 @@
         "NADH Shuttles",
         "Triacylglycerol Metabolism",
         "Cori Cycle",
-        "Glucose–Alanine Cycle"
+        "Glucose–Alanine Cycle",
+        "Citrate Shuttle"
       ]
     },
     {
@@ -114,7 +116,6 @@
         163,
         601,
         602,
-        603,
         604,
         606
       ],
