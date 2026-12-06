@@ -7,7 +7,8 @@ test('every new map layer has an explicit classification or is background/attrib
  const d=run('atlasData');assert.equal(d.objects.length,1053);
  for(const o of d.objects){
   if(o.id>=421&&o.id<=434){
-   assert.equal(o.pathways.length,0,'citrate shuttle context '+o.id);
+   assert.ok(o.pathways.includes('Citrate Shuttle'),'citrate shuttle '+o.id);
+   assert.ok(!o.pathways.includes('Fatty Acid Biosynthesis'),'independent citrate shuttle '+o.id);
    continue;
   }
   assert.ok(o.background||o.decorative||o.referenceLink||o.pathways.length,'unmapped '+o.id);

@@ -16,6 +16,7 @@ function isPathwayAvailable(path, group, cell) {
       return group==='Animal' && cell==='Skeletal Muscle Cell';
     case 'Acetate Metabolism':
       return group==='Plant'||group==='Animal'&&cell==='Skeletal Muscle Cell';
+    case 'Citrate Shuttle':
     case 'Urea Cycle':
       return group==='Animal' && cell==='Hepatocyte';
     case 'Thermogenesis':

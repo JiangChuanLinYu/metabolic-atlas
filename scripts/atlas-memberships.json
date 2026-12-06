@@ -755,38 +755,46 @@
     ],
     "221": [
       "Gluconeogenesis",
-      "Anaplerotic Reactions"
+      "Anaplerotic Reactions",
+      "Citrate Shuttle"
     ],
     "222": [
       "Gluconeogenesis",
-      "Anaplerotic Reactions"
+      "Anaplerotic Reactions",
+      "Citrate Shuttle"
     ],
     "223": [
       "Gluconeogenesis",
-      "Anaplerotic Reactions"
+      "Anaplerotic Reactions",
+      "Citrate Shuttle"
     ],
     "224": [
       "Gluconeogenesis",
-      "Anaplerotic Reactions"
+      "Anaplerotic Reactions",
+      "Citrate Shuttle"
     ],
     "225": [
       "Gluconeogenesis",
-      "Anaplerotic Reactions"
+      "Anaplerotic Reactions",
+      "Citrate Shuttle"
     ],
     "226": [
       "Gluconeogenesis",
-      "Anaplerotic Reactions"
+      "Anaplerotic Reactions",
+      "Citrate Shuttle"
     ],
     "227": [
       "Gluconeogenesis",
-      "Anaplerotic Reactions"
+      "Anaplerotic Reactions",
+      "Citrate Shuttle"
     ],
     "228": [
       "Fatty Acid Biosynthesis"
     ],
     "229": [
       "Gluconeogenesis",
-      "Anaplerotic Reactions"
+      "Anaplerotic Reactions",
+      "Citrate Shuttle"
     ],
     "230": [
       "Gluconeogenesis"
@@ -1346,30 +1354,36 @@
     ],
     "408": [
       "Fatty Acid Biosynthesis",
-      "Anaplerotic Reactions"
+      "Anaplerotic Reactions",
+      "Citrate Shuttle"
     ],
     "409": [
       "Fatty Acid Biosynthesis"
     ],
     "410": [
       "Fatty Acid Biosynthesis",
-      "Anaplerotic Reactions"
+      "Anaplerotic Reactions",
+      "Citrate Shuttle"
     ],
     "411": [
       "Fatty Acid Biosynthesis",
-      "Anaplerotic Reactions"
+      "Anaplerotic Reactions",
+      "Citrate Shuttle"
     ],
     "412": [
       "Fatty Acid Biosynthesis",
-      "Anaplerotic Reactions"
+      "Anaplerotic Reactions",
+      "Citrate Shuttle"
     ],
     "413": [
       "Fatty Acid Biosynthesis",
-      "Anaplerotic Reactions"
+      "Anaplerotic Reactions",
+      "Citrate Shuttle"
     ],
     "414": [
       "Fatty Acid Biosynthesis",
-      "Anaplerotic Reactions"
+      "Anaplerotic Reactions",
+      "Citrate Shuttle"
     ],
     "415": [
       "Fatty Acid Biosynthesis",
@@ -1386,20 +1400,50 @@
     "420": [
       "Deoxyribonucleotide Biosynthesis"
     ],
-    "421": [],
-    "422": [],
-    "423": [],
-    "424": [],
-    "425": [],
-    "426": [],
-    "427": [],
-    "428": [],
-    "429": [],
-    "430": [],
-    "431": [],
-    "432": [],
-    "433": [],
-    "434": [],
+    "421": [
+      "Citrate Shuttle"
+    ],
+    "422": [
+      "Citrate Shuttle"
+    ],
+    "423": [
+      "Citrate Shuttle"
+    ],
+    "424": [
+      "Citrate Shuttle"
+    ],
+    "425": [
+      "Citrate Shuttle"
+    ],
+    "426": [
+      "Citrate Shuttle"
+    ],
+    "427": [
+      "Citrate Shuttle"
+    ],
+    "428": [
+      "Citrate Shuttle"
+    ],
+    "429": [
+      "Citrate Shuttle"
+    ],
+    "430": [
+      "Cholesterol Metabolism",
+      "Citrate Shuttle"
+    ],
+    "431": [
+      "Cholesterol Metabolism",
+      "Citrate Shuttle"
+    ],
+    "432": [
+      "Citrate Shuttle"
+    ],
+    "433": [
+      "Citrate Shuttle"
+    ],
+    "434": [
+      "Citrate Shuttle"
+    ],
     "435": [],
     "436": [
       "Fatty Acid Biosynthesis"
@@ -1916,7 +1960,8 @@
       "Glucose–Alanine Cycle",
       "Mannose Metabolism",
       "Galactose Metabolism",
-      "Anaplerotic Reactions"
+      "Anaplerotic Reactions",
+      "Citrate Shuttle"
     ],
     "572": [
       "Glycolysis",
@@ -1977,37 +2022,44 @@
     "588": [
       "Pyruvate Oxidation",
       "Anaplerotic Reactions",
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Citrate Shuttle"
     ],
     "589": [
       "Pyruvate Oxidation",
       "Anaplerotic Reactions",
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Citrate Shuttle"
     ],
     "590": [
       "Pyruvate Oxidation",
       "Anaplerotic Reactions",
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Citrate Shuttle"
     ],
     "591": [
       "Pyruvate Oxidation",
       "Anaplerotic Reactions",
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Citrate Shuttle"
     ],
     "592": [
       "Pyruvate Oxidation",
       "Gluconeogenesis",
-      "Anaplerotic Reactions"
+      "Anaplerotic Reactions",
+      "Citrate Shuttle"
     ],
     "593": [
       "Pyruvate Oxidation",
       "Anaplerotic Reactions",
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Citrate Shuttle"
     ],
     "594": [
       "Pyruvate Oxidation",
       "Anaplerotic Reactions",
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Citrate Shuttle"
     ],
     "595": [
       "Pyruvate Oxidation"
@@ -2017,7 +2069,8 @@
       "Ethanol Metabolism",
       "Citric Acid Cycle",
       "Fatty Acid β-Oxidation",
-      "Ketone Body Metabolism"
+      "Ketone Body Metabolism",
+      "Citrate Shuttle"
     ],
     "597": [
       "Pyruvate Oxidation"
@@ -2059,7 +2112,8 @@
       "Citric Acid Cycle",
       "Gluconeogenesis",
       "NADH Shuttles",
-      "Anaplerotic Reactions"
+      "Anaplerotic Reactions",
+      "Citrate Shuttle"
     ],
     "609": [
       "Citric Acid Cycle",
@@ -2074,7 +2128,8 @@
       "Citric Acid Cycle"
     ],
     "612": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Citrate Shuttle"
     ],
     "613": [
       "Citric Acid Cycle"
@@ -2098,19 +2153,25 @@
       "Oxidative Phosphorylation"
     ],
     "619": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Citrate Shuttle"
     ],
     "620": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Ketone Body Metabolism",
+      "Citrate Shuttle"
     ],
     "621": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Citrate Shuttle"
     ],
     "622": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Citrate Shuttle"
     ],
     "623": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Citrate Shuttle"
     ],
     "624": [
       "Citric Acid Cycle"
@@ -3500,6 +3561,9 @@
     ],
     "255": [
       "Gluconeogenesis"
+    ],
+    "435": [
+      "Citrate Shuttle"
     ]
   }
 }

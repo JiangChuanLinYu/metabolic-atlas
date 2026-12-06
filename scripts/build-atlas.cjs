@@ -57,6 +57,7 @@ for(const o of data.objects){
  o.assetVersion=crypto.createHash('sha256').update(assetBytes).digest('hex').slice(0,12);
 }
 data.coverage={
+ 'Citrate Shuttle':'Mitochondrial citrate export supplies cytosolic acetyl-CoA through ATP citrate lyase.',
  'Glycolysis':'Source diagram',
  'Urea Cycle':'Source diagram',
  'NADH Shuttles':'Source diagram',
