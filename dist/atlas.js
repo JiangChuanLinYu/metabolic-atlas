@@ -69,6 +69,7 @@ function renderAtlas(){
  try{localStorage.setItem('metabolic-atlas-selection',JSON.stringify([...atlasSelection]));localStorage.setItem('metabolic-atlas-select-all',String(atlasSelectAllMode));}catch{}
  for(const item of atlasData.objects){
   const el=host.querySelector(`[data-id="${item.id}"]`);
+  if(item.showOnlyForPathway)el.hidden=!atlasSelection.has(item.showOnlyForPathway);
   // Reference connectors are visual context, not reactions or route-search edges.
   const on=(item.referenceLink?item.referenceHighlightPathways||[]:item.pathways).some(p=>atlasSelection.has(p));
   el.classList.toggle('highlighted',on);

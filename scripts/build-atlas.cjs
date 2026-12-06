@@ -26,6 +26,8 @@ for(const o of data.objects){
   o.x+=(o.width-width)/2;o.y+=(o.height-height)/2;o.width=width;o.height=height;
  }else if(translate){o.x=-Number(translate[1])*.75;o.y=-Number(translate[2])*.75;o.width=Number(size[1])*.75;o.height=Number(size[2])*.75;}
  o.background=o.id===mapping.backgroundId||mapping.backgroundIds?.includes(o.id);
+ const visiblePath=mapping.showOnlyForPathway?.[o.id];
+ if(visiblePath)o.showOnlyForPathway=visiblePath;
  o.decorative=plant||muscle?false:o.id===266;
  o.referenceLink=mapping.referenceLinks?.[o.id]||null;
  o.referenceHighlightPathways=o.referenceLink?(mapping.referenceHighlightPathways?.[o.id]||[]):[];

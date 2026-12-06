@@ -985,32 +985,25 @@
       "Anaplerotic Reactions"
     ],
     "313": [
-      "Gluconeogenesis",
-      "Anaplerotic Reactions"
+      "Gluconeogenesis"
     ],
     "314": [
-      "Gluconeogenesis",
-      "Anaplerotic Reactions"
+      "Gluconeogenesis"
     ],
     "315": [
-      "Gluconeogenesis",
-      "Anaplerotic Reactions"
+      "Gluconeogenesis"
     ],
     "316": [
-      "Gluconeogenesis",
-      "Anaplerotic Reactions"
+      "Gluconeogenesis"
     ],
     "317": [
-      "Gluconeogenesis",
-      "Anaplerotic Reactions"
+      "Gluconeogenesis"
     ],
     "318": [
-      "Gluconeogenesis",
-      "Anaplerotic Reactions"
+      "Gluconeogenesis"
     ],
     "320": [
-      "Gluconeogenesis",
-      "Anaplerotic Reactions"
+      "Gluconeogenesis"
     ],
     "321": [
       "Pyrimidine Degradation"
@@ -1736,7 +1729,8 @@
       "Purine Biosynthesis"
     ],
     "12157": [
-      "Purine Biosynthesis"
+      "Purine Biosynthesis",
+      "Purine Degradation"
     ],
     "12158": [
       "Purine Biosynthesis"
@@ -5887,5 +5881,8 @@
     "Fructose Metabolism",
     "Phytosterol Biosynthesis"
   ],
-  "objectCount": 1259
+  "objectCount": 1259,
+  "showOnlyForPathway": {
+    "114": "Purine Degradation"
+  }
 }

@@ -41,3 +41,32 @@ test('PEPC search connects plant PEP to oxaloacetate and lights both labels and 
 test('plant cell background preserves cropped source pixels without Office clip paths',()=>{
  const a=run('plantAtlasData'),o=a.objects.find(o=>o.sourceId===373),svg=fs.readFileSync('dist/'+o.asset,'utf8');assert.match(svg,/viewBox=/);assert.match(svg,/data:image\/png;base64/);assert.ok(!svg.includes('clipPath'));assert.ok(o.background);
 });
+test('plant IMP connector is hidden unless Purine Degradation is selected',()=>{
+ const source=fs.readFileSync('dist/atlas.js','utf8');
+ const elements=new Map();
+ function element(){
+  return {style:{},dataset:{},classList:{toggle(){}},append(){},replaceChildren(){},setAttribute(){}};
+ }
+ const host=element();
+ host.append=child=>elements.set(Number(child.dataset.id),child);
+ host.querySelector=selector=>elements.get(Number(selector.match(/\d+/)[0]));
+ const document={createElement:element,getElementById:id=>id==='atlas-map'?host:element()};
+ const context=vm.createContext({document,requestAnimationFrame(){},available:()=>true,
+  atlasData:{...run('plantAtlasData'),objects:run('plantAtlasData.objects.filter(o=>o.sourceId===114)')}});
+ vm.runInContext(source.slice(0,source.indexOf('function setAtlasZoom')),context);
+ for(const [selection,hidden] of [['Anaplerotic Reactions',true],['Purine Degradation',false],['',true]]){
+  vm.runInContext('atlasSelection.clear();'+(selection?'atlasSelection.add('+JSON.stringify(selection)+');':'')+'renderAtlas();',context);
+  assert.equal(elements.get(1000114).hidden,hidden);
+ }
+});
+test('plant anaplerotic highlighting retains the cofactor arrows and excludes neighboring reactions',()=>{
+ const objects=run('plantAtlasData.objects');
+ for(const id of [279,282,302,310]){
+  const arrow=objects.find(o=>o.sourceId===id);
+  assert.ok(arrow.pathways.includes('Anaplerotic Reactions'));
+  assert.match(fs.readFileSync('dist/'+arrow.asset,'utf8'),/stroke="#0000FF" stroke-width="1\.8"/);
+ }
+ for(const id of [313,314,315,316,317,318,320]){
+  assert.ok(!objects.find(o=>o.sourceId===id).pathways.includes('Anaplerotic Reactions'));
+ }
+});
