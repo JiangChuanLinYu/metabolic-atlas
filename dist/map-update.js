@@ -122,6 +122,25 @@ courseReaction('aa-asn','Asparagine synthetase','Aspartate + glutamine + ATP →
 courseReaction('aa-aromatic','Aromatic amino acid biosynthesis (multiple steps)','PEP and erythrose 4-phosphate supply the aromatic amino acid pathway in plants and microbes',['Phosphoenolpyruvate','Tryptophan','Phenylalanine','Tyrosine'],'Ch22',30,[523]);
 courseReaction('aa-glu-family','Glutamate-family amino acid biosynthesis (multiple steps)','Glutamate → glutamine, proline or arginine',['Glutamate','Glutamine','Proline','Arginine'],'Ch22',25,[661]);
 bindReaction('alt',[551]);bindReaction('ast',[599]);bindReaction('ldh',[862]);
+bindReaction('fum',[1016]);
+const hepaticAminoAcidDegradation = [
+ ['aa-pyr','Amino acid degradation to pyruvate',['Serine','Cysteine','Tryptophan'],'Pyruvate',[156,160]],
+ ['aa-asn-asp','Asparagine hydrolysis',['Asparagine'],'Aspartate',[165]],
+ ['aa-phe-tyr','Phenylalanine hydroxylase',['Phenylalanine'],'Tyrosine',[]],
+ ['aa-fum','Tyrosine degradation to fumarate',['Tyrosine'],'Fumarate',[167]],
+ ['aa-acac','Ketogenic amino acid degradation to acetoacetate',['Tyrosine','Leucine'],'Acetoacetate',[]],
+ ['aa-succ','Amino acid degradation via propionyl-CoA',['Isoleucine','Methionine','Threonine','Valine'],'Succinyl-CoA',[169]],
+ ['aa-glu','Amino acid degradation to glutamate',['Arginine','Histidine','Proline'],'Glutamate',[174]],
+ ['aa-acetyl','Amino acid degradation to acetyl-CoA',['Isoleucine','Leucine','Tryptophan'],'Acetyl-CoA',[177]],
+ ['aa-acetoacetyl','Amino acid degradation to acetoacetyl-CoA',['Lysine','Tryptophan'],'Acetoacetyl-CoA',[179]]
+];
+for(const [id,name,substrates,product,objects] of hepaticAminoAcidDegradation){
+ courseReaction(id,name,substrates.join(' / ')+' → '+product,[...substrates,product],'Ch18',19,objects);
+ const reaction=courseReactions.find(r=>r.id===id);
+ reaction.cells=['Hepatocyte'];
+ reaction.summary=!['aa-asn-asp','aa-phe-tyr'].includes(id);
+ for(const participant of reaction.metabolites)bindCompound(participant,[]);
+}
 for(const id of ['fas','aa-serine','aa-glycys','aa-aromatic','aa-glu-family'])courseReactions.find(r=>r.id===id).summary=true;
 courseMetabolites['Serine'].reference=['Ch22',25];
 for(const id of ['aa-serine','aa-glycys','aa-asn','aa-aromatic','aa-glu-family'])for(const name of courseReactions.find(r=>r.id===id).metabolites)bindCompound(name,[]);

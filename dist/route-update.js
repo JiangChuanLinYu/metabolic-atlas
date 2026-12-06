@@ -57,6 +57,14 @@ const updatedRouteRows=[
  ['pyr-deg','L-Methylmalonyl-CoA','Succinyl-CoA','Pyrimidine Degradation']
 ];
 updatedRouteRows.forEach(row=>routeStep(...row));
+for(const [id,,substrates,product] of hepaticAminoAcidDegradation){
+ for(const substrate of substrates){
+  routeStep(id,substrate,product,'Amino Acid Catabolism');
+  routeEdges.at(-1).cells=['Hepatocyte'];
+ }
+}
+routeStep('shmt','Serine','Glycine','Amino Acid Catabolism',true);
+for(const edge of routeEdges.slice(-2))edge.cells=['Hepatocyte'];
 // Per-reaction map positions include the participant labels next to each drawn
 // arrow, so a query does not light every occurrence of pyruvate or oxaloacetate.
 const routeMapObjects={

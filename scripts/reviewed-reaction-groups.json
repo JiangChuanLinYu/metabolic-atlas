@@ -62,7 +62,8 @@
         "Triacylglycerol Metabolism",
         "Cori Cycle",
         "Glucose–Alanine Cycle",
-        "Citrate Shuttle"
+        "Citrate Shuttle",
+        "Amino Acid Catabolism"
       ]
     },
     {
@@ -87,7 +88,8 @@
       ],
       "pathways": [
         "Citric Acid Cycle",
-        "Triacylglycerol Metabolism"
+        "Triacylglycerol Metabolism",
+        "Amino Acid Catabolism"
       ]
     },
     {
@@ -103,7 +105,8 @@
         "Triacylglycerol Metabolism",
         "Cori Cycle",
         "Glucose–Alanine Cycle",
-        "Citrate Shuttle"
+        "Citrate Shuttle",
+        "Amino Acid Catabolism"
       ]
     },
     {
@@ -121,7 +124,8 @@
       ],
       "pathways": [
         "Pyruvate Oxidation",
-        "Triacylglycerol Metabolism"
+        "Triacylglycerol Metabolism",
+        "Amino Acid Catabolism"
       ]
     }
   ],
