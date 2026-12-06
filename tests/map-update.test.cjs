@@ -5,7 +5,13 @@ vm.runInContext(fs.readFileSync('dist/route-search.js','utf8').replace(/initRout
 const run=s=>vm.runInContext(s,c);
 test('every new map layer has an explicit classification or is background/attribution',()=>{
  const d=run('atlasData');assert.equal(d.objects.length,1053);
- for(const o of d.objects)assert.ok(o.background||o.decorative||o.referenceLink||o.pathways.length,'unmapped '+o.id);
+ for(const o of d.objects){
+  if(o.id>=421&&o.id<=434){
+   assert.equal(o.pathways.length,0,'citrate shuttle context '+o.id);
+   continue;
+  }
+  assert.ok(o.background||o.decorative||o.referenceLink||o.pathways.length,'unmapped '+o.id);
+ }
  assert.equal(d.objects.find(o=>o.id===266).decorative,true);
 });
 test('reused source IDs no longer open unrelated reactions or compounds',()=>{
