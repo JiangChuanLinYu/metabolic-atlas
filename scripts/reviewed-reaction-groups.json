@@ -26,7 +26,8 @@
         "Glycolysis",
         "Gluconeogenesis",
         "Mannose Metabolism",
-        "Galactose Metabolism"
+        "Galactose Metabolism",
+        "Triacylglycerol Metabolism"
       ]
     },
     {
@@ -51,7 +52,8 @@
       "pathways": [
         "Citric Acid Cycle",
         "Gluconeogenesis",
-        "NADH Shuttles"
+        "NADH Shuttles",
+        "Triacylglycerol Metabolism"
       ]
     },
     {
@@ -75,7 +77,8 @@
         664
       ],
       "pathways": [
-        "Citric Acid Cycle"
+        "Citric Acid Cycle",
+        "Triacylglycerol Metabolism"
       ]
     },
     {
@@ -87,7 +90,8 @@
       "pathways": [
         "Citric Acid Cycle",
         "Gluconeogenesis",
-        "NADH Shuttles"
+        "NADH Shuttles",
+        "Triacylglycerol Metabolism"
       ]
     },
     {
@@ -105,7 +109,8 @@
         606
       ],
       "pathways": [
-        "Pyruvate Oxidation"
+        "Pyruvate Oxidation",
+        "Triacylglycerol Metabolism"
       ]
     }
   ],

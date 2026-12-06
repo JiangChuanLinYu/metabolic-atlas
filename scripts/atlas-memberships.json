@@ -564,13 +564,16 @@
       "Amino Acid Catabolism"
     ],
     "161": [
-      "Pyruvate Oxidation"
+      "Pyruvate Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "162": [
-      "Pyruvate Oxidation"
+      "Pyruvate Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "163": [
-      "Pyruvate Oxidation"
+      "Pyruvate Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "164": [
       "Amino Acid Catabolism"
@@ -628,120 +631,153 @@
       "Fatty Acid Biosynthesis"
     ],
     "182": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "183": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "184": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "185": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "186": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "187": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "188": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "189": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "190": [
       "Fatty Acid Biosynthesis"
     ],
     "191": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "192": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "193": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "194": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "195": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "196": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "197": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "198": [
       "NADH Shuttles",
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "199": [
       "NADH Shuttles",
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "200": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "201": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "202": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "203": [
       "NADH Shuttles",
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "204": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "205": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "206": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "207": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "208": [
       "NADH Shuttles",
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "209": [
       "NADH Shuttles",
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "210": [
       "Fatty Acid Biosynthesis"
     ],
     "211": [
       "NADH Shuttles",
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "212": [
       "NADH Shuttles",
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "213": [
       "NADH Shuttles",
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "214": [
       "Oxidative Phosphorylation",
-      "NADH Shuttles"
+      "NADH Shuttles",
+      "Triacylglycerol Metabolism"
     ],
     "215": [
       "Oxidative Phosphorylation",
-      "NADH Shuttles"
+      "NADH Shuttles",
+      "Triacylglycerol Metabolism"
     ],
     "216": [
       "Oxidative Phosphorylation",
-      "NADH Shuttles"
+      "NADH Shuttles",
+      "Triacylglycerol Metabolism"
     ],
     "217": [],
     "218": [
@@ -830,12 +866,14 @@
       "Gluconeogenesis"
     ],
     "241": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Triacylglycerol Metabolism"
     ],
     "242": [
       "Citric Acid Cycle",
       "Gluconeogenesis",
-      "NADH Shuttles"
+      "NADH Shuttles",
+      "Triacylglycerol Metabolism"
     ],
     "243": [
       "Fatty Acid Biosynthesis"
@@ -856,22 +894,28 @@
       "Fatty Acid Biosynthesis"
     ],
     "249": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "250": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "251": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "252": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "253": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "254": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "255": [],
     "256": [
@@ -916,10 +960,12 @@
     ],
     "266": [],
     "268": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "269": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "270": [
       "Fatty Acid Biosynthesis"
@@ -975,40 +1021,51 @@
       "Glycogen Metabolism"
     ],
     "288": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "289": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "290": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "291": [
       "Fatty Acid Biosynthesis"
     ],
     "292": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "293": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "294": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "295": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "296": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "297": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "298": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "299": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "300": [
       "Fatty Acid Biosynthesis"
@@ -1017,73 +1074,95 @@
       "Fatty Acid Biosynthesis"
     ],
     "302": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "303": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "304": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "305": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "306": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "307": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "308": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "309": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "310": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "311": [
       "Oxidative Phosphorylation",
-      "Fatty Acid Biosynthesis"
+      "Fatty Acid Biosynthesis",
+      "Triacylglycerol Metabolism"
     ],
     "312": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "313": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "314": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "315": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "316": [
       "Oxidative Phosphorylation",
-      "Fatty Acid Biosynthesis"
+      "Fatty Acid Biosynthesis",
+      "Triacylglycerol Metabolism"
     ],
     "317": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "318": [
       "Oxidative Phosphorylation",
-      "Fatty Acid Biosynthesis"
+      "Fatty Acid Biosynthesis",
+      "Triacylglycerol Metabolism"
     ],
     "319": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "320": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "321": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "322": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "323": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "324": [
       "Thermogenesis"
@@ -1116,7 +1195,8 @@
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism"
+      "Galactose Metabolism",
+      "Triacylglycerol Metabolism"
     ],
     "334": [
       "Fructose Metabolism"
@@ -1280,11 +1360,13 @@
     ],
     "384": [
       "Fatty Acid Biosynthesis",
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "385": [
       "Fatty Acid Biosynthesis",
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "386": [
       "Fatty Acid Biosynthesis"
@@ -1387,7 +1469,8 @@
     ],
     "415": [
       "Fatty Acid Biosynthesis",
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "416": [],
     "417": [],
@@ -1791,25 +1874,29 @@
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism"
+      "Galactose Metabolism",
+      "Triacylglycerol Metabolism"
     ],
     "544": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism"
+      "Galactose Metabolism",
+      "Triacylglycerol Metabolism"
     ],
     "545": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism"
+      "Galactose Metabolism",
+      "Triacylglycerol Metabolism"
     ],
     "546": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism"
+      "Galactose Metabolism",
+      "Triacylglycerol Metabolism"
     ],
     "547": [
       "Glycolysis",
@@ -1827,13 +1914,15 @@
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism"
+      "Galactose Metabolism",
+      "Triacylglycerol Metabolism"
     ],
     "550": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism"
+      "Galactose Metabolism",
+      "Triacylglycerol Metabolism"
     ],
     "551": [
       "Amino Acid Biosynthesis"
@@ -1842,115 +1931,134 @@
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism"
+      "Galactose Metabolism",
+      "Triacylglycerol Metabolism"
     ],
     "553": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism"
+      "Galactose Metabolism",
+      "Triacylglycerol Metabolism"
     ],
     "554": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism"
+      "Galactose Metabolism",
+      "Triacylglycerol Metabolism"
     ],
     "555": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism"
+      "Galactose Metabolism",
+      "Triacylglycerol Metabolism"
     ],
     "556": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism"
+      "Galactose Metabolism",
+      "Triacylglycerol Metabolism"
     ],
     "557": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism"
+      "Galactose Metabolism",
+      "Triacylglycerol Metabolism"
     ],
     "558": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism"
+      "Galactose Metabolism",
+      "Triacylglycerol Metabolism"
     ],
     "559": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism"
+      "Galactose Metabolism",
+      "Triacylglycerol Metabolism"
     ],
     "560": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism"
+      "Galactose Metabolism",
+      "Triacylglycerol Metabolism"
     ],
     "561": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism"
+      "Galactose Metabolism",
+      "Triacylglycerol Metabolism"
     ],
     "562": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism"
+      "Galactose Metabolism",
+      "Triacylglycerol Metabolism"
     ],
     "563": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism"
+      "Galactose Metabolism",
+      "Triacylglycerol Metabolism"
     ],
     "564": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism"
+      "Galactose Metabolism",
+      "Triacylglycerol Metabolism"
     ],
     "565": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism"
+      "Galactose Metabolism",
+      "Triacylglycerol Metabolism"
     ],
     "566": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
       "Galactose Metabolism",
-      "Anaplerotic Reactions"
+      "Anaplerotic Reactions",
+      "Triacylglycerol Metabolism"
     ],
     "567": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism"
+      "Galactose Metabolism",
+      "Triacylglycerol Metabolism"
     ],
     "568": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism"
+      "Galactose Metabolism",
+      "Triacylglycerol Metabolism"
     ],
     "569": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism"
+      "Galactose Metabolism",
+      "Triacylglycerol Metabolism"
     ],
     "570": [
       "Glycolysis",
       "Mannose Metabolism",
-      "Galactose Metabolism"
+      "Galactose Metabolism",
+      "Triacylglycerol Metabolism"
     ],
     "571": [
       "Glycolysis",
@@ -1961,27 +2069,32 @@
       "Mannose Metabolism",
       "Galactose Metabolism",
       "Anaplerotic Reactions",
-      "Citrate Shuttle"
+      "Citrate Shuttle",
+      "Triacylglycerol Metabolism"
     ],
     "572": [
       "Glycolysis",
       "Mannose Metabolism",
-      "Galactose Metabolism"
+      "Galactose Metabolism",
+      "Triacylglycerol Metabolism"
     ],
     "573": [
       "Glycolysis",
       "Mannose Metabolism",
-      "Galactose Metabolism"
+      "Galactose Metabolism",
+      "Triacylglycerol Metabolism"
     ],
     "574": [
       "Glycolysis",
       "Mannose Metabolism",
-      "Galactose Metabolism"
+      "Galactose Metabolism",
+      "Triacylglycerol Metabolism"
     ],
     "575": [
       "Glycolysis",
       "Mannose Metabolism",
-      "Galactose Metabolism"
+      "Galactose Metabolism",
+      "Triacylglycerol Metabolism"
     ],
     "576": [
       "Triacylglycerol Metabolism"
@@ -2023,46 +2136,54 @@
       "Pyruvate Oxidation",
       "Anaplerotic Reactions",
       "Gluconeogenesis",
-      "Citrate Shuttle"
+      "Citrate Shuttle",
+      "Triacylglycerol Metabolism"
     ],
     "589": [
       "Pyruvate Oxidation",
       "Anaplerotic Reactions",
       "Gluconeogenesis",
-      "Citrate Shuttle"
+      "Citrate Shuttle",
+      "Triacylglycerol Metabolism"
     ],
     "590": [
       "Pyruvate Oxidation",
       "Anaplerotic Reactions",
       "Gluconeogenesis",
-      "Citrate Shuttle"
+      "Citrate Shuttle",
+      "Triacylglycerol Metabolism"
     ],
     "591": [
       "Pyruvate Oxidation",
       "Anaplerotic Reactions",
       "Gluconeogenesis",
-      "Citrate Shuttle"
+      "Citrate Shuttle",
+      "Triacylglycerol Metabolism"
     ],
     "592": [
       "Pyruvate Oxidation",
       "Gluconeogenesis",
       "Anaplerotic Reactions",
-      "Citrate Shuttle"
+      "Citrate Shuttle",
+      "Triacylglycerol Metabolism"
     ],
     "593": [
       "Pyruvate Oxidation",
       "Anaplerotic Reactions",
       "Gluconeogenesis",
-      "Citrate Shuttle"
+      "Citrate Shuttle",
+      "Triacylglycerol Metabolism"
     ],
     "594": [
       "Pyruvate Oxidation",
       "Anaplerotic Reactions",
       "Gluconeogenesis",
-      "Citrate Shuttle"
+      "Citrate Shuttle",
+      "Triacylglycerol Metabolism"
     ],
     "595": [
-      "Pyruvate Oxidation"
+      "Pyruvate Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "596": [
       "Pyruvate Oxidation",
@@ -2070,10 +2191,12 @@
       "Citric Acid Cycle",
       "Fatty Acid β-Oxidation",
       "Ketone Body Metabolism",
-      "Citrate Shuttle"
+      "Citrate Shuttle",
+      "Triacylglycerol Metabolism"
     ],
     "597": [
-      "Pyruvate Oxidation"
+      "Pyruvate Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "598": [
       "Amino Acid Biosynthesis"
@@ -2085,22 +2208,28 @@
       "Amino Acid Biosynthesis"
     ],
     "601": [
-      "Pyruvate Oxidation"
+      "Pyruvate Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "602": [
-      "Pyruvate Oxidation"
+      "Pyruvate Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "603": [
-      "Pyruvate Oxidation"
+      "Pyruvate Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "604": [
-      "Pyruvate Oxidation"
+      "Pyruvate Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "605": [
-      "Pyruvate Oxidation"
+      "Pyruvate Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "606": [
-      "Pyruvate Oxidation"
+      "Pyruvate Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "607": [
       "Glycolysis",
@@ -2113,138 +2242,178 @@
       "Gluconeogenesis",
       "NADH Shuttles",
       "Anaplerotic Reactions",
-      "Citrate Shuttle"
+      "Citrate Shuttle",
+      "Triacylglycerol Metabolism"
     ],
     "609": [
       "Citric Acid Cycle",
       "Urea Cycle",
       "NADH Shuttles",
-      "Gluconeogenesis"
+      "Gluconeogenesis",
+      "Triacylglycerol Metabolism"
     ],
     "610": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Triacylglycerol Metabolism"
     ],
     "611": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Triacylglycerol Metabolism"
     ],
     "612": [
       "Citric Acid Cycle",
-      "Citrate Shuttle"
+      "Citrate Shuttle",
+      "Triacylglycerol Metabolism"
     ],
     "613": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Triacylglycerol Metabolism"
     ],
     "614": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Triacylglycerol Metabolism"
     ],
     "615": [
       "Citric Acid Cycle",
-      "Urea Cycle"
+      "Urea Cycle",
+      "Triacylglycerol Metabolism"
     ],
     "616": [
       "Citric Acid Cycle",
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "617": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Triacylglycerol Metabolism"
     ],
     "618": [
       "Citric Acid Cycle",
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "619": [
       "Citric Acid Cycle",
-      "Citrate Shuttle"
+      "Citrate Shuttle",
+      "Triacylglycerol Metabolism"
     ],
     "620": [
       "Citric Acid Cycle",
       "Ketone Body Metabolism",
-      "Citrate Shuttle"
+      "Citrate Shuttle",
+      "Triacylglycerol Metabolism"
     ],
     "621": [
       "Citric Acid Cycle",
-      "Citrate Shuttle"
+      "Citrate Shuttle",
+      "Triacylglycerol Metabolism"
     ],
     "622": [
       "Citric Acid Cycle",
-      "Citrate Shuttle"
+      "Citrate Shuttle",
+      "Triacylglycerol Metabolism"
     ],
     "623": [
       "Citric Acid Cycle",
-      "Citrate Shuttle"
+      "Citrate Shuttle",
+      "Triacylglycerol Metabolism"
     ],
     "624": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Triacylglycerol Metabolism"
     ],
     "625": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Triacylglycerol Metabolism"
     ],
     "626": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Triacylglycerol Metabolism"
     ],
     "627": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Triacylglycerol Metabolism"
     ],
     "628": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Triacylglycerol Metabolism"
     ],
     "629": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Triacylglycerol Metabolism"
     ],
     "630": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Triacylglycerol Metabolism"
     ],
     "631": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Triacylglycerol Metabolism"
     ],
     "632": [
       "Citric Acid Cycle",
-      "NADH Shuttles"
+      "NADH Shuttles",
+      "Triacylglycerol Metabolism"
     ],
     "633": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Triacylglycerol Metabolism"
     ],
     "634": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Triacylglycerol Metabolism"
     ],
     "635": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Triacylglycerol Metabolism"
     ],
     "636": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Triacylglycerol Metabolism"
     ],
     "637": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Triacylglycerol Metabolism"
     ],
     "638": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Triacylglycerol Metabolism"
     ],
     "639": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Triacylglycerol Metabolism"
     ],
     "640": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Triacylglycerol Metabolism"
     ],
     "641": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Triacylglycerol Metabolism"
     ],
     "642": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Triacylglycerol Metabolism"
     ],
     "643": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Triacylglycerol Metabolism"
     ],
     "644": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Triacylglycerol Metabolism"
     ],
     "645": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Triacylglycerol Metabolism"
     ],
     "646": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Triacylglycerol Metabolism"
     ],
     "647": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Triacylglycerol Metabolism"
     ],
     "648": [
       "Amino Acid Biosynthesis"
@@ -2253,52 +2422,66 @@
       "Thermogenesis"
     ],
     "650": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Triacylglycerol Metabolism"
     ],
     "651": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Triacylglycerol Metabolism"
     ],
     "652": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Triacylglycerol Metabolism"
     ],
     "653": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Triacylglycerol Metabolism"
     ],
     "654": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Triacylglycerol Metabolism"
     ],
     "655": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Triacylglycerol Metabolism"
     ],
     "656": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Triacylglycerol Metabolism"
     ],
     "657": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Triacylglycerol Metabolism"
     ],
     "658": [
       "Citric Acid Cycle",
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "659": [
       "Citric Acid Cycle",
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "660": [
       "Citric Acid Cycle",
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "661": [
       "Amino Acid Biosynthesis"
     ],
     "662": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Triacylglycerol Metabolism"
     ],
     "663": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Triacylglycerol Metabolism"
     ],
     "664": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Triacylglycerol Metabolism"
     ],
     "665": [
       "Amino Acid Biosynthesis"
@@ -2306,23 +2489,28 @@
     "666": [
       "Citric Acid Cycle",
       "Gluconeogenesis",
-      "NADH Shuttles"
+      "NADH Shuttles",
+      "Triacylglycerol Metabolism"
     ],
     "667": [
       "Citric Acid Cycle",
       "Gluconeogenesis",
-      "NADH Shuttles"
+      "NADH Shuttles",
+      "Triacylglycerol Metabolism"
     ],
     "668": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Triacylglycerol Metabolism"
     ],
     "669": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Triacylglycerol Metabolism"
     ],
     "670": [
       "Citric Acid Cycle",
       "Gluconeogenesis",
-      "NADH Shuttles"
+      "NADH Shuttles",
+      "Triacylglycerol Metabolism"
     ],
     "671": [
       "Pentose Phosphate Pathway"
@@ -2498,64 +2686,84 @@
     ],
     "721": [],
     "722": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "723": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "724": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "725": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "726": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "727": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "728": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "729": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "730": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "731": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "732": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "733": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "734": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "735": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "736": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "737": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "738": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "739": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "740": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "741": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "742": [
       "Purine Biosynthesis"
@@ -2567,261 +2775,336 @@
       "Purine Biosynthesis"
     ],
     "745": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "746": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "747": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "748": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "749": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "750": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "751": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "752": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "753": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "754": [
       "Purine Biosynthesis"
     ],
     "755": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "756": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "757": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "758": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "759": [
       "Purine Biosynthesis"
     ],
     "760": [
       "Fatty Acid β-Oxidation",
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "761": [
       "Fatty Acid β-Oxidation",
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "762": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "763": [
       "Fatty Acid β-Oxidation",
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "764": [
       "Purine Biosynthesis"
     ],
     "765": [
       "Fatty Acid β-Oxidation",
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "766": [
       "Purine Biosynthesis"
     ],
     "767": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "768": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "769": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "770": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "771": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "772": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "773": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "774": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "775": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "776": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "777": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "778": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "779": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "780": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "781": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "782": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "783": [
       "Purine Biosynthesis"
     ],
     "784": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "785": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "786": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "787": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "788": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "789": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "790": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "791": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "792": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "793": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "794": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "795": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "796": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "797": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "798": [
       "Purine Biosynthesis"
     ],
     "799": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "800": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "801": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "802": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "803": [
       "Purine Biosynthesis"
     ],
     "804": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "805": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "806": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "807": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "808": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "809": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "810": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "811": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "812": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "813": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "814": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "815": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "816": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "817": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "818": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "819": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "820": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "821": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "822": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "823": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "824": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "825": [
       "Purine Biosynthesis"
     ],
     "826": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "827": [
       "Purine Biosynthesis"
     ],
     "828": [
       "Fatty Acid β-Oxidation",
-      "Anaplerotic Reactions"
+      "Anaplerotic Reactions",
+      "Triacylglycerol Metabolism"
     ],
     "829": [
       "Ketone Body Metabolism"
@@ -2869,7 +3152,8 @@
       "Ketone Body Metabolism"
     ],
     "844": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "845": [
       "Ketone Body Metabolism"
@@ -3557,13 +3841,17 @@
       "NADH Shuttles"
     ],
     "217": [
-      "Oxidative Phosphorylation"
+      "Oxidative Phosphorylation",
+      "Triacylglycerol Metabolism"
     ],
     "255": [
       "Gluconeogenesis"
     ],
     "435": [
       "Citrate Shuttle"
+    ],
+    "721": [
+      "Triacylglycerol Metabolism"
     ]
   }
 }
