@@ -72,3 +72,11 @@ test('plant gluconeogenesis includes MDH cofactor and DIC without PPP or PEPC',(
  const rs=vm.runInContext('courseReactions',c);
  assert.deepEqual(Array.from(rs.filter(r=>r.objects.includes(1013011)),r=>r.id),['plant-rpe']);
 });
+test('plant gluconeogenesis does not imply undrawn free glucose or mitochondrial PEP synthesis',()=>{
+ const a=vm.runInContext('plantAtlasData',c),get=id=>a.objects.find(o=>o.sourceId===id);
+ for(const id of [50522,271,275])assert.ok(!get(id).pathways.includes('Gluconeogenesis'));
+ assert.ok(get(50522).pathways.includes('Glycolysis'));
+ assert.ok(get(275).referenceLink);
+ assert.ok(!get(275).referenceHighlightPathways.includes('Gluconeogenesis'));
+ assert.ok(get(50529).pathways.includes('Gluconeogenesis'));
+});

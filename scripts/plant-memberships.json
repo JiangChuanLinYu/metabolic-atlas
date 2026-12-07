@@ -855,7 +855,6 @@
       "Anaplerotic Reactions"
     ],
     "271": [
-      "Gluconeogenesis",
       "Anaplerotic Reactions"
     ],
     "272": [
@@ -864,10 +863,7 @@
     "274": [
       "Anaplerotic Reactions"
     ],
-    "275": [
-      "Gluconeogenesis",
-      "Anaplerotic Reactions"
-    ],
+    "275": [],
     "276": [
       "Gluconeogenesis",
       "Anaplerotic Reactions"
@@ -2902,8 +2898,7 @@
     ],
     "13394": [],
     "50522": [
-      "Glycolysis",
-      "Gluconeogenesis"
+      "Glycolysis"
     ],
     "50525": [
       "Glycolysis"
@@ -4094,6 +4089,7 @@
     ]
   },
   "referenceLinks": {
+    "275": "Phosphoenolpyruvate: repeated-label connection, not a reaction or transporter",
     "440": "Repeated metabolite / compartment connection",
     "13394": "Repeated metabolite / compartment connection"
   },
@@ -5899,5 +5895,10 @@
   "objectCount": 1259,
   "showOnlyForPathway": {
     "114": "Purine Degradation"
+  },
+  "referenceHighlightPathways": {
+    "275": [
+      "Anaplerotic Reactions"
+    ]
   }
 }
