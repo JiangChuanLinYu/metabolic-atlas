@@ -851,12 +851,10 @@
       "Triacylglycerol Metabolism"
     ],
     "198": [
-      "NADH Shuttles",
       "Oxidative Phosphorylation",
       "Triacylglycerol Metabolism"
     ],
     "199": [
-      "NADH Shuttles",
       "Oxidative Phosphorylation",
       "Triacylglycerol Metabolism"
     ],
@@ -873,7 +871,6 @@
       "Triacylglycerol Metabolism"
     ],
     "203": [
-      "NADH Shuttles",
       "Oxidative Phosphorylation",
       "Triacylglycerol Metabolism"
     ],
@@ -894,12 +891,10 @@
       "Triacylglycerol Metabolism"
     ],
     "208": [
-      "NADH Shuttles",
       "Oxidative Phosphorylation",
       "Triacylglycerol Metabolism"
     ],
     "209": [
-      "NADH Shuttles",
       "Oxidative Phosphorylation",
       "Triacylglycerol Metabolism"
     ],
@@ -907,33 +902,27 @@
       "Fatty Acid Biosynthesis"
     ],
     "211": [
-      "NADH Shuttles",
       "Oxidative Phosphorylation",
       "Triacylglycerol Metabolism"
     ],
     "212": [
-      "NADH Shuttles",
       "Oxidative Phosphorylation",
       "Triacylglycerol Metabolism"
     ],
     "213": [
-      "NADH Shuttles",
       "Oxidative Phosphorylation",
       "Triacylglycerol Metabolism"
     ],
     "214": [
       "Oxidative Phosphorylation",
-      "NADH Shuttles",
       "Triacylglycerol Metabolism"
     ],
     "215": [
       "Oxidative Phosphorylation",
-      "NADH Shuttles",
       "Triacylglycerol Metabolism"
     ],
     "216": [
       "Oxidative Phosphorylation",
-      "NADH Shuttles",
       "Triacylglycerol Metabolism"
     ],
     "217": [],
@@ -1409,7 +1398,8 @@
       "Galactose Metabolism",
       "Triacylglycerol Metabolism",
       "Cori Cycle",
-      "Glucose–Alanine Cycle"
+      "Glucose–Alanine Cycle",
+      "Fructose Metabolism"
     ],
     "334": [
       "Fructose Metabolism"
@@ -2119,7 +2109,8 @@
       "Galactose Metabolism",
       "Triacylglycerol Metabolism",
       "Cori Cycle",
-      "Glucose–Alanine Cycle"
+      "Glucose–Alanine Cycle",
+      "Fructose Metabolism"
     ],
     "544": [
       "Glycolysis",
@@ -2128,7 +2119,8 @@
       "Galactose Metabolism",
       "Triacylglycerol Metabolism",
       "Cori Cycle",
-      "Glucose–Alanine Cycle"
+      "Glucose–Alanine Cycle",
+      "Fructose Metabolism"
     ],
     "545": [
       "Glycolysis",
@@ -2137,7 +2129,8 @@
       "Galactose Metabolism",
       "Triacylglycerol Metabolism",
       "Cori Cycle",
-      "Glucose–Alanine Cycle"
+      "Glucose–Alanine Cycle",
+      "Fructose Metabolism"
     ],
     "546": [
       "Glycolysis",
@@ -2146,7 +2139,8 @@
       "Galactose Metabolism",
       "Triacylglycerol Metabolism",
       "Cori Cycle",
-      "Glucose–Alanine Cycle"
+      "Glucose–Alanine Cycle",
+      "Fructose Metabolism"
     ],
     "547": [
       "Glycolysis",
@@ -2163,7 +2157,8 @@
       "Galactose Metabolism",
       "Cori Cycle",
       "Glucose–Alanine Cycle",
-      "Triacylglycerol Metabolism"
+      "Triacylglycerol Metabolism",
+      "Fructose Metabolism"
     ],
     "549": [
       "Glycolysis",
@@ -2172,7 +2167,8 @@
       "Galactose Metabolism",
       "Triacylglycerol Metabolism",
       "Cori Cycle",
-      "Glucose–Alanine Cycle"
+      "Glucose–Alanine Cycle",
+      "Fructose Metabolism"
     ],
     "550": [
       "Glycolysis",
@@ -2181,7 +2177,8 @@
       "Galactose Metabolism",
       "Triacylglycerol Metabolism",
       "Cori Cycle",
-      "Glucose–Alanine Cycle"
+      "Glucose–Alanine Cycle",
+      "Fructose Metabolism"
     ],
     "551": [
       "Amino Acid Biosynthesis",
@@ -2194,7 +2191,8 @@
       "Galactose Metabolism",
       "Triacylglycerol Metabolism",
       "Cori Cycle",
-      "Glucose–Alanine Cycle"
+      "Glucose–Alanine Cycle",
+      "Fructose Metabolism"
     ],
     "553": [
       "Glycolysis",
@@ -2203,7 +2201,8 @@
       "Galactose Metabolism",
       "Triacylglycerol Metabolism",
       "Cori Cycle",
-      "Glucose–Alanine Cycle"
+      "Glucose–Alanine Cycle",
+      "Fructose Metabolism"
     ],
     "554": [
       "Glycolysis",
@@ -2212,7 +2211,8 @@
       "Galactose Metabolism",
       "Triacylglycerol Metabolism",
       "Cori Cycle",
-      "Glucose–Alanine Cycle"
+      "Glucose–Alanine Cycle",
+      "Fructose Metabolism"
     ],
     "555": [
       "Glycolysis",
@@ -2221,7 +2221,8 @@
       "Galactose Metabolism",
       "Triacylglycerol Metabolism",
       "Cori Cycle",
-      "Glucose–Alanine Cycle"
+      "Glucose–Alanine Cycle",
+      "Fructose Metabolism"
     ],
     "556": [
       "Glycolysis",
@@ -2230,7 +2231,8 @@
       "Galactose Metabolism",
       "Triacylglycerol Metabolism",
       "Cori Cycle",
-      "Glucose–Alanine Cycle"
+      "Glucose–Alanine Cycle",
+      "Fructose Metabolism"
     ],
     "557": [
       "Glycolysis",
@@ -2240,7 +2242,8 @@
       "Triacylglycerol Metabolism",
       "Cori Cycle",
       "Glucose–Alanine Cycle",
-      "Amino Acid Biosynthesis"
+      "Amino Acid Biosynthesis",
+      "Fructose Metabolism"
     ],
     "558": [
       "Glycolysis",
@@ -2249,7 +2252,8 @@
       "Galactose Metabolism",
       "Triacylglycerol Metabolism",
       "Cori Cycle",
-      "Glucose–Alanine Cycle"
+      "Glucose–Alanine Cycle",
+      "Fructose Metabolism"
     ],
     "559": [
       "Glycolysis",
@@ -2258,7 +2262,8 @@
       "Galactose Metabolism",
       "Triacylglycerol Metabolism",
       "Cori Cycle",
-      "Glucose–Alanine Cycle"
+      "Glucose–Alanine Cycle",
+      "Fructose Metabolism"
     ],
     "560": [
       "Glycolysis",
@@ -2267,7 +2272,8 @@
       "Galactose Metabolism",
       "Triacylglycerol Metabolism",
       "Cori Cycle",
-      "Glucose–Alanine Cycle"
+      "Glucose–Alanine Cycle",
+      "Fructose Metabolism"
     ],
     "561": [
       "Glycolysis",
@@ -2276,7 +2282,8 @@
       "Galactose Metabolism",
       "Triacylglycerol Metabolism",
       "Cori Cycle",
-      "Glucose–Alanine Cycle"
+      "Glucose–Alanine Cycle",
+      "Fructose Metabolism"
     ],
     "562": [
       "Glycolysis",
@@ -2285,7 +2292,8 @@
       "Galactose Metabolism",
       "Triacylglycerol Metabolism",
       "Cori Cycle",
-      "Glucose–Alanine Cycle"
+      "Glucose–Alanine Cycle",
+      "Fructose Metabolism"
     ],
     "563": [
       "Glycolysis",
@@ -2294,7 +2302,8 @@
       "Galactose Metabolism",
       "Triacylglycerol Metabolism",
       "Cori Cycle",
-      "Glucose–Alanine Cycle"
+      "Glucose–Alanine Cycle",
+      "Fructose Metabolism"
     ],
     "564": [
       "Glycolysis",
@@ -2303,7 +2312,8 @@
       "Galactose Metabolism",
       "Triacylglycerol Metabolism",
       "Cori Cycle",
-      "Glucose–Alanine Cycle"
+      "Glucose–Alanine Cycle",
+      "Fructose Metabolism"
     ],
     "565": [
       "Glycolysis",
@@ -2312,7 +2322,8 @@
       "Galactose Metabolism",
       "Triacylglycerol Metabolism",
       "Cori Cycle",
-      "Glucose–Alanine Cycle"
+      "Glucose–Alanine Cycle",
+      "Fructose Metabolism"
     ],
     "566": [
       "Glycolysis",
@@ -2323,7 +2334,8 @@
       "Triacylglycerol Metabolism",
       "Cori Cycle",
       "Glucose–Alanine Cycle",
-      "Amino Acid Biosynthesis"
+      "Amino Acid Biosynthesis",
+      "Fructose Metabolism"
     ],
     "567": [
       "Glycolysis",
@@ -2332,7 +2344,8 @@
       "Galactose Metabolism",
       "Triacylglycerol Metabolism",
       "Cori Cycle",
-      "Glucose–Alanine Cycle"
+      "Glucose–Alanine Cycle",
+      "Fructose Metabolism"
     ],
     "568": [
       "Glycolysis",
@@ -2341,7 +2354,8 @@
       "Galactose Metabolism",
       "Triacylglycerol Metabolism",
       "Cori Cycle",
-      "Glucose–Alanine Cycle"
+      "Glucose–Alanine Cycle",
+      "Fructose Metabolism"
     ],
     "569": [
       "Glycolysis",
@@ -2350,13 +2364,15 @@
       "Galactose Metabolism",
       "Triacylglycerol Metabolism",
       "Cori Cycle",
-      "Glucose–Alanine Cycle"
+      "Glucose–Alanine Cycle",
+      "Fructose Metabolism"
     ],
     "570": [
       "Glycolysis",
       "Mannose Metabolism",
       "Galactose Metabolism",
-      "Triacylglycerol Metabolism"
+      "Triacylglycerol Metabolism",
+      "Fructose Metabolism"
     ],
     "571": [
       "Glycolysis",
@@ -2370,31 +2386,36 @@
       "Citrate Shuttle",
       "Triacylglycerol Metabolism",
       "Amino Acid Catabolism",
-      "Amino Acid Biosynthesis"
+      "Amino Acid Biosynthesis",
+      "Fructose Metabolism"
     ],
     "572": [
       "Glycolysis",
       "Mannose Metabolism",
       "Galactose Metabolism",
-      "Triacylglycerol Metabolism"
+      "Triacylglycerol Metabolism",
+      "Fructose Metabolism"
     ],
     "573": [
       "Glycolysis",
       "Mannose Metabolism",
       "Galactose Metabolism",
-      "Triacylglycerol Metabolism"
+      "Triacylglycerol Metabolism",
+      "Fructose Metabolism"
     ],
     "574": [
       "Glycolysis",
       "Mannose Metabolism",
       "Galactose Metabolism",
-      "Triacylglycerol Metabolism"
+      "Triacylglycerol Metabolism",
+      "Fructose Metabolism"
     ],
     "575": [
       "Glycolysis",
       "Mannose Metabolism",
       "Galactose Metabolism",
-      "Triacylglycerol Metabolism"
+      "Triacylglycerol Metabolism",
+      "Fructose Metabolism"
     ],
     "576": [
       "Triacylglycerol Metabolism",
@@ -3518,7 +3539,6 @@
     ],
     "828": [
       "Fatty Acid β-Oxidation",
-      "Anaplerotic Reactions",
       "Triacylglycerol Metabolism"
     ],
     "829": [
