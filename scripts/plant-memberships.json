@@ -133,13 +133,16 @@
       "Triacylglycerol Metabolism"
     ],
     "35": [
-      "Gluconeogenesis"
+      "Glycolysis",
+      "Mannose Metabolism",
+      "Galactose Metabolism",
+      "Fructose Metabolism"
     ],
     "36": [
       "Gluconeogenesis"
     ],
     "37": [
-      "Gluconeogenesis"
+      "Glycolysis"
     ],
     "38": [
       "Fatty Acid β-Oxidation"
@@ -3570,7 +3573,10 @@
       "Citric Acid Cycle"
     ],
     "98150": [
-      "Pyruvate Oxidation"
+      "Glycolysis",
+      "Mannose Metabolism",
+      "Galactose Metabolism",
+      "Fructose Metabolism"
     ],
     "98162": [
       "Citric Acid Cycle"
@@ -4527,7 +4533,8 @@
       "plant-shared-hk": [
         50525,
         50528,
-        178
+        178,
+        37
       ],
       "plant-shared-pgi": [
         50531,
@@ -4535,7 +4542,8 @@
       ],
       "plant-shared-pfk": [
         50534,
-        50537
+        50537,
+        35
       ],
       "plant-shared-fbp": [
         50538,
@@ -4573,7 +4581,8 @@
       ],
       "plant-shared-pk": [
         50570,
-        50572
+        50572,
+        98150
       ],
       "plant-shared-pdh": [
         50595,

@@ -333,6 +333,42 @@
         "Citric Acid Cycle",
         "Gluconeogenesis"
       ]
+    },
+    {
+      "name": "plant-shared-hk main substrate arrow",
+      "ids": [
+        37,
+        50528
+      ],
+      "pathways": [
+        "Glycolysis"
+      ]
+    },
+    {
+      "name": "plant-shared-pfk main substrate arrow",
+      "ids": [
+        35,
+        50537
+      ],
+      "pathways": [
+        "Glycolysis",
+        "Mannose Metabolism",
+        "Galactose Metabolism",
+        "Fructose Metabolism"
+      ]
+    },
+    {
+      "name": "plant-shared-pk main substrate arrow",
+      "ids": [
+        98150,
+        50572
+      ],
+      "pathways": [
+        "Glycolysis",
+        "Mannose Metabolism",
+        "Galactose Metabolism",
+        "Fructose Metabolism"
+      ]
     }
   ]
 }
