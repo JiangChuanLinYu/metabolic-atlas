@@ -297,7 +297,6 @@
         "Glycolysis",
         "Gluconeogenesis",
         "Mannose Metabolism",
-        "Galactose Metabolism",
         "Fructose Metabolism"
       ]
     },
@@ -353,7 +352,6 @@
       "pathways": [
         "Glycolysis",
         "Mannose Metabolism",
-        "Galactose Metabolism",
         "Fructose Metabolism"
       ]
     },
@@ -366,7 +364,6 @@
       "pathways": [
         "Glycolysis",
         "Mannose Metabolism",
-        "Galactose Metabolism",
         "Fructose Metabolism"
       ]
     }

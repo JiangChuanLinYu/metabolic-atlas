@@ -3,8 +3,8 @@ const c=vm.createContext({});for(const f of ['atlas-data','muscle-data','plant-d
 vm.runInContext("const state={group:'Plant',cell:'C₃ Photosynthetic Cell'};function available(p){return plantAtlasData.availablePathways.includes(p)&&isPathwayAvailable(p,state.group,state.cell)}",c);
 vm.runInContext(fs.readFileSync('dist/route-search.js','utf8').replace(/initRouteSearch\(\);\s*$/,''),c);const run=s=>vm.runInContext(s,c);
 test('plant layers are complete, independently namespaced and reachable by select-all',()=>{
- const unhighlighted = new Set([6, 74, 105, 158, 210053, 210078, 224061, 224062, 224063]);
- const a=run('plantAtlasData');assert.equal(a.objects.length,1260);assert.equal(new Set(a.objects.map(o=>o.id)).size,1260);
+ const unhighlighted = new Set([74, 105, 158, 210053, 210078, 224061, 224062, 224063]);
+ const a=run('plantAtlasData');assert.equal(a.objects.length,1261);assert.equal(new Set(a.objects.map(o=>o.id)).size,1261);
  for(const o of a.objects){assert.equal(o.id,o.sourceId+1000000);assert.ok(fs.existsSync('dist/'+o.asset));for(const k of ['x','y','width','height'])assert.ok(Number.isFinite(o[k]));if(!o.background&&!o.referenceLink&&!unhighlighted.has(o.sourceId))assert.ok(o.pathways.some(p=>run('available('+JSON.stringify(p)+')')),String(o.sourceId));}
  for(const p of ['Light Reactions','Calvin–Benson Cycle','Photorespiration','Urea Cycle','Nitrogen Assimilation','Glyoxylate Cycle'])assert.ok(a.availablePathways.includes(p));
  for(const p of ['Arginine Metabolism','Ketone Body Metabolism','Cori Cycle','Cholesterol Metabolism'])assert.ok(!a.availablePathways.includes(p));
@@ -90,7 +90,7 @@ test('plant highlights separate sterol synthesis, nitrogen assimilation and TAG 
  const shows = (id, pathway) => objects.get(id).pathways.includes(pathway);
  const tag = 'Triacylglycerol Metabolism';
  const oxidation = 'Fatty Acid β-Oxidation';
- assert.deepEqual(Array.from(objects.get(6).pathways), []);
+ assert.deepEqual(Array.from(objects.get(6).pathways), ['Pentose Phosphate Pathway']);
  assert.ok(!shows(13009, 'Aromatic Amino Acid Biosynthesis'));
  assert.ok(shows(50566, 'Aromatic Amino Acid Biosynthesis'));
  assert.ok(!shows(92, 'Nitrogen Assimilation'));

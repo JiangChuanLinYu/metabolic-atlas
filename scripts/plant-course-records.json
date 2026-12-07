@@ -3490,7 +3490,8 @@
     "objects": [
       1050683,
       1050686,
-      1050691
+      1050691,
+      1000006
     ],
     "regulation": [],
     "cells": [
@@ -5009,6 +5010,32 @@
     "summary": true,
     "objects": [
       1000523
+    ],
+    "regulation": [],
+    "cells": [
+      "C₃ Photosynthetic Cell"
+    ]
+  },
+  {
+    "sourceId": 199010,
+    "id": "plant-cytosolic-pepck",
+    "name": "Cytosolic phosphoenolpyruvate carboxykinase",
+    "equation": "Oxaloacetate + ATP → Phosphoenolpyruvate + ADP + CO₂",
+    "metabolites": [
+      "Oxaloacetate",
+      "Phosphoenolpyruvate",
+      "ATP",
+      "ADP",
+      "CO2"
+    ],
+    "source": [
+      "Atlas",
+      1
+    ],
+    "pathway": "Gluconeogenesis",
+    "reversible": false,
+    "objects": [
+      1199010
     ],
     "regulation": [],
     "cells": [

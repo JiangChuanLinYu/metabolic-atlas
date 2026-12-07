@@ -22,7 +22,9 @@
     "5": [
       "Purine Degradation"
     ],
-    "6": [],
+    "6": [
+      "Pentose Phosphate Pathway"
+    ],
     "7": [
       "Photorespiration"
     ],
@@ -129,7 +131,6 @@
     "35": [
       "Glycolysis",
       "Mannose Metabolism",
-      "Galactose Metabolism",
       "Fructose Metabolism"
     ],
     "36": [
@@ -1091,7 +1092,6 @@
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism",
       "Fructose Metabolism"
     ],
     "345": [
@@ -1101,14 +1101,12 @@
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism",
       "Fructose Metabolism"
     ],
     "347": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism",
       "Fructose Metabolism"
     ],
     "348": [
@@ -1929,40 +1927,32 @@
       "Starch & Sucrose Metabolism"
     ],
     "12244": [
-      "Starch & Sucrose Metabolism",
-      "Galactose Metabolism"
+      "Starch & Sucrose Metabolism"
     ],
     "12245": [
-      "Starch & Sucrose Metabolism",
-      "Galactose Metabolism"
+      "Starch & Sucrose Metabolism"
     ],
     "12246": [
       "Starch & Sucrose Metabolism",
       "Galactose Metabolism"
     ],
     "12248": [
-      "Starch & Sucrose Metabolism",
-      "Galactose Metabolism"
+      "Starch & Sucrose Metabolism"
     ],
     "12249": [
-      "Starch & Sucrose Metabolism",
-      "Galactose Metabolism"
+      "Starch & Sucrose Metabolism"
     ],
     "12250": [
-      "Starch & Sucrose Metabolism",
-      "Galactose Metabolism"
+      "Starch & Sucrose Metabolism"
     ],
     "12251": [
-      "Starch & Sucrose Metabolism",
-      "Galactose Metabolism"
+      "Starch & Sucrose Metabolism"
     ],
     "12253": [
-      "Starch & Sucrose Metabolism",
-      "Galactose Metabolism"
+      "Starch & Sucrose Metabolism"
     ],
     "12254": [
-      "Starch & Sucrose Metabolism",
-      "Galactose Metabolism"
+      "Starch & Sucrose Metabolism"
     ],
     "12255": [
       "Starch & Sucrose Metabolism"
@@ -2290,22 +2280,28 @@
       "Mannose Metabolism"
     ],
     "12552": [
-      "Fructose Metabolism"
+      "Fructose Metabolism",
+      "Mannose Metabolism"
     ],
     "12553": [
-      "Fructose Metabolism"
+      "Fructose Metabolism",
+      "Mannose Metabolism"
     ],
     "12554": [
-      "Fructose Metabolism"
+      "Fructose Metabolism",
+      "Mannose Metabolism"
     ],
     "12555": [
-      "Fructose Metabolism"
+      "Fructose Metabolism",
+      "Mannose Metabolism"
     ],
     "12557": [
-      "Fructose Metabolism"
+      "Fructose Metabolism",
+      "Mannose Metabolism"
     ],
     "12558": [
-      "Fructose Metabolism"
+      "Fructose Metabolism",
+      "Mannose Metabolism"
     ],
     "12579": [
       "Triacylglycerol Metabolism"
@@ -2951,59 +2947,49 @@
     "50529": [
       "Glycolysis",
       "Gluconeogenesis",
-      "Pentose Phosphate Pathway",
-      "Galactose Metabolism"
+      "Pentose Phosphate Pathway"
     ],
     "50530": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism",
-      "Fructose Metabolism"
+      "Fructose Metabolism",
+      "Pentose Phosphate Pathway"
     ],
     "50531": [
       "Glycolysis",
       "Gluconeogenesis",
-      "Galactose Metabolism",
-      "Mannose Metabolism",
-      "Fructose Metabolism"
+      "Pentose Phosphate Pathway"
     ],
     "50532": [
       "Glycolysis",
       "Gluconeogenesis",
-      "Galactose Metabolism",
-      "Mannose Metabolism",
-      "Fructose Metabolism"
+      "Pentose Phosphate Pathway"
     ],
     "50533": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism",
       "Fructose Metabolism"
     ],
     "50534": [
       "Glycolysis",
       "Mannose Metabolism",
-      "Galactose Metabolism",
       "Fructose Metabolism"
     ],
     "50535": [
       "Glycolysis",
       "Mannose Metabolism",
-      "Galactose Metabolism",
       "Fructose Metabolism"
     ],
     "50536": [
       "Glycolysis",
       "Mannose Metabolism",
-      "Galactose Metabolism",
       "Fructose Metabolism"
     ],
     "50537": [
       "Glycolysis",
       "Mannose Metabolism",
-      "Galactose Metabolism",
       "Fructose Metabolism"
     ],
     "50538": [
@@ -3022,154 +3008,132 @@
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism",
       "Fructose Metabolism"
     ],
     "50544": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism",
       "Fructose Metabolism"
     ],
     "50545": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism",
       "Fructose Metabolism"
     ],
     "50546": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism",
       "Fructose Metabolism"
     ],
     "50547": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism",
       "Fructose Metabolism"
     ],
     "50548": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism",
       "Fructose Metabolism"
     ],
     "50549": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism",
       "Fructose Metabolism"
     ],
     "50550": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism",
       "Fructose Metabolism"
     ],
     "50553": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism",
       "Fructose Metabolism"
     ],
     "50554": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism",
       "Fructose Metabolism"
     ],
     "50555": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism",
       "Fructose Metabolism"
     ],
     "50556": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism",
       "Fructose Metabolism"
     ],
     "50557": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism",
       "Fructose Metabolism"
     ],
     "50558": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism",
       "Fructose Metabolism"
     ],
     "50559": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism",
       "Fructose Metabolism"
     ],
     "50560": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism",
       "Fructose Metabolism"
     ],
     "50561": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism",
       "Fructose Metabolism"
     ],
     "50562": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism",
       "Fructose Metabolism"
     ],
     "50563": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism",
       "Fructose Metabolism"
     ],
     "50564": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism",
       "Fructose Metabolism"
     ],
     "50565": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism",
       "Fructose Metabolism"
     ],
     "50566": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism",
       "Fructose Metabolism",
       "Anaplerotic Reactions",
       "Aromatic Amino Acid Biosynthesis"
@@ -3178,27 +3142,23 @@
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism",
       "Fructose Metabolism"
     ],
     "50568": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism",
       "Fructose Metabolism"
     ],
     "50569": [
       "Glycolysis",
       "Gluconeogenesis",
       "Mannose Metabolism",
-      "Galactose Metabolism",
       "Fructose Metabolism"
     ],
     "50570": [
       "Glycolysis",
       "Mannose Metabolism",
-      "Galactose Metabolism",
       "Fructose Metabolism"
     ],
     "50571": [
@@ -3206,7 +3166,6 @@
       "Gluconeogenesis",
       "Pyruvate Oxidation",
       "Mannose Metabolism",
-      "Galactose Metabolism",
       "Fructose Metabolism",
       "Anaplerotic Reactions",
       "Amino Acid Catabolism"
@@ -3214,19 +3173,16 @@
     "50572": [
       "Glycolysis",
       "Mannose Metabolism",
-      "Galactose Metabolism",
       "Fructose Metabolism"
     ],
     "50574": [
       "Glycolysis",
       "Mannose Metabolism",
-      "Galactose Metabolism",
       "Fructose Metabolism"
     ],
     "50575": [
       "Glycolysis",
       "Mannose Metabolism",
-      "Galactose Metabolism",
       "Fructose Metabolism"
     ],
     "50576": [
@@ -3331,8 +3287,7 @@
     "50607": [
       "Glycolysis",
       "Gluconeogenesis",
-      "Mannose Metabolism",
-      "Galactose Metabolism"
+      "Mannose Metabolism"
     ],
     "50608": [
       "Citric Acid Cycle",
@@ -3605,7 +3560,6 @@
     "98150": [
       "Glycolysis",
       "Mannose Metabolism",
-      "Galactose Metabolism",
       "Fructose Metabolism"
     ],
     "98162": [
@@ -3678,6 +3632,9 @@
     ],
     "199002": [
       "Fatty Acid Biosynthesis"
+    ],
+    "199010": [
+      "Gluconeogenesis"
     ],
     "199111": [
       "Purine Degradation"
@@ -4682,7 +4639,8 @@
       "plant-shared-6pgd": [
         50683,
         50686,
-        50691
+        50691,
+        6
       ],
       "plant-shared-rpi": [
         50689,
@@ -4901,6 +4859,9 @@
       "plant-rpe": [
         314,
         13011
+      ],
+      "plant-cytosolic-pepck": [
+        199010
       ]
     },
     "molecules": {
@@ -5933,7 +5894,7 @@
     "Fructose Metabolism",
     "Phytosterol Biosynthesis"
   ],
-  "objectCount": 1260,
+  "objectCount": 1261,
   "showOnlyForPathway": {
     "114": "Purine Degradation"
   },
@@ -5954,6 +5915,18 @@
       "rotation": 0,
       "type": 1,
       "asset": "assets/plant/shape-210044.svg"
+    },
+    {
+      "id": 199010,
+      "name": "Cytosolic phosphoenolpyruvate carboxykinase",
+      "text": "",
+      "x": 1207,
+      "y": 2348,
+      "width": 201,
+      "height": 67,
+      "rotation": 0,
+      "type": 1,
+      "asset": "assets/plant/shape-199010.svg"
     }
   ]
 }

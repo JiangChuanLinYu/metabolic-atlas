@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="201" height="67" viewBox="0 0 201 67" fill="#0000FF">
+  <path d="M188 23 C134 22 67 25 6 25" fill="none" stroke="#0000FF" stroke-width="1.2"/>
+  <path d="M2 25 L10 22 L8 25 L10 28 Z"/>
+  <text x="96" y="44" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" font-weight="bold">PEP carboxykinase (cytosolic)</text>
+  <text x="96" y="58" text-anchor="middle" font-family="Arial,sans-serif" font-size="9">ATP → ADP + CO₂</text>
+</svg>
