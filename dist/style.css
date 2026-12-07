@@ -20,3 +20,4 @@
 #atlas-select-all[aria-pressed="true"]{background:#dcebe2;font-weight:600}
 /* Repeated-label connectors are visual references, never reaction hit targets. */
 .atlas-reference-link{pointer-events:none}
+#atlas-map.route-focused .atlas-object.highlighted:not(.query-result):not(.atlas-background):not(.atlas-decoration){opacity:.22;filter:grayscale(1)}

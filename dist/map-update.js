@@ -12,7 +12,7 @@ courseReactions.find(r=>r.id==='pc').metabolites.push('Bicarbonate');
 bindCompound('Bicarbonate',[222]);
 bindReaction('hmg',[478,480,482,486]);bindReaction('gly-synth',[283,284,285,287]);
 const glycogenSynthesis=courseReactions.find(r=>r.id==='gly-synth');glycogenSynthesis.equation='UDP-glucose + glycogen(n) → UDP + glycogen(n+1)';glycogenSynthesis.metabolites=['UDP-Glucose','Glycogen','UDP'];
-bindReaction('pfk2',[1050,1052,1053,1056]);bindReaction('ast',[130,131,132,138,139,265]);
+bindReaction('pfk',[520]);bindReaction('pfk2',[1050,1052,1053,1056]);bindReaction('ast',[130,131,132,138,139,265]);
 bindReaction('purines',[754,759,764,798,825]);bindReaction('amp-synth',[931,934,936]);bindReaction('impdh',[909,911,914,916]);bindReaction('atcase',[969,970,973]);bindReaction('rnr',[979,980,981,1022,1023,1024,1025,1027]);bindReaction('resp',[297,298,299,302,305]);
 const updatedReactionRows=[
  ['pepck','PEP carboxykinase','Oxaloacetate + GTP ⇌ phosphoenolpyruvate + GDP + CO₂',['Oxaloacetate','GTP','Phosphoenolpyruvate','GDP','CO2'],'Ch20',9,[232,234,236,240,257,258,259,261,262,263,264]],

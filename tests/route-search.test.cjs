@@ -52,3 +52,20 @@ test('the glutamate connector follows AST in the NADH shuttle and glutamate sear
  assert.ok(!connector.pathways.includes('Oxidative Phosphorylation'));
  assert.equal(run('routeEdges').some(e=>e.reaction==='ast'&&e.from==='Glutamate'&&e.to==='Aspartate'),false);
 });
+test('animal glucose-to-pyruvate search selects glycolysis and nearby labels only',()=>{
+ const animal=vm.createContext({});
+ for(const file of ['atlas-data','muscle-data','course-data','map-update','muscle-course','route-data','route-update','muscle-routes','availability','cell-atlases','route-search']){
+  vm.runInContext(fs.readFileSync('dist/'+file+'.js','utf8').replace(/initRouteSearch\(\);\s*$/,''),animal);
+ }
+ const runAnimal=source=>vm.runInContext(source,animal);
+ runAnimal("const state={group:'Animal',cell:'Hepatocyte'}; function available(path){return isPathwayAvailable(path,state.group,state.cell)&&(!atlasData.availablePathways||atlasData.availablePathways.includes(path));}");
+ for(const [cell,offset] of [['Hepatocyte',0],['Skeletal Muscle Cell',10000]]){
+  runAnimal('state.cell='+JSON.stringify(cell)+';atlasData=atlasForCell();');
+  const routes=runAnimal("findFocusedRoutes('Glucose','Pyruvate',routeEdges.filter(routeEdgeInCurrentCell)).routes");
+  assert.equal(routes.length,1);
+  assert.deepEqual(Array.from(routes[0],edge=>edge.reaction),['hk','pgi','pfk','ald','gapdh','pgk','pgm','eno','pk']);
+  const ids=runAnimal('routeObjectIds')([routes[0]]);
+  for(const id of [520,522,529,543,571])assert.ok(ids.includes(id+offset));
+  for(const id of [94,123,133,359,360,361,362,363,364,511,512,592,608])assert.ok(!ids.includes(id+offset),String(id));
+ }
+});

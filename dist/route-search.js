@@ -19,20 +19,121 @@ function findRoutes(from,to,edges,limit=200,budget=100000){
  if(from!==to)walk(from,[],new Set([from]));
  routes.sort((a,b)=>a.length-b.length);return {routes,truncated};
 }
+function findFocusedRoutes(from,to,edges,limit=200){
+ if(from===to)return {routes:[],truncated:false};
+ const outgoing=new Map();
+ const seen=new Set();
+ const summaries=new Set(courseReactions.filter(reaction=>reaction.summary).map(reaction=>reaction.id));
+ for(const edge of edges){
+  const key=JSON.stringify([edge.from,edge.to,edge.reaction]);
+  if(seen.has(key))continue;
+  seen.add(key);
+  if(!outgoing.has(edge.from))outgoing.set(edge.from,[]);
+  outgoing.get(edge.from).push(edge);
+ }
+ // Prefer staying in a pathway and using explicit reactions over coarse summaries.
+ const key=(node,pathway)=>JSON.stringify([node,pathway]);
+ const start=key(from,null);
+ const best=new Map([[start,{cost:0,parents:[]}]]);
+ const queue=[{node:from,pathway:null,cost:0,key:start}], destinations=[];
+ let bestCost=Infinity;
+ while(queue.length){
+  queue.sort((a,b)=>b.cost-a.cost);
+  const current=queue.pop();
+  if(current.cost>bestCost)break;
+  if(current.cost!==best.get(current.key).cost)continue;
+  if(current.node===to){bestCost=current.cost;destinations.push(current.key);continue;}
+  for(const edge of outgoing.get(current.node)||[]){
+   const switching=current.pathway!==null&&current.pathway!==edge.pathway;
+   const cost=current.cost+1+2*Number(switching)+2*Number(summaries.has(edge.reaction));
+   const next=key(edge.to,edge.pathway), previous=best.get(next);
+   if(previous&&previous.cost<cost)continue;
+   const parent={key:current.key,edge};
+   if(previous?.cost===cost){previous.parents.push(parent);continue;}
+   best.set(next,{cost,parents:[parent]});
+   queue.push({node:edge.to,pathway:edge.pathway,cost,key:next});
+  }
+ }
+ const routes=[];
+ let truncated=false;
+ function visit(position,path){
+  if(position===start){
+   if(routes.length===limit){truncated=true;return;}
+   routes.push([...path].reverse());
+   return;
+  }
+  for(const parent of best.get(position).parents){
+   if(truncated)return;
+   visit(parent.key,[...path,parent.edge]);
+  }
+ }
+ for(const end of destinations)visit(end,[]);
+ routes.sort((a,b)=>a.length-b.length);
+ return {routes,truncated};
+}
+function usesFocusedRoutes(){return typeof state!=='undefined'&&state.group==='Animal';}
+function routeObjectDistance(a,b){
+ return Math.hypot(
+  Math.max(0,a.x-b.x-b.width,b.x-a.x-a.width),
+  Math.max(0,a.y-b.y-b.height,b.y-a.y-a.height)
+ );
+}
+function focusedRouteObjects(edge,reaction,objects){
+ const get=ids=>(ids||[]).map(id=>objects.get(id)).filter(Boolean);
+ const drawing=get(reaction?.objects);
+ if(!drawing.length)return [];
+ const matching=drawing.filter(o=>o.pathways.includes(edge.pathway));
+ const pending=new Set(matching.length?matching:drawing);
+ const labels=[edge.from,edge.to].map(name=>get(courseMetabolites[name]?.ids));
+ const clusters=[];
+ while(pending.size){
+  const first=pending.values().next().value;
+  const group=[first];
+  pending.delete(first);
+  for(const part of group){
+   for(const candidate of pending){
+    if(routeObjectDistance(part,candidate)>atlasData.width*.025)continue;
+    group.push(candidate);
+    pending.delete(candidate);
+   }
+  }
+  const nearby=labels.map(occurrences=>{
+   const ranked=occurrences.map(label=>({label,distance:Math.min(...group.map(part=>routeObjectDistance(label,part)))}));
+   ranked.sort((a,b)=>a.distance-b.distance);
+   return ranked[0];
+  });
+  const range=atlasData.width*.055;
+  const score=nearby.reduce((total,item)=>total+Math.min(item?.distance??range,range),0);
+  clusters.push({score,objects:[...group,...nearby.filter(item=>item&&item.distance<=range).map(item=>item.label)]});
+ }
+ clusters.sort((a,b)=>a.score-b.score);
+ return clusters[0].objects.map(o=>o.id);
+}
 function routeObjectIds(routes){
  const ids=new Set();
+ const objectsById=new Map(atlasData.objects.filter(o=>!o.background&&!o.referenceLink).map(o=>[o.id,o]));
  for(const edge of routes.flat()){
-  const sharedReaction=courseReactions.find(r=>r.id===edge.reaction)?.sharedId||edge.reaction;
+  const reaction=courseReactions.find(r=>r.id===edge.reaction);
+  const sharedReaction=reaction?.sharedId||edge.reaction;
   const objects=routeMapObjects[sharedReaction];
   if(objects){objects.forEach(id=>ids.add(id));continue;}
-  courseReactions.find(r=>r.id===edge.reaction)?.objects.forEach(id=>ids.add(id));
+  if(usesFocusedRoutes()){
+   focusedRouteObjects(edge,reaction,objectsById).forEach(id=>ids.add(id));
+   continue;
+  }
+  reaction?.objects.forEach(id=>ids.add(id));
   for(const name of [edge.from,edge.to])courseMetabolites[name]?.ids.forEach(id=>ids.add(id));
  }
- return [...ids].filter(id=>atlasData.objects.some(o=>o.id===id&&!o.referenceLink));
+ return [...ids].filter(id=>objectsById.has(id));
 }
-function clearRouteResults(){document.querySelectorAll('.query-result').forEach(el=>el.classList.remove('query-result'));}
+function clearRouteResults(){
+ document.querySelectorAll('.query-result').forEach(el=>el.classList.remove('query-result'));
+ document.getElementById('atlas-map')?.classList.remove('route-focused');
+}
 function highlightRoutes(routes){
- const ids=routeObjectIds(routes);clearRouteResults();
+ const focused=usesFocusedRoutes();
+ const ids=routeObjectIds(focused?routes.slice(0,1):routes);clearRouteResults();
+ if(focused)document.getElementById('atlas-map').classList.add('route-focused');
  ids.forEach(id=>document.querySelector('#atlas-map [data-id="'+id+'"]')?.classList.add('query-result'));
  if(!ids.length)return;
  const chosen=new Set(ids),objects=atlasData.objects.filter(o=>chosen.has(o.id));
@@ -61,13 +162,15 @@ function submitRouteQuery(value,target=''){
  function showRoutes(a,b){
   if(a.kind!=='metabolite'||b.kind!=='metabolite'){result.append(courseNode('p','两个端点请填写底物或产物。查询酶详情时，只输入一个酶名。'));return;}
   if(a.id===b.id){result.append(courseNode('p','起点与终点相同，请选择两个不同物质。'));return;}
-  const {routes,truncated}=findRoutes(a.id,b.id,routeEdges.filter(routeEdgeInCurrentCell));
+  const focused=usesFocusedRoutes();
+  const {routes,truncated}=(focused?findFocusedRoutes:findRoutes)(a.id,b.id,routeEdges.filter(routeEdgeInCurrentCell));
   result.append(courseNode('strong',a.name+' → '+b.name));
-  result.append(courseNode('p',state.cell+' · 已收录的有向反应连接；不重复经过同一物质。共 '+routes.length+' 条'+(truncated?'（达到搜索上限，结果不完整）':'')+'。'));
+  result.append(courseNode('p',state.cell+' · '+(focused?'优先连续的主通路，逐条显示':'已收录的有向反应连接，不重复经过同一物质')+'。共 '+routes.length+' 条'+(truncated?'（达到搜索上限，结果不完整）':'')+'。'));
   if(!routes.length){result.append(courseNode('p',truncated?'搜索达到上限，尚未找到结果，请缩小起点和终点范围。':'当前细胞的已收录反应中未找到连接，不代表生物学上不存在。'));return;}
   result.append(courseNode('p','按底物和产物连接查询，不把 ATP、NADH 等辅因子当作捷径；结果不表示这些反应能同时运行。'));
   highlightRoutes(routes);
-  result.append(courseButton('显示全部结果',()=>highlightRoutes(routes)),courseButton('清除查询',()=>{clearRouteResults();result.replaceChildren();result.hidden=true;}));
+  if(!focused)result.append(courseButton('显示全部结果',()=>highlightRoutes(routes)));
+  result.append(courseButton('清除查询',()=>{clearRouteResults();result.replaceChildren();result.hidden=true;}));
   for(const [i,route] of routes.entries()){
    const section=courseNode('details');section.append(courseNode('summary',(i+1)+'. '+route.length+' 条反应记录'));
    section.append(courseNode('p',[a.name,...route.map(e=>e.to)].join(' → ')));
