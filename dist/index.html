@@ -1,9 +1,39 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Metabolic Atlas</title><link rel="stylesheet" href="style.css?v=f1cb51e54fa9"></head><body>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Metabolic Atlas</title><link rel="stylesheet" href="style.css?v=192fcb27c8eb"></head><body>
 <header class="topbar"><button id="mobile-menu" aria-label="展开或收起通路栏" aria-expanded="true" title="展开或收起通路栏">☰</button><span class="brand">Metabolic Atlas</span><div class="segmented" id="groups" aria-label="Cell groups"></div><select id="cell" aria-label="Cell type"></select><div class="atlas-toolbar" aria-label="图谱视图工具"><button id="atlas-zoom-out" aria-label="缩小" title="缩小">−</button><span id="atlas-zoom-label">100%</span><button id="atlas-zoom-in" aria-label="放大" title="放大">+</button><button id="atlas-fit">全图</button><button id="atlas-focus">定位已选</button></div></header>
-<div class="workspace"><aside id="sidebar"><div class="sidebar-heading"><h2>通路</h2><span id="path-count"></span><button id="collapse">Collapse all</button></div><label class="search"><input id="search" type="search" placeholder="搜索通路…" aria-label="搜索通路"><kbd>/</kbd></label><form id="route-search"><label for="route-query">物质或酶</label><input id="route-query" list="route-suggestions" placeholder="例如 G6P、ATP、PFK-1" autocomplete="off" required><label for="route-target">目标物质 <span>（选填，填写后查路径）</span></label><input id="route-target" list="route-suggestions" placeholder="例如 Pyr" autocomplete="off"><button id="route-submit" type="submit">查看详情</button><datalist id="route-suggestions"></datalist></form><section id="route-results" aria-live="polite" hidden></section><nav id="modules" aria-label="Pathway modules"></nav></aside>
-<main><section class="selected-pathways" aria-labelledby="selected-pathways-title"><div class="selected-pathways-heading"><h2 id="selected-pathways-title">已选 <span id="atlas-selected-count">0</span></h2><button id="atlas-select-all">全选</button><button id="atlas-clear">清空</button></div><div id="atlas-selected" aria-label="已选通路"></div></section><div class="atlas-viewport" tabindex="0" aria-label="代谢通路图谱，滚轮缩放，按住空格和鼠标左键拖动" title="滚轮缩放 · 空格 + 鼠标左键拖动"><div id="atlas-stage"><div id="atlas-map"></div></div></div><p id="atlas-status" role="status"></p></main></div>
-<script src="availability.js?v=efa27f3197fb"></script><script src="app.js?v=28c221520c4c"></script><script src="atlas-data.js?v=68af13a05034"></script><script src="muscle-data.js?v=4103e7ff478f"></script>
+<div class="workspace" id="atlas-workspace"><aside id="sidebar"><div class="sidebar-heading"><h2>通路</h2><span id="path-count"></span><button id="collapse">Collapse all</button></div><label class="search"><input id="search" type="search" placeholder="搜索通路…" aria-label="搜索通路"><kbd>/</kbd></label><form id="route-search"><label for="route-query">物质或酶</label><input id="route-query" list="route-suggestions" placeholder="例如 G6P、ATP、PFK-1" autocomplete="off" required><label for="route-target">目标物质 <span>（选填，填写后查路径）</span></label><input id="route-target" list="route-suggestions" placeholder="例如 Pyr" autocomplete="off"><button id="route-submit" type="submit">查看详情</button><datalist id="route-suggestions"></datalist></form><section id="route-results" aria-live="polite" hidden></section><nav id="modules" aria-label="Pathway modules"></nav></aside>
+<main><section class="selected-pathways" aria-labelledby="selected-pathways-title"><div class="selected-pathways-heading"><h2 id="selected-pathways-title">已选 <span id="atlas-selected-count">0</span></h2><button id="atlas-select-all">全选</button><button id="atlas-clear">清空</button></div><div id="atlas-selected" aria-label="已选通路"></div><button id="history-open" class="history-entry" type="button">History</button></section><div class="atlas-viewport" tabindex="0" aria-label="代谢通路图谱，滚轮缩放，按住空格和鼠标左键拖动" title="滚轮缩放 · 空格 + 鼠标左键拖动"><div id="atlas-stage"><div id="atlas-map"></div></div></div><p id="atlas-status" role="status"></p></main></div>
+<main id="history-view" class="history-view" hidden>
+  <div class="history-library">
+    <button id="history-back" class="history-back" type="button">← 返回代谢图谱</button>
+    <h1 id="history-title" tabindex="-1">History</h1>
+    <p class="history-intro">按代谢主题查阅课程中的发现、经典实验与诺贝尔奖原始课件页。</p>
+    <div id="history-categories" class="history-categories"></div>
+  </div>
+</main>
+<dialog id="history-dialog" class="history-dialog" aria-labelledby="history-topic-title">
+  <header class="history-dialog-header">
+    <div>
+      <h2 id="history-topic-title"></h2>
+      <p id="history-topic-summary"></p>
+    </div>
+    <form method="dialog"><button type="submit" class="history-close" aria-label="关闭课件">×</button></form>
+  </header>
+  <div id="history-slide-scroll" class="history-slide-scroll">
+    <figure>
+      <a id="history-slide-link" target="_blank" rel="noopener" aria-label="在新标签页打开原图">
+        <img id="history-slide-image" alt="">
+      </a>
+      <figcaption id="history-slide-source" aria-live="polite"></figcaption>
+    </figure>
+  </div>
+  <footer class="history-slide-controls">
+    <button id="history-slide-prev" type="button">← 上一页</button>
+    <span id="history-slide-count"></span>
+    <button id="history-slide-next" type="button">下一页 →</button>
+  </footer>
+</dialog>
+<script src="availability.js?v=efa27f3197fb"></script><script src="app.js?v=2f45009267d1"></script><script src="atlas-data.js?v=68af13a05034"></script><script src="muscle-data.js?v=4103e7ff478f"></script>
 <script src="plant-data.js?v=75223183ea81"></script><dialog id="course-dialog" aria-labelledby="course-title"><header><button id="course-back" aria-label="返回上一级" title="返回上一级">←</button><h2 id="course-title"></h2><button id="course-close" aria-label="关闭详情">×</button></header><div id="course-body"></div></dialog><script src="course-slides.js?v=6c2467d912a1"></script><script src="course-data.js?v=950d6e151572"></script><script src="map-update.js?v=3b627e01d999"></script><script src="muscle-course.js?v=b3d48c66355b"></script>
 <script src="plant-course.js?v=19d7fc478c24"></script><script src="cell-atlases.js?v=13d07c1681e3"></script><script src="course.js?v=07771f10cd8c"></script><script src="atlas.js?v=92f5760d36f6"></script><script src="route-data.js?v=f37a68750084"></script><script src="route-update.js?v=19061957b73c"></script><script src="muscle-routes.js?v=8312b1096c7c"></script>
-<script src="plant-routes.js?v=86c9ec655fb8"></script><script src="route-search.js?v=7af6678ac1ba"></script></body></html>
+<script src="plant-routes.js?v=86c9ec655fb8"></script><script src="route-search.js?v=7af6678ac1ba"></script><script src="history-data.js?v=9d0bd108c971"></script><script src="history.js?v=6eb4af9a626e"></script></body></html>

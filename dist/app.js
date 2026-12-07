@@ -29,15 +29,20 @@ function save(){try{localStorage.setItem('metabolic-atlas-ui',JSON.stringify({gr
 function moduleFor(path=state.path){return modules.find(m=>[...m.core,...m.extra].includes(path));}
 function renderCells(){
  $('groups').hidden=true;
- $('cell').replaceChildren(...Object.values(cells).flat().map(name=>{const opt=new Option(({Hepatocyte:'肝细胞','Skeletal Muscle Cell':'肌肉细胞','C₃ Photosynthetic Cell':'植物细胞'})[name],name);opt.selected=name===state.cell;return opt;}));
+ $('cell').replaceChildren(...Object.values(cells).flat().map(name=>{const opt=new Option(({Hepatocyte:'肝细胞','Skeletal Muscle Cell':'肌肉细胞','C₃ Photosynthetic Cell':'植物细胞'})[name],name);opt.selected=name===state.cell;return opt;}),new Option('History','history'));
 
 }
 function selectPath(path){if(!available(path))return;if(typeof atlasSelection!=='undefined')atlasSelection.add(path);state.path=path;const i=modules.findIndex(m=>[...m.core,...m.extra].includes(path));state.open.add(i);if(modules[i].extra.includes(path))state.extra.add(i);$('search').value='';document.body.classList.remove('menu-open');save();renderNav();renderMain();}
 function renderNav(){const query=$('search').value.trim().toLowerCase();$('modules').replaceChildren();let matches=0;modules.forEach((m,i)=>{const paths=[...m.core,...m.extra].filter(p=>available(p)&&p.toLowerCase().includes(query));if(!paths.length)return;matches+=paths.length;const section=document.createElement('section');section.className='module';const expanded=state.open.has(i)||!!query;const heading=document.createElement('button');heading.className='module-heading';heading.setAttribute('aria-expanded',expanded);heading.innerHTML=`<span class="module-symbol">${m.icon}</span><span>${m.name}</span><span class="chevron">${expanded?'⌃':'⌄'}</span>`;heading.onclick=()=>{state.open.has(i)?state.open.delete(i):state.open.add(i);renderNav();};section.append(heading);if(expanded){const list=document.createElement('div');list.className='path-list';paths.filter(p=>query||m.core.includes(p)||state.extra.has(i)).forEach(path=>{const b=document.createElement('button');b.className='path'+(typeof atlasSelection!=='undefined'&&atlasSelection.has(path)?' active':'');b.setAttribute('aria-pressed',typeof atlasSelection!=='undefined'&&atlasSelection.has(path));b.textContent=path;if(path===state.path){b.setAttribute('aria-current','page');const a=document.createElement('span');a.className='arrow';a.textContent='↗';b.append(a);}b.onclick=()=>toggleAtlasPath(path);list.append(b);});section.append(list);if(m.extra.filter(available).length&&!query){const more=document.createElement('button');more.className='more';more.textContent=state.extra.has(i)?'− Hide extensions':`+ ${m.extra.filter(available).length} more pathways`;more.setAttribute('aria-expanded',state.extra.has(i));more.onclick=()=>{state.extra.has(i)?state.extra.delete(i):state.extra.add(i);renderNav();};section.append(more);}}$('modules').append(section);});if(!matches){const p=document.createElement('p');p.className='no-results';p.textContent='No pathways found for this cell context. Try a different name or cell type.';$('modules').append(p);}$('path-count').textContent=query?`${matches} found`:`${modules.reduce((n,m)=>n+m.core.filter(available).length,0)} core`;$('collapse').textContent=state.open.size?'Collapse all':'Expand all';}
 function renderMain(){if(typeof renderAtlas==='function')renderAtlas();}
-$('cell').oninput=$('cell').onchange=e=>changeContext(cells.Plant.includes(e.target.value)?'Plant':'Animal',e.target.value);
+$('cell').onchange=e=>{
+ const value=e.target.value;
+ if(value==='history'){openHistory();return;}
+ if(!$('history-view').hidden)closeHistory();
+ changeContext(cells.Plant.includes(value)?'Plant':'Animal',value);
+};
 $('search').oninput=renderNav;
 $('collapse').onclick=()=>{state.open=state.open.size?new Set():new Set(modules.map((_,i)=>i));renderNav();};
 $('mobile-menu').onclick=()=>{const collapsed=document.body.classList.toggle('sidebar-collapsed');$('mobile-menu').setAttribute('aria-expanded',!collapsed);};
-document.addEventListener('keydown',e=>{if(e.key==='/'&&!['INPUT','SELECT','TEXTAREA'].includes(document.activeElement.tagName)&&!$('course-dialog').open){e.preventDefault();document.body.classList.remove('sidebar-collapsed');$('mobile-menu').setAttribute('aria-expanded','true');$('search').focus();}});
+document.addEventListener('keydown',e=>{if(e.key==='/'&&!['INPUT','SELECT','TEXTAREA'].includes(document.activeElement.tagName)&&!$('course-dialog').open&&$('history-view').hidden){e.preventDefault();document.body.classList.remove('sidebar-collapsed');$('mobile-menu').setAttribute('aria-expanded','true');$('search').focus();}});
 ensureAvailablePath();save();renderCells();renderNav();renderMain();
