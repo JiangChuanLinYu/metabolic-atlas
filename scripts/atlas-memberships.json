@@ -5,10 +5,12 @@
   "memberships": {
     "2": [],
     "3": [
-      "Amino Acid Catabolism"
+      "Amino Acid Catabolism",
+      "Nitrogen Transport"
     ],
     "4": [
-      "Amino Acid Catabolism"
+      "Amino Acid Catabolism",
+      "Nitrogen Transport"
     ],
     "5": [
       "Amino Acid Catabolism",
@@ -21,37 +23,46 @@
     ],
     "7": [
       "Amino Acid Catabolism",
-      "Glucose–Alanine Cycle"
+      "Glucose–Alanine Cycle",
+      "Nitrogen Transport"
     ],
     "8": [
-      "Amino Acid Catabolism"
+      "Amino Acid Catabolism",
+      "Nitrogen Transport"
     ],
     "9": [
       "Amino Acid Catabolism",
       "Glucose–Alanine Cycle",
-      "Urea Cycle"
+      "Urea Cycle",
+      "Nitrogen Transport"
     ],
     "10": [
-      "Amino Acid Catabolism"
+      "Amino Acid Catabolism",
+      "Nitrogen Transport"
     ],
     "11": [
-      "Amino Acid Catabolism"
+      "Amino Acid Catabolism",
+      "Nitrogen Transport"
     ],
     "12": [
       "Amino Acid Catabolism",
-      "Glucose–Alanine Cycle"
+      "Glucose–Alanine Cycle",
+      "Nitrogen Transport"
     ],
     "13": [
       "Amino Acid Catabolism",
-      "Glucose–Alanine Cycle"
+      "Glucose–Alanine Cycle",
+      "Nitrogen Transport"
     ],
     "14": [
       "Amino Acid Catabolism",
-      "Glucose–Alanine Cycle"
+      "Glucose–Alanine Cycle",
+      "Nitrogen Transport"
     ],
     "15": [
       "Amino Acid Catabolism",
-      "Glucose–Alanine Cycle"
+      "Glucose–Alanine Cycle",
+      "Nitrogen Transport"
     ],
     "16": [
       "Amino Acid Catabolism",
@@ -60,10 +71,12 @@
     ],
     "17": [
       "Amino Acid Catabolism",
-      "Glucose–Alanine Cycle"
+      "Glucose–Alanine Cycle",
+      "Nitrogen Transport"
     ],
     "18": [
-      "Amino Acid Catabolism"
+      "Amino Acid Catabolism",
+      "Nitrogen Transport"
     ],
     "19": [
       "Amino Acid Catabolism",
@@ -71,26 +84,32 @@
       "Urea Cycle"
     ],
     "20": [
-      "Amino Acid Catabolism"
+      "Amino Acid Catabolism",
+      "Nitrogen Transport"
     ],
     "21": [
       "Amino Acid Catabolism",
-      "Glucose–Alanine Cycle"
+      "Glucose–Alanine Cycle",
+      "Nitrogen Transport"
     ],
     "22": [
-      "Amino Acid Catabolism"
+      "Amino Acid Catabolism",
+      "Nitrogen Transport"
     ],
     "23": [
       "Amino Acid Catabolism",
-      "Glucose–Alanine Cycle"
+      "Glucose–Alanine Cycle",
+      "Nitrogen Transport"
     ],
     "24": [
       "Amino Acid Catabolism",
-      "Glucose–Alanine Cycle"
+      "Glucose–Alanine Cycle",
+      "Nitrogen Transport"
     ],
     "25": [
       "Amino Acid Catabolism",
-      "Glucose–Alanine Cycle"
+      "Glucose–Alanine Cycle",
+      "Nitrogen Transport"
     ],
     "26": [
       "Amino Acid Catabolism",
@@ -284,7 +303,8 @@
     ],
     "78": [
       "Urea Cycle",
-      "NADH Shuttles"
+      "NADH Shuttles",
+      "Amino Acid Catabolism"
     ],
     "79": [
       "Urea Cycle"
@@ -353,7 +373,8 @@
       "Gluconeogenesis",
       "Cori Cycle",
       "Glucose–Alanine Cycle",
-      "Citrate Shuttle"
+      "Citrate Shuttle",
+      "Amino Acid Catabolism"
     ],
     "97": [
       "Urea Cycle",
@@ -361,7 +382,8 @@
       "Gluconeogenesis",
       "Cori Cycle",
       "Glucose–Alanine Cycle",
-      "Citrate Shuttle"
+      "Citrate Shuttle",
+      "Amino Acid Catabolism"
     ],
     "98": [
       "Urea Cycle",
@@ -374,7 +396,8 @@
       "Gluconeogenesis",
       "Cori Cycle",
       "Glucose–Alanine Cycle",
-      "Citrate Shuttle"
+      "Citrate Shuttle",
+      "Amino Acid Catabolism"
     ],
     "100": [
       "Urea Cycle",
@@ -382,7 +405,8 @@
       "Gluconeogenesis",
       "Cori Cycle",
       "Glucose–Alanine Cycle",
-      "Citrate Shuttle"
+      "Citrate Shuttle",
+      "Amino Acid Catabolism"
     ],
     "101": [
       "Gluconeogenesis",
@@ -395,7 +419,8 @@
       "Cori Cycle",
       "Glucose–Alanine Cycle",
       "Citrate Shuttle",
-      "Urea Cycle"
+      "Urea Cycle",
+      "Amino Acid Catabolism"
     ],
     "103": [
       "NADH Shuttles",
@@ -403,11 +428,13 @@
       "Cori Cycle",
       "Glucose–Alanine Cycle",
       "Citrate Shuttle",
-      "Urea Cycle"
+      "Urea Cycle",
+      "Amino Acid Catabolism"
     ],
     "104": [
       "Urea Cycle",
-      "NADH Shuttles"
+      "NADH Shuttles",
+      "Amino Acid Catabolism"
     ],
     "105": [],
     "106": [
@@ -416,7 +443,8 @@
       "Gluconeogenesis",
       "Cori Cycle",
       "Glucose–Alanine Cycle",
-      "Citrate Shuttle"
+      "Citrate Shuttle",
+      "Amino Acid Catabolism"
     ],
     "107": [
       "Urea Cycle",
@@ -424,7 +452,8 @@
       "Gluconeogenesis",
       "Cori Cycle",
       "Glucose–Alanine Cycle",
-      "Citrate Shuttle"
+      "Citrate Shuttle",
+      "Amino Acid Catabolism"
     ],
     "108": [
       "Urea Cycle",
@@ -432,7 +461,8 @@
       "Gluconeogenesis",
       "Cori Cycle",
       "Glucose–Alanine Cycle",
-      "Citrate Shuttle"
+      "Citrate Shuttle",
+      "Amino Acid Catabolism"
     ],
     "109": [
       "Urea Cycle",
@@ -440,7 +470,8 @@
       "Gluconeogenesis",
       "Cori Cycle",
       "Glucose–Alanine Cycle",
-      "Citrate Shuttle"
+      "Citrate Shuttle",
+      "Amino Acid Catabolism"
     ],
     "110": [
       "Urea Cycle",
@@ -453,7 +484,8 @@
       "Gluconeogenesis",
       "Cori Cycle",
       "Glucose–Alanine Cycle",
-      "Citrate Shuttle"
+      "Citrate Shuttle",
+      "Amino Acid Catabolism"
     ],
     "112": [
       "Urea Cycle",
@@ -477,7 +509,8 @@
     ],
     "116": [
       "Urea Cycle",
-      "NADH Shuttles"
+      "NADH Shuttles",
+      "Amino Acid Catabolism"
     ],
     "117": [
       "Gluconeogenesis",
@@ -661,12 +694,10 @@
     ],
     "155": [
       "Amino Acid Catabolism",
-      "Nitrogen Transport",
       "Urea Cycle"
     ],
     "156": [
-      "Amino Acid Catabolism",
-      "Nitrogen Transport"
+      "Amino Acid Catabolism"
     ],
     "157": [
       "Amino Acid Catabolism"
@@ -674,9 +705,7 @@
     "158": [
       "Amino Acid Catabolism"
     ],
-    "159": [
-      "Amino Acid Catabolism"
-    ],
+    "159": [],
     "160": [
       "Amino Acid Catabolism"
     ],
@@ -721,7 +750,8 @@
     ],
     "171": [
       "Amino Acid Catabolism",
-      "Urea Cycle"
+      "Urea Cycle",
+      "Nitrogen Transport"
     ],
     "172": [
       "Gluconeogenesis",
@@ -1962,7 +1992,8 @@
       "Amino Acid Biosynthesis"
     ],
     "518": [
-      "Aromatic Amino Acid Biosynthesis"
+      "Aromatic Amino Acid Biosynthesis",
+      "Amino Acid Biosynthesis"
     ],
     "520": [
       "Glycolysis",
@@ -1981,7 +2012,8 @@
       "Glucose–Alanine Cycle"
     ],
     "523": [
-      "Aromatic Amino Acid Biosynthesis"
+      "Aromatic Amino Acid Biosynthesis",
+      "Amino Acid Biosynthesis"
     ],
     "524": [
       "Glycolysis"
@@ -2492,12 +2524,10 @@
       "Amino Acid Catabolism"
     ],
     "598": [
-      "Amino Acid Biosynthesis",
-      "Amino Acid Catabolism"
+      "Amino Acid Biosynthesis"
     ],
     "599": [
-      "Amino Acid Biosynthesis",
-      "Amino Acid Catabolism"
+      "Amino Acid Biosynthesis"
     ],
     "600": [
       "Amino Acid Biosynthesis"
@@ -2597,7 +2627,8 @@
       "Urea Cycle",
       "Triacylglycerol Metabolism",
       "Amino Acid Catabolism",
-      "Amino Acid Biosynthesis"
+      "Amino Acid Biosynthesis",
+      "Nitrogen Transport"
     ],
     "616": [
       "Citric Acid Cycle",
@@ -3525,8 +3556,7 @@
       "Ketone Body Metabolism"
     ],
     "840": [
-      "Ketone Body Metabolism",
-      "Amino Acid Catabolism"
+      "Ketone Body Metabolism"
     ],
     "841": [
       "Ketone Body Metabolism"
@@ -3535,20 +3565,17 @@
       "Ketone Body Metabolism"
     ],
     "843": [
-      "Ketone Body Metabolism",
-      "Amino Acid Catabolism"
+      "Ketone Body Metabolism"
     ],
     "844": [
       "Fatty Acid β-Oxidation",
       "Triacylglycerol Metabolism"
     ],
     "845": [
-      "Ketone Body Metabolism",
-      "Amino Acid Catabolism"
+      "Ketone Body Metabolism"
     ],
     "846": [
-      "Ketone Body Metabolism",
-      "Amino Acid Catabolism"
+      "Ketone Body Metabolism"
     ],
     "847": [
       "Ketone Body Metabolism"
@@ -4235,7 +4262,8 @@
       "Cori Cycle",
       "Glucose–Alanine Cycle",
       "Citrate Shuttle",
-      "Urea Cycle"
+      "Urea Cycle",
+      "Amino Acid Catabolism"
     ],
     "130": [
       "NADH Shuttles",
@@ -4254,17 +4282,20 @@
     "273": [
       "Gluconeogenesis",
       "Cori Cycle",
-      "Glucose–Alanine Cycle"
+      "Glucose–Alanine Cycle",
+      "Amino Acid Catabolism"
     ],
     "274": [
       "Gluconeogenesis",
       "Cori Cycle",
-      "Glucose–Alanine Cycle"
+      "Glucose–Alanine Cycle",
+      "Amino Acid Catabolism"
     ],
     "275": [
       "Gluconeogenesis",
       "Cori Cycle",
-      "Glucose–Alanine Cycle"
+      "Glucose–Alanine Cycle",
+      "Amino Acid Catabolism"
     ],
     "416": [
       "Cori Cycle",

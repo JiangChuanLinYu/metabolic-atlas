@@ -11,6 +11,10 @@ test('every new map layer has an explicit classification or is background/attrib
    assert.ok(!o.pathways.includes('Fatty Acid Biosynthesis'),'independent citrate shuttle '+o.id);
    continue;
   }
+  if(o.id===159){
+   assert.deepEqual(Array.from(o.pathways),[]);
+   continue;
+  }
   assert.ok(o.background||o.decorative||o.referenceLink||o.pathways.length,'unmapped '+o.id);
  }
  assert.equal(d.objects.find(o=>o.id===266).decorative,true);

@@ -67,6 +67,7 @@ for(const o of data.objects){
  o.assetVersion=crypto.createHash('sha256').update(assetBytes).digest('hex').slice(0,12);
 }
 data.coverage={
+ 'Amino Acid Biosynthesis':'The PEP-to-aromatic-amino-acid branch is a plant/microbial reference shown for comparison.',
  'Citrate Shuttle':'Mitochondrial citrate export supplies cytosolic acetyl-CoA through ATP citrate lyase.',
  'Glycolysis':'Source diagram',
  'Urea Cycle':'Source diagram',
