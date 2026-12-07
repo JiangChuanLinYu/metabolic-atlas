@@ -6,7 +6,7 @@ for(const [cell,groups]of Object.entries(review))test(cell+' reviewed reaction a
  for(const group of groups)for(const id of group.ids){const o=a.objects.find(o=>(o.sourceId??o.id)===id);assert.deepEqual(Array.from(o.pathways).sort(),[...group.pathways].sort(),group.name+' '+id);}
 });
 test('reused arrow IDs no longer open unrelated enzyme details',()=>{
- const rs=vm.runInContext('courseReactions',c);const expected=[[344,'ald'],[346,'ald'],[333,'tpi'],[668,'idh'],[181,'fas'],[693,'aa-glu-family'],[10668,'idh'],[1000344,'plant-shared-ald'],[1050668,'plant-shared-idh'],[1012091,'plant-plastid-pgm'],[1210059,'plant-ndpk'],[1210043,'plant-udp-kinase']];
+ const rs=vm.runInContext('courseReactions',c);const expected=[[344,'ald'],[346,'ald'],[333,'tpi'],[668,'idh'],[181,'fas'],[693,'aa-glu-family'],[10668,'idh'],[1000344,'plant-shared-ald'],[1050668,'plant-shared-idh'],[1012091,'plant-plastid-pgm'],[1210059,'plant-ndpk'],[1210043,'plant-rnr'],[1210044,'plant-udp-kinase']];
  for(const [id,r]of expected)assert.deepEqual(Array.from(rs.filter(r=>r.objects.includes(id)),r=>r.id),[r]);
  for(const id of [273,274])assert.equal(rs.some(r=>r.objects.includes(id)),false);
 });

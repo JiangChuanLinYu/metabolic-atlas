@@ -2601,7 +2601,8 @@
     "reversible": false,
     "objects": [
       1210049,
-      1210048
+      1210048,
+      1210052
     ],
     "regulation": [],
     "cells": [
@@ -2624,7 +2625,8 @@
     "pathway": "Deoxyribonucleotide Biosynthesis",
     "reversible": false,
     "objects": [
-      1210058
+      1210058,
+      1210043
     ],
     "regulation": [],
     "cells": [
@@ -4907,7 +4909,7 @@
     ]
   },
   {
-    "sourceId": 210043,
+    "sourceId": 210044,
     "id": "plant-udp-kinase",
     "name": "NDP kinase",
     "equation": "UDP + ATP ⇌ UTP + ADP",
@@ -4924,7 +4926,7 @@
     "pathway": "Pyrimidine Biosynthesis",
     "reversible": true,
     "objects": [
-      1210043
+      1210044
     ],
     "regulation": [],
     "cells": [
