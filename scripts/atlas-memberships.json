@@ -394,14 +394,16 @@
       "Gluconeogenesis",
       "Cori Cycle",
       "Glucose–Alanine Cycle",
-      "Citrate Shuttle"
+      "Citrate Shuttle",
+      "Urea Cycle"
     ],
     "103": [
       "NADH Shuttles",
       "Gluconeogenesis",
       "Cori Cycle",
       "Glucose–Alanine Cycle",
-      "Citrate Shuttle"
+      "Citrate Shuttle",
+      "Urea Cycle"
     ],
     "104": [
       "Urea Cycle",
@@ -714,7 +716,8 @@
     "170": [
       "Amino Acid Catabolism",
       "NADH Shuttles",
-      "Urea Cycle"
+      "Urea Cycle",
+      "Amino Acid Biosynthesis"
     ],
     "171": [
       "Amino Acid Catabolism",
@@ -1034,7 +1037,8 @@
       "Cori Cycle",
       "Glucose–Alanine Cycle",
       "Citrate Shuttle",
-      "Amino Acid Catabolism"
+      "Amino Acid Catabolism",
+      "Urea Cycle"
     ],
     "243": [
       "Fatty Acid Biosynthesis"
@@ -2203,7 +2207,8 @@
       "Galactose Metabolism",
       "Triacylglycerol Metabolism",
       "Cori Cycle",
-      "Glucose–Alanine Cycle"
+      "Glucose–Alanine Cycle",
+      "Amino Acid Biosynthesis"
     ],
     "558": [
       "Glycolysis",
@@ -2285,7 +2290,8 @@
       "Anaplerotic Reactions",
       "Triacylglycerol Metabolism",
       "Cori Cycle",
-      "Glucose–Alanine Cycle"
+      "Glucose–Alanine Cycle",
+      "Amino Acid Biosynthesis"
     ],
     "567": [
       "Glycolysis",
@@ -2331,7 +2337,8 @@
       "Anaplerotic Reactions",
       "Citrate Shuttle",
       "Triacylglycerol Metabolism",
-      "Amino Acid Catabolism"
+      "Amino Acid Catabolism",
+      "Amino Acid Biosynthesis"
     ],
     "572": [
       "Glycolysis",
@@ -2544,7 +2551,9 @@
       "Triacylglycerol Metabolism",
       "Cori Cycle",
       "Glucose–Alanine Cycle",
-      "Amino Acid Catabolism"
+      "Amino Acid Catabolism",
+      "Urea Cycle",
+      "Amino Acid Biosynthesis"
     ],
     "609": [
       "Citric Acid Cycle",
@@ -2554,7 +2563,8 @@
       "Cori Cycle",
       "Glucose–Alanine Cycle",
       "Citrate Shuttle",
-      "Amino Acid Catabolism"
+      "Amino Acid Catabolism",
+      "Urea Cycle"
     ],
     "610": [
       "Citric Acid Cycle",
@@ -2586,7 +2596,8 @@
       "Citric Acid Cycle",
       "Urea Cycle",
       "Triacylglycerol Metabolism",
-      "Amino Acid Catabolism"
+      "Amino Acid Catabolism",
+      "Amino Acid Biosynthesis"
     ],
     "616": [
       "Citric Acid Cycle",
@@ -2684,7 +2695,8 @@
       "Cori Cycle",
       "Glucose–Alanine Cycle",
       "Citrate Shuttle",
-      "Amino Acid Catabolism"
+      "Amino Acid Catabolism",
+      "Urea Cycle"
     ],
     "633": [
       "Citric Acid Cycle",
@@ -2854,7 +2866,8 @@
       "Cori Cycle",
       "Glucose–Alanine Cycle",
       "Citrate Shuttle",
-      "Amino Acid Catabolism"
+      "Amino Acid Catabolism",
+      "Urea Cycle"
     ],
     "667": [
       "Citric Acid Cycle",
@@ -2864,7 +2877,8 @@
       "Cori Cycle",
       "Glucose–Alanine Cycle",
       "Citrate Shuttle",
-      "Amino Acid Catabolism"
+      "Amino Acid Catabolism",
+      "Urea Cycle"
     ],
     "668": [
       "Citric Acid Cycle",
@@ -2884,7 +2898,8 @@
       "Cori Cycle",
       "Glucose–Alanine Cycle",
       "Citrate Shuttle",
-      "Amino Acid Catabolism"
+      "Amino Acid Catabolism",
+      "Urea Cycle"
     ],
     "671": [
       "Pentose Phosphate Pathway"
@@ -2944,7 +2959,9 @@
       "Pentose Phosphate Pathway"
     ],
     "690": [
-      "Pentose Phosphate Pathway"
+      "Pentose Phosphate Pathway",
+      "Purine Biosynthesis",
+      "Pyrimidine Biosynthesis"
     ],
     "691": [
       "Pentose Phosphate Pathway"
@@ -3399,7 +3416,8 @@
     ],
     "810": [
       "Fatty Acid β-Oxidation",
-      "Triacylglycerol Metabolism"
+      "Triacylglycerol Metabolism",
+      "Pyrimidine Degradation"
     ],
     "811": [
       "Fatty Acid β-Oxidation",
@@ -3713,10 +3731,12 @@
       "Purine Biosynthesis"
     ],
     "907": [
-      "Purine Biosynthesis"
+      "Purine Biosynthesis",
+      "Deoxyribonucleotide Biosynthesis"
     ],
     "908": [
-      "Purine Biosynthesis"
+      "Purine Biosynthesis",
+      "Deoxyribonucleotide Biosynthesis"
     ],
     "909": [
       "Purine Biosynthesis"
@@ -4214,7 +4234,8 @@
       "Gluconeogenesis",
       "Cori Cycle",
       "Glucose–Alanine Cycle",
-      "Citrate Shuttle"
+      "Citrate Shuttle",
+      "Urea Cycle"
     ],
     "130": [
       "NADH Shuttles",

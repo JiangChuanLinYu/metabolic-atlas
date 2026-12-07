@@ -105,7 +105,7 @@ const mapSummaryRows=[
  ['chol-final','Cholesterol formation (multiple steps)','Squalene → cholesterol',['Squalene','Cholesterol'],'Ch21',48,[491]],
  ['chol-bile','Bile acid synthesis (multiple steps)','Cholesterol → bile acids and bile salts',['Cholesterol','Bile acids','Bile salts'],'Ch21',51,[493,494,495]],
  ['pur-deg','Purine breakdown to bases (multiple steps)','AMP → hypoxanthine; GMP → xanthine',['AMP','GMP','Hypoxanthine','Xanthine'],'Ch22',78,[1030,1033]],
- ['pyr-deg','Thymine breakdown (multiple steps)','Thymine → methylmalonyl-CoA → succinyl-CoA',['Thymine','L-Methylmalonyl-CoA','Succinyl-CoA'],'Ch22',84,[1047]]
+ ['pyr-deg','Thymine breakdown (multiple steps)','Thymine → propionyl-CoA → methylmalonyl-CoA → succinyl-CoA',['Thymine','Propionyl-CoA','L-Methylmalonyl-CoA','Succinyl-CoA'],'Ch22',84,[1047]]
 ];
 mapSummaryRows.forEach(row=>{courseReaction(...row);courseReactions.at(-1).summary=true;});
 for(const names of [['Fructose','Mannose','Galactose'],['IMP','XMP','Adenylosuccinate','GMP','AMP'],['Carbamoyl aspartate','UMP','UTP','CTP']]){

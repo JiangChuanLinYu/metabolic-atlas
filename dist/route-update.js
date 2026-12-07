@@ -53,7 +53,8 @@ const updatedRouteRows=[
  ['pur-deg','GMP','Xanthine','Purine Degradation'],
  ['xo','Hypoxanthine','Xanthine','Purine Degradation'],
  ['xo','Xanthine','Uric acid','Purine Degradation'],
- ['pyr-deg','Thymine','L-Methylmalonyl-CoA','Pyrimidine Degradation'],
+ ['pyr-deg','Thymine','Propionyl-CoA','Pyrimidine Degradation'],
+ ['pyr-deg','Propionyl-CoA','L-Methylmalonyl-CoA','Pyrimidine Degradation'],
  ['pyr-deg','L-Methylmalonyl-CoA','Succinyl-CoA','Pyrimidine Degradation']
 ];
 updatedRouteRows.forEach(row=>routeStep(...row));
