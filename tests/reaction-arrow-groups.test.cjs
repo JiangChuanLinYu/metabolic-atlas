@@ -62,3 +62,13 @@ test('hepatic NADH shuttles show both sides of MAS',()=>{
   assert.ok(!get(id).pathways.includes(pathway), 'unrelated shape '+id);
  }
 });
+test('plant gluconeogenesis includes MDH cofactor and DIC without PPP or PEPC',()=>{
+ const a=vm.runInContext('plantAtlasData',c),get=id=>a.objects.find(o=>o.sourceId===id);
+ for(const id of [50632,401,412])assert.ok(get(id).pathways.includes('Gluconeogenesis'));
+ for(const id of [313,314,315,316,317,318,320]){
+ assert.deepEqual(Array.from(get(id).pathways),['Pentose Phosphate Pathway']);
+ }
+ for(const id of [277,278,279,408,409])assert.ok(!get(id).pathways.includes('Gluconeogenesis'));
+ const rs=vm.runInContext('courseReactions',c);
+ assert.deepEqual(Array.from(rs.filter(r=>r.objects.includes(1013011)),r=>r.id),['plant-rpe']);
+});

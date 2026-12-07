@@ -988,25 +988,25 @@
       "Anaplerotic Reactions"
     ],
     "313": [
-      "Gluconeogenesis"
+      "Pentose Phosphate Pathway"
     ],
     "314": [
-      "Gluconeogenesis"
+      "Pentose Phosphate Pathway"
     ],
     "315": [
-      "Gluconeogenesis"
+      "Pentose Phosphate Pathway"
     ],
     "316": [
-      "Gluconeogenesis"
+      "Pentose Phosphate Pathway"
     ],
     "317": [
-      "Gluconeogenesis"
+      "Pentose Phosphate Pathway"
     ],
     "318": [
-      "Gluconeogenesis"
+      "Pentose Phosphate Pathway"
     ],
     "320": [
-      "Gluconeogenesis"
+      "Pentose Phosphate Pathway"
     ],
     "321": [
       "Pyrimidine Degradation"
@@ -1255,7 +1255,8 @@
       "Anaplerotic Reactions"
     ],
     "401": [
-      "Anaplerotic Reactions"
+      "Anaplerotic Reactions",
+      "Gluconeogenesis"
     ],
     "402": [
       "Fatty Acid Biosynthesis"
@@ -1276,7 +1277,8 @@
       "NADH Shuttles"
     ],
     "412": [
-      "Anaplerotic Reactions"
+      "Anaplerotic Reactions",
+      "Gluconeogenesis"
     ],
     "413": [
       "Anaplerotic Reactions"
@@ -3386,7 +3388,8 @@
       "Citric Acid Cycle"
     ],
     "50632": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Gluconeogenesis"
     ],
     "50633": [
       "Citric Acid Cycle"
@@ -4658,7 +4661,7 @@
       "plant-shared-rpi": [
         50689,
         50692,
-        13011
+        313
       ],
       "plant-shared-pgmut": [
         50699,
@@ -4733,13 +4736,18 @@
         147
       ],
       "plant-tkt1": [
-        13013
+        13013,
+        315
       ],
       "plant-tal": [
-        13019
+        13019,
+        316,
+        317
       ],
       "plant-tkt2": [
-        13027
+        13027,
+        318,
+        320
       ],
       "plant-elongase": [
         13155
@@ -4858,6 +4866,10 @@
       ],
       "plant-udp-kinase": [
         210043
+      ],
+      "plant-rpe": [
+        314,
+        13011
       ]
     },
     "molecules": {

@@ -3478,7 +3478,7 @@
     "objects": [
       1050689,
       1050692,
-      1013011
+      1000313
     ],
     "regulation": [],
     "cells": [
@@ -4034,7 +4034,8 @@
     ],
     "pathway": "Pentose Phosphate Pathway",
     "objects": [
-      1013013
+      1013013,
+      1000315
     ],
     "regulation": [],
     "cells": [
@@ -4056,7 +4057,9 @@
     ],
     "pathway": "Pentose Phosphate Pathway",
     "objects": [
-      1013019
+      1013019,
+      1000316,
+      1000317
     ],
     "regulation": [],
     "cells": [
@@ -4078,7 +4081,9 @@
     ],
     "pathway": "Pentose Phosphate Pathway",
     "objects": [
-      1013027
+      1013027,
+      1000318,
+      1000320
     ],
     "regulation": [],
     "cells": [
@@ -4908,6 +4913,29 @@
       1000279,
       1000283,
       1000310
+    ],
+    "cells": [
+      "C₃ Photosynthetic Cell"
+    ],
+    "regulation": []
+  },
+  {
+    "id": "plant-rpe",
+    "name": "Ribulose-phosphate epimerase",
+    "equation": "Ribulose 5-phosphate ⇌ Xylulose 5-phosphate",
+    "metabolites": [
+      "Ribulose 5-phosphate",
+      "Xylulose 5-phosphate"
+    ],
+    "source": [
+      "Atlas",
+      1
+    ],
+    "pathway": "Pentose Phosphate Pathway",
+    "reversible": true,
+    "objects": [
+      1000314,
+      1013011
     ],
     "cells": [
       "C₃ Photosynthetic Cell"
