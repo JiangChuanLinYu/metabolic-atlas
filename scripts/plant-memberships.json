@@ -22,9 +22,7 @@
     "5": [
       "Purine Degradation"
     ],
-    "6": [
-      "Fatty Acid Biosynthesis"
-    ],
+    "6": [],
     "7": [
       "Photorespiration"
     ],
@@ -93,7 +91,8 @@
       "Fatty Acid Biosynthesis"
     ],
     "26": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "27": [
       "Glycerophospholipid Biosynthesis",
@@ -140,16 +139,20 @@
       "Glycolysis"
     ],
     "38": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "39": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "40": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "41": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "42": [
       "Glyoxylate Cycle"
@@ -173,7 +176,8 @@
       "Glyoxylate Cycle"
     ],
     "49": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "50": [
       "Light Reactions"
@@ -206,7 +210,8 @@
       "Glyoxylate Cycle"
     ],
     "60": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "61": [
       "Anaplerotic Reactions"
@@ -307,7 +312,7 @@
       "Deoxyribonucleotide Biosynthesis"
     ],
     "92": [
-      "Nitrogen Assimilation"
+      "Starch & Sucrose Metabolism"
     ],
     "93": [],
     "94": [
@@ -364,10 +369,12 @@
       "Fatty Acid Biosynthesis"
     ],
     "112": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "113": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "114": [],
     "115": [
@@ -380,22 +387,27 @@
       "Pyrimidine Biosynthesis"
     ],
     "118": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "119": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "120": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "121": [
       "Pyrimidine Biosynthesis"
     ],
     "122": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "123": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "124": [
       "Fatty Acid Biosynthesis"
@@ -404,37 +416,47 @@
       "Fatty Acid Biosynthesis"
     ],
     "126": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "127": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "128": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "129": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "130": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "131": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "132": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "133": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "134": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "135": [
       "Fatty Acid Biosynthesis"
     ],
     "136": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "137": [
       "Fatty Acid Biosynthesis"
@@ -443,31 +465,40 @@
       "Fatty Acid Biosynthesis"
     ],
     "139": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "140": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "141": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "142": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "143": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "144": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "145": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "146": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "147": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "148": [
       "Pyrimidine Biosynthesis"
@@ -549,7 +580,8 @@
       "Light Reactions"
     ],
     "175": [
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Triacylglycerol Metabolism"
     ],
     "176": [
       "Starch & Sucrose Metabolism"
@@ -1279,25 +1311,25 @@
       "Fatty Acid Biosynthesis"
     ],
     "419": [
-      "Fatty Acid Biosynthesis"
+      "Phytosterol Biosynthesis"
     ],
     "420": [
-      "Fatty Acid Biosynthesis"
+      "Phytosterol Biosynthesis"
     ],
     "421": [
-      "Fatty Acid Biosynthesis"
+      "Phytosterol Biosynthesis"
     ],
     "422": [
-      "Fatty Acid Biosynthesis"
+      "Phytosterol Biosynthesis"
     ],
     "423": [
-      "Fatty Acid Biosynthesis"
+      "Phytosterol Biosynthesis"
     ],
     "424": [
-      "Fatty Acid Biosynthesis"
+      "Phytosterol Biosynthesis"
     ],
     "425": [
-      "Fatty Acid Biosynthesis"
+      "Phytosterol Biosynthesis"
     ],
     "426": [
       "Nitrogen Assimilation"
@@ -2619,8 +2651,7 @@
       "Pentose Phosphate Pathway"
     ],
     "13009": [
-      "Pentose Phosphate Pathway",
-      "Aromatic Amino Acid Biosynthesis"
+      "Pentose Phosphate Pathway"
     ],
     "13011": [
       "Pentose Phosphate Pathway"
@@ -3200,18 +3231,15 @@
       "Glycerophospholipid Biosynthesis"
     ],
     "50577": [
-      "Triacylglycerol Metabolism",
       "Glycerophospholipid Biosynthesis"
     ],
     "50578": [
-      "Triacylglycerol Metabolism"
+      "Glycerophospholipid Biosynthesis"
     ],
     "50579": [
-      "Triacylglycerol Metabolism",
       "Glycerophospholipid Biosynthesis"
     ],
     "50580": [
-      "Triacylglycerol Metabolism",
       "Glycerophospholipid Biosynthesis"
     ],
     "50581": [
@@ -3223,7 +3251,6 @@
       "Glycerophospholipid Biosynthesis"
     ],
     "50583": [
-      "Triacylglycerol Metabolism",
       "Glycerophospholipid Biosynthesis"
     ],
     "50584": [
@@ -3569,7 +3596,7 @@
     ],
     "97001": [],
     "98001": [
-      "Citric Acid Cycle"
+      "Phytosterol Biosynthesis"
     ],
     "98150": [
       "Glycolysis",

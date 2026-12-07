@@ -4,7 +4,7 @@ vm.runInContext("const state={group:'Plant',cell:'C₃ Photosynthetic Cell'};fun
 vm.runInContext(fs.readFileSync('dist/route-search.js','utf8').replace(/initRouteSearch\(\);\s*$/,''),c);const run=s=>vm.runInContext(s,c);
 test('plant layers are complete, independently namespaced and reachable by select-all',()=>{
  const a=run('plantAtlasData');assert.equal(a.objects.length,1259);assert.equal(new Set(a.objects.map(o=>o.id)).size,1259);
- for(const o of a.objects){assert.equal(o.id,o.sourceId+1000000);assert.ok(fs.existsSync('dist/'+o.asset));for(const k of ['x','y','width','height'])assert.ok(Number.isFinite(o[k]));if(!o.background&&!o.referenceLink)assert.ok(o.pathways.some(p=>run('available('+JSON.stringify(p)+')')),String(o.sourceId));}
+ for(const o of a.objects){assert.equal(o.id,o.sourceId+1000000);assert.ok(fs.existsSync('dist/'+o.asset));for(const k of ['x','y','width','height'])assert.ok(Number.isFinite(o[k]));if(!o.background&&!o.referenceLink&&o.sourceId!==6)assert.ok(o.pathways.some(p=>run('available('+JSON.stringify(p)+')')),String(o.sourceId));}
  for(const p of ['Light Reactions','Calvin–Benson Cycle','Photorespiration','Urea Cycle','Nitrogen Assimilation','Glyoxylate Cycle'])assert.ok(a.availablePathways.includes(p));
  for(const p of ['Arginine Metabolism','Ketone Body Metabolism','Cori Cycle','Cholesterol Metabolism'])assert.ok(!a.availablePathways.includes(p));
 });
@@ -82,4 +82,24 @@ test('plant anaplerotic highlighting retains the cofactor arrows and excludes ne
  for(const id of [313,314,315,316,317,318,320]){
   assert.ok(!objects.find(o=>o.sourceId===id).pathways.includes('Anaplerotic Reactions'));
  }
+});
+
+test('plant highlights separate sterol synthesis, nitrogen assimilation and TAG oxidation', () => {
+ const objects = new Map(run('plantAtlasData').objects.map(object => [object.sourceId, object]));
+ const shows = (id, pathway) => objects.get(id).pathways.includes(pathway);
+ const tag = 'Triacylglycerol Metabolism';
+ const oxidation = 'Fatty Acid β-Oxidation';
+ assert.deepEqual(Array.from(objects.get(6).pathways), []);
+ assert.ok(!shows(13009, 'Aromatic Amino Acid Biosynthesis'));
+ assert.ok(shows(50566, 'Aromatic Amino Acid Biosynthesis'));
+ assert.ok(!shows(92, 'Nitrogen Assimilation'));
+ assert.ok(shows(228, 'Nitrogen Assimilation'));
+ for (const id of [419, 420, 421, 422, 423, 424, 425, 98001]) {
+  assert.ok(shows(id, 'Phytosterol Biosynthesis'));
+  assert.ok(!shows(id, 'Fatty Acid Biosynthesis'));
+ }
+ for (const id of [50577, 50578, 50579, 50580, 50583]) assert.ok(!shows(id, tag));
+ for (const id of [112, 113, 118, 119, 120, 175]) assert.ok(shows(id, oxidation) && shows(id, tag));
+ assert.ok(!shows(50596, tag));
+ assert.ok(!shows(50616, tag));
 });
