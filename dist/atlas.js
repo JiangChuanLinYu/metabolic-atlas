@@ -2,7 +2,7 @@ const atlasSelection = new Set();
 let atlasHasSavedSelection=false;
 let atlasSelectAllMode=false;
 try{atlasSelectAllMode=localStorage.getItem('metabolic-atlas-select-all')==='true';}catch{}
-try { const saved=JSON.parse(localStorage.getItem('metabolic-atlas-selection')); if(Array.isArray(saved)){atlasHasSavedSelection=true;saved.forEach(p=>atlasSelection.add(p));} } catch {}
+try { const saved=JSON.parse(localStorage.getItem('metabolic-atlas-selection')); if(Array.isArray(saved)){atlasHasSavedSelection=true;saved.forEach(p=>atlasSelection.add(p==='Arginine Metabolism'?'Urea Cycle':p));} } catch {}
 let atlasReady=false;
 let atlasSelectionKey=null;
 function selectedAtlasBounds(objects, selection){

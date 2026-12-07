@@ -81,6 +81,7 @@ data.coverage={
 data.source=mapping.source;
 data.referenceAsset='assets/'+folder+'/reference.png';
 if(muscle||plant){data.coverage={};for(const o of data.objects){o.sourceId=o.id;o.id+=plant?1000000:10000;}data.bindings=mapping.bindings;data.availablePathways=mapping.availablePathways;}
+if(plant)data.coverage['Urea Cycle']='Plant arginine breakdown and urea nitrogen recycling. Ornithine return to the plastid is proposed.';
 data.referenceVersion=crypto.createHash('sha256').update(fs.readFileSync(dir+'reference.png')).digest('hex').slice(0,12);
 fs.writeFileSync(plant?'dist/plant-data.js':muscle?'dist/muscle-data.js':'dist/atlas-data.js',(plant?'const plantAtlasData = ':muscle?'const muscleAtlasData = ':'let atlasData = ')+JSON.stringify(data)+';\n');
 console.log(`Mapped ${data.objects.length} source objects`);

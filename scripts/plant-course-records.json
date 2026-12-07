@@ -863,10 +863,13 @@
     "sourceId": 12344,
     "id": "plant-nr",
     "name": "Nitrate reductase",
-    "equation": "Nitrate → Nitrite",
+    "equation": "Nitrate + NADH + H⁺ → nitrite + NAD⁺ + H₂O",
     "metabolites": [
       "Nitrate",
-      "Nitrite"
+      "Nitrite",
+      "NADH",
+      "NAD+",
+      "Water"
     ],
     "source": [
       "Atlas",
@@ -875,7 +878,9 @@
     "pathway": "Nitrogen Assimilation",
     "reversible": false,
     "objects": [
-      1012344
+      1012344,
+      1012343,
+      1012348
     ],
     "regulation": [
       {
@@ -896,10 +901,13 @@
     "sourceId": 12352,
     "id": "plant-nir",
     "name": "Ferredoxin-dependent nitrite reductase",
-    "equation": "Nitrite → NH4+",
+    "equation": "Nitrite + 6 reduced ferredoxin + 8 H⁺ → NH₄⁺ + 6 oxidized ferredoxin + 2 H₂O",
     "metabolites": [
       "Nitrite",
-      "NH4+"
+      "NH4+",
+      "Reduced ferredoxin",
+      "Oxidized ferredoxin",
+      "Water"
     ],
     "source": [
       "Atlas",
@@ -909,7 +917,8 @@
     "reversible": false,
     "objects": [
       1012352,
-      1012351
+      1012351,
+      1012356
     ],
     "regulation": [],
     "cells": [
@@ -937,7 +946,8 @@
     "reversible": false,
     "objects": [
       1012195,
-      1012194
+      1012194,
+      1012199
     ],
     "regulation": [],
     "cells": [
@@ -964,7 +974,8 @@
     "reversible": false,
     "objects": [
       1012201,
-      1012200
+      1012200,
+      1012205
     ],
     "regulation": [],
     "cells": [
@@ -975,20 +986,23 @@
     "sourceId": 13059,
     "id": "plant-otc",
     "name": "Ornithine transcarbamoylase",
-    "equation": "Ornithine → Citrulline",
+    "equation": "Ornithine + carbamoyl phosphate → citrulline + Pi",
     "metabolites": [
       "Ornithine",
-      "Citrulline"
+      "Citrulline",
+      "Carbamoyl phosphate",
+      "Pi"
     ],
     "source": [
       "Atlas",
       1
     ],
-    "pathway": "Arginine Metabolism",
+    "pathway": "Urea Cycle",
     "reversible": false,
     "objects": [
       1013059,
-      1013058
+      1013058,
+      1099039
     ],
     "regulation": [],
     "cells": [
@@ -999,22 +1013,26 @@
     "sourceId": 13063,
     "id": "plant-ass",
     "name": "Argininosuccinate synthetase",
-    "equation": "Citrulline → Argininosuccinate",
+    "equation": "Citrulline + aspartate + ATP → argininosuccinate + AMP + PPi",
     "metabolites": [
       "Citrulline",
-      "Argininosuccinate"
+      "Argininosuccinate",
+      "Aspartate",
+      "ATP",
+      "AMP",
+      "PPi"
     ],
     "source": [
       "Atlas",
       1
     ],
-    "pathway": "Arginine Metabolism",
+    "pathway": "Urea Cycle",
     "reversible": false,
     "objects": [
       1013063,
       1013062,
       1000206,
-      1000220
+      1013067
     ],
     "regulation": [],
     "cells": [
@@ -1025,19 +1043,21 @@
     "sourceId": 13069,
     "id": "plant-asl",
     "name": "Argininosuccinate lyase",
-    "equation": "Argininosuccinate → Arginine",
+    "equation": "Argininosuccinate → arginine + fumarate",
     "metabolites": [
       "Argininosuccinate",
-      "Arginine"
+      "Arginine",
+      "Fumarate"
     ],
     "source": [
       "Atlas",
       1
     ],
-    "pathway": "Arginine Metabolism",
+    "pathway": "Urea Cycle",
     "reversible": false,
     "objects": [
-      1013069
+      1013069,
+      1013071
     ],
     "regulation": [],
     "cells": [
@@ -1058,10 +1078,12 @@
       "Atlas",
       1
     ],
-    "pathway": "Arginine Metabolism",
+    "pathway": "Urea Cycle",
     "reversible": false,
     "objects": [
-      1000221
+      1000221,
+      1000219,
+      1000220
     ],
     "regulation": [],
     "cells": [
@@ -1072,19 +1094,23 @@
     "sourceId": 224,
     "id": "plant-urease",
     "name": "Urease",
-    "equation": "Urea + H₂O → 2 NH₃ + CO₂",
+    "equation": "Urea + H₂O + 2 H⁺ → 2 NH₄⁺ + CO₂",
     "metabolites": [
       "Urea",
-      "NH4+"
+      "NH4+",
+      "Water",
+      "CO2"
     ],
     "source": [
       "Atlas",
       1
     ],
-    "pathway": "Arginine Metabolism",
+    "pathway": "Urea Cycle",
     "reversible": false,
     "objects": [
-      1000224
+      1000224,
+      1000223,
+      1000225
     ],
     "regulation": [],
     "cells": [
@@ -1095,20 +1121,27 @@
     "sourceId": 21,
     "id": "plant-cps",
     "name": "Glutamine-dependent carbamoyl phosphate synthetase",
-    "equation": "Glutamine → Carbamoyl phosphate",
+    "equation": "Glutamine + HCO₃⁻ + 2 ATP + H₂O → carbamoyl phosphate + glutamate + 2 ADP + Pi",
     "metabolites": [
       "Glutamine",
-      "Carbamoyl phosphate"
+      "Carbamoyl phosphate",
+      "Bicarbonate",
+      "ATP",
+      "Water",
+      "Glutamate",
+      "ADP",
+      "Pi"
     ],
     "source": [
       "Atlas",
       1
     ],
-    "pathway": "Arginine Metabolism",
+    "pathway": "Urea Cycle",
     "reversible": false,
     "objects": [
       1000021,
-      1000020
+      1000020,
+      1000024
     ],
     "regulation": [],
     "cells": [
@@ -4420,7 +4453,8 @@
     "objects": [
       1012350,
       1000397,
-      1000426
+      1000426,
+      1000228
     ],
     "regulation": [],
     "cells": [
@@ -4543,7 +4577,7 @@
     "id": "plant-arginine-trans",
     "sourceId": 230,
     "name": "Arginine transport",
-    "equation": "Arginine transport: Arginine",
+    "equation": "Arginine from plastid to mitochondrion via the cytosol",
     "metabolites": [
       "Arginine"
     ],
@@ -4551,9 +4585,10 @@
       "Atlas",
       1
     ],
-    "pathway": "Arginine Metabolism",
+    "pathway": "Urea Cycle",
     "objects": [
-      1000230
+      1000230,
+      1000207
     ],
     "regulation": [],
     "cells": [
@@ -4565,7 +4600,7 @@
     "id": "plant-ornithine-trans",
     "sourceId": 231,
     "name": "Ornithine transport",
-    "equation": "Ornithine transport: Ornithine",
+    "equation": "Proposed return of ornithine from mitochondrion to plastid",
     "metabolites": [
       "Ornithine"
     ],
@@ -4573,21 +4608,23 @@
       "Atlas",
       1
     ],
-    "pathway": "Arginine Metabolism",
+    "pathway": "Urea Cycle",
     "objects": [
-      1000231
+      1000231,
+      1000210
     ],
     "regulation": [],
     "cells": [
       "C₃ Photosynthetic Cell"
     ],
-    "transport": true
+    "transport": true,
+    "proposed": true
   },
   {
     "id": "plant-ammonium-trans",
     "sourceId": 232,
     "name": "Ammonium transport",
-    "equation": "Ammonium transport: NH4+",
+    "equation": "Ammonium transfer from cytosol to plastid for reassimilation",
     "metabolites": [
       "NH4+"
     ],
@@ -4597,7 +4634,8 @@
     ],
     "pathway": "Nitrogen Assimilation",
     "objects": [
-      1000232
+      1000232,
+      1000229
     ],
     "regulation": [],
     "cells": [

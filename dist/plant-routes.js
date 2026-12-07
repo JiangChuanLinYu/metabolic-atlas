@@ -25,7 +25,9 @@ for(const r of plantCourseRecords){
 addPlantRoute('plant-gs','NH4+','Glutamine','Nitrogen Assimilation');
 addPlantRoute('plant-rubisco-c','CO2','3-Phosphoglycerate','Calvin–Benson Cycle');
 addPlantRoute('plant-icl','Isocitrate','Succinate','Glyoxylate Cycle');
-addPlantRoute('plant-arginase','Arginine','Urea','Arginine Metabolism');
+addPlantRoute('plant-arginase','Arginine','Urea','Urea Cycle');
+addPlantRoute('plant-asl','Argininosuccinate','Fumarate','Urea Cycle');
+addPlantRoute('plant-urease','Urea','NH4+','Nitrogen Assimilation');
 addPlantRoute('plant-sps','Fructose 6-phosphate','Sucrose 6-phosphate','Starch & Sucrose Metabolism');
 Object.assign(compoundAliases,{
  'Ribulose 1,5-bisphosphate':['RuBP','Ru1,5BP'],

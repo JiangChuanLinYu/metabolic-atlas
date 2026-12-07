@@ -7,7 +7,6 @@ function isPathwayAvailable(path, group, cell) {
   const phototrophs = [...oxygenicMicrobes, 'Purple Photosynthetic Bacterium', 'Green Sulfur Bacterium'];
   switch (path) {
     case 'Nitrogen Assimilation':
-    case 'Arginine Metabolism':
     case 'Phytosterol Biosynthesis':
     case 'Fermentation':
       return group==='Plant';
@@ -18,7 +17,7 @@ function isPathwayAvailable(path, group, cell) {
       return group==='Plant'||group==='Animal'&&cell==='Skeletal Muscle Cell';
     case 'Citrate Shuttle':
     case 'Urea Cycle':
-      return group==='Animal' && cell==='Hepatocyte';
+      return group==='Plant'||group==='Animal'&&cell==='Hepatocyte';
     case 'Thermogenesis':
       return group==='Animal' && cell==='Brown Adipocyte';
     case 'Aromatic Amino Acid Biosynthesis':

@@ -55,6 +55,6 @@ test('animal menu has only liver and muscle contexts and removed saved cells rec
 });
 
 test('plant cell can be selected and restored with photosynthetic pathways',()=>{
- const a=app();a.run("changeContext('Plant','C₃ Photosynthetic Cell')");assert.equal(a.run('state.cell'),'C₃ Photosynthetic Cell');assert.equal(a.run("available('Light Reactions')"),true);assert.equal(a.run("available('Urea Cycle')"),false);
+ const a=app();a.run("changeContext('Plant','C₃ Photosynthetic Cell')");assert.equal(a.run('state.cell'),'C₃ Photosynthetic Cell');assert.equal(a.run("available('Light Reactions')"),true);assert.equal(a.run("available('Urea Cycle')"),true);
  assert.equal(app({group:'Plant',cell:'C₃ Photosynthetic Cell',path:'Light Reactions'}).run('state.cell'),'C₃ Photosynthetic Cell');
 });

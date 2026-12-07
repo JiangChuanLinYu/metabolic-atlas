@@ -4865,7 +4865,7 @@
     {
       "id": 12353,
       "name": "Fd(red.)",
-      "text": "reduced ferredoxin",
+      "text": "6 reduced ferredoxin",
       "x": 1266.2718505859375,
       "y": 1387.9136962890625,
       "width": 62.42204666137695,
@@ -4877,7 +4877,7 @@
     {
       "id": 12355,
       "name": "Fd(ox.)",
-      "text": "oxidized ferredoxin",
+      "text": "6 oxidized ferredoxin",
       "x": 1287.234130859375,
       "y": 1358.063720703125,
       "width": 62.67275619506836,
@@ -8045,7 +8045,7 @@
     {
       "id": 21,
       "name": "carbamoyl phosphate\nsynthetase",
-      "text": "glutamine-dependent\rcarbamoyl phosphatesynthetase",
+      "text": "glutamine-dependent\rcarbamoyl phosphate synthetase",
       "x": 1410.571044921875,
       "y": 1254.6575927734375,
       "width": 76.21125793457031,
@@ -10685,7 +10685,7 @@
     {
       "id": 226,
       "name": "Ornithine",
-      "text": "H2O",
+      "text": "H₂O + 2 H⁺",
       "x": 1437.8353271484375,
       "y": 1591.9908447265625,
       "width": 39.609764099121094,
@@ -10745,7 +10745,7 @@
     {
       "id": 231,
       "name": "purine ring assembly",
-      "text": "ornithine transport",
+      "text": "ornithine return\r(proposed)",
       "x": 1145.0888671875,
       "y": 1523.6839599609375,
       "width": 95.7639389038086,

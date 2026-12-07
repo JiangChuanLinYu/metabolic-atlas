@@ -2,7 +2,7 @@ const modules = [
  {name:'Carbohydrate Metabolism',icon:'◈',source:'Ch14 · Ch20',core:['Glycolysis','Gluconeogenesis','Glycogen Metabolism','Pentose Phosphate Pathway'],extra:['Fructose Metabolism','Galactose Metabolism','Mannose Metabolism']},
  {name:'Citric Acid Cycle & Energy',icon:'◎',source:'Ch16 · Ch19-I',core:['Citric Acid Cycle','Oxidative Phosphorylation','Pyruvate Oxidation'],extra:['NADH Shuttles','Anaplerotic Reactions','Thermogenesis','Creatine Phosphate System','Acetate Metabolism','Fermentation']},
  {name:'Lipid Metabolism',icon:'◇',source:'Ch17 · Ch21',core:['Citrate Shuttle','Fatty Acid β-Oxidation','Fatty Acid Biosynthesis','Ketone Body Metabolism','Cholesterol Metabolism'],extra:['Triacylglycerol Metabolism','Lipoprotein Transport','Glycerophospholipid Biosynthesis','Malonyl-CoA Regulation','Phytosterol Biosynthesis']},
- {name:'Amino Acid & Nitrogen Metabolism',icon:'⌁',source:'Ch18',core:['Urea Cycle','Amino Acid Catabolism'],extra:['Nitrogen Transport','Amino Acid Biosynthesis','Aromatic Amino Acid Biosynthesis','Nitrogen Assimilation','Arginine Metabolism']},
+ {name:'Amino Acid & Nitrogen Metabolism',icon:'⌁',source:'Ch18',core:['Urea Cycle','Amino Acid Catabolism'],extra:['Nitrogen Transport','Amino Acid Biosynthesis','Aromatic Amino Acid Biosynthesis','Nitrogen Assimilation']},
  {name:'Photosynthesis & Plant Metabolism',icon:'✳',source:'Ch16 · Ch19-II · Ch20',core:['Calvin–Benson Cycle','Light Reactions','Glyoxylate Cycle'],extra:['Photorespiration','C₄ Carbon Assimilation','Starch & Sucrose Metabolism']},
  {name:'Nucleotide Metabolism',icon:'◇',source:'Ch22',core:['Purine Biosynthesis','Pyrimidine Biosynthesis','Deoxyribonucleotide Biosynthesis'],extra:['Purine Degradation','Pyrimidine Degradation']},
  {name:'Alcohol Metabolism',icon:'◇',source:'Ch14',core:['Ethanol Metabolism'],extra:[]},
@@ -11,7 +11,7 @@ const modules = [
 const cells={Animal:['Hepatocyte','Skeletal Muscle Cell'],Plant:['C₃ Photosynthetic Cell']};
 const $=id=>document.getElementById(id);
 const state={group:'Animal',cell:'Hepatocyte',path:'Glycolysis',open:new Set([0]),extra:new Set()};
-try{const saved=JSON.parse(localStorage.getItem('metabolic-atlas-ui')||'null');if(saved&&cells[saved.group]?.includes(saved.cell)&&modules.some(m=>[...m.core,...m.extra].includes(saved.path))){Object.assign(state,{group:saved.group,cell:saved.cell,path:saved.path});state.open.add(modules.findIndex(m=>[...m.core,...m.extra].includes(state.path)));}}catch{}
+try{const saved=JSON.parse(localStorage.getItem('metabolic-atlas-ui')||'null');if(saved?.path==='Arginine Metabolism')saved.path='Urea Cycle';if(saved&&cells[saved.group]?.includes(saved.cell)&&modules.some(m=>[...m.core,...m.extra].includes(saved.path))){Object.assign(state,{group:saved.group,cell:saved.cell,path:saved.path});state.open.add(modules.findIndex(m=>[...m.core,...m.extra].includes(state.path)));}}catch{}
 function available(path){return modules.some(m=>[...m.core,...m.extra].includes(path))&&isPathwayAvailable(path,state.group,state.cell)&&(typeof atlasForCell==='undefined'||!atlasForCell().availablePathways||atlasForCell().availablePathways.includes(path));}
 function ensureAvailablePath(){
  if(!available(state.path))state.path=modules.flatMap(m=>m.core).find(available);

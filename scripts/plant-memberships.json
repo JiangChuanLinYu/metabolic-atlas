@@ -70,28 +70,23 @@
       "Triacylglycerol Metabolism"
     ],
     "20": [
-      "Nitrogen Assimilation",
-      "Arginine Metabolism",
+      "Urea Cycle",
       "Pyrimidine Biosynthesis"
     ],
     "21": [
-      "Nitrogen Assimilation",
-      "Arginine Metabolism",
+      "Urea Cycle",
       "Pyrimidine Biosynthesis"
     ],
     "22": [
-      "Nitrogen Assimilation",
-      "Arginine Metabolism",
+      "Urea Cycle",
       "Pyrimidine Biosynthesis"
     ],
     "23": [
-      "Nitrogen Assimilation",
-      "Arginine Metabolism",
+      "Urea Cycle",
       "Pyrimidine Biosynthesis"
     ],
     "24": [
-      "Nitrogen Assimilation",
-      "Arginine Metabolism",
+      "Urea Cycle",
       "Pyrimidine Biosynthesis"
     ],
     "25": [
@@ -651,10 +646,10 @@
       "Fatty Acid Biosynthesis"
     ],
     "206": [
-      "Arginine Metabolism"
+      "Urea Cycle"
     ],
     "207": [
-      "Fatty Acid Biosynthesis"
+      "Urea Cycle"
     ],
     "208": [
       "NADH Shuttles",
@@ -664,7 +659,7 @@
       "NADH Shuttles"
     ],
     "210": [
-      "Fatty Acid Biosynthesis"
+      "Urea Cycle"
     ],
     "211": [
       "NADH Shuttles"
@@ -679,7 +674,7 @@
       "NADH Shuttles"
     ],
     "215": [
-      "Arginine Metabolism"
+      "Urea Cycle"
     ],
     "216": [
       "NADH Shuttles"
@@ -688,57 +683,55 @@
       "Oxidative Phosphorylation"
     ],
     "218": [
-      "Arginine Metabolism"
+      "Urea Cycle"
     ],
     "219": [
-      "Arginine Metabolism"
+      "Urea Cycle"
     ],
     "220": [
-      "Arginine Metabolism"
+      "Urea Cycle"
     ],
     "221": [
-      "Arginine Metabolism"
+      "Urea Cycle"
     ],
     "222": [
-      "Arginine Metabolism"
+      "Urea Cycle"
     ],
     "223": [
-      "Arginine Metabolism"
+      "Urea Cycle",
+      "Nitrogen Assimilation"
     ],
     "224": [
-      "Arginine Metabolism",
+      "Urea Cycle",
       "Nitrogen Assimilation"
     ],
     "225": [
-      "Arginine Metabolism",
+      "Urea Cycle",
       "Nitrogen Assimilation"
     ],
     "226": [
-      "Arginine Metabolism",
+      "Urea Cycle",
       "Nitrogen Assimilation"
     ],
     "227": [
-      "Arginine Metabolism",
+      "Urea Cycle",
       "Nitrogen Assimilation"
     ],
     "228": [
-      "Arginine Metabolism",
       "Nitrogen Assimilation"
     ],
     "229": [
-      "Arginine Metabolism",
+      "Urea Cycle",
       "Nitrogen Assimilation"
     ],
     "230": [
-      "Arginine Metabolism",
-      "Nitrogen Assimilation"
+      "Urea Cycle"
     ],
     "231": [
-      "Arginine Metabolism",
-      "Nitrogen Assimilation"
+      "Urea Cycle"
     ],
     "232": [
-      "Arginine Metabolism",
+      "Urea Cycle",
       "Nitrogen Assimilation"
     ],
     "233": [
@@ -2653,43 +2646,43 @@
       "Pentose Phosphate Pathway"
     ],
     "13054": [
-      "Arginine Metabolism"
+      "Urea Cycle"
     ],
     "13055": [
-      "Arginine Metabolism"
+      "Urea Cycle"
     ],
     "13056": [
-      "Arginine Metabolism"
+      "Urea Cycle"
     ],
     "13057": [
-      "Arginine Metabolism"
+      "Urea Cycle"
     ],
     "13058": [
-      "Arginine Metabolism"
+      "Urea Cycle"
     ],
     "13059": [
-      "Arginine Metabolism"
+      "Urea Cycle"
     ],
     "13062": [
-      "Arginine Metabolism"
+      "Urea Cycle"
     ],
     "13063": [
-      "Arginine Metabolism"
+      "Urea Cycle"
     ],
     "13064": [
-      "Arginine Metabolism"
+      "Urea Cycle"
     ],
     "13066": [
-      "Arginine Metabolism"
+      "Urea Cycle"
     ],
     "13067": [
-      "Arginine Metabolism"
+      "Urea Cycle"
     ],
     "13069": [
-      "Arginine Metabolism"
+      "Urea Cycle"
     ],
     "13071": [
-      "Arginine Metabolism"
+      "Urea Cycle"
     ],
     "13152": [
       "Fatty Acid Biosynthesis"
@@ -3622,16 +3615,16 @@
       "Purine Biosynthesis"
     ],
     "99036": [
-      "Arginine Metabolism"
+      "Urea Cycle"
     ],
     "99038": [
-      "Arginine Metabolism"
+      "Urea Cycle"
     ],
     "99039": [
-      "Arginine Metabolism"
+      "Urea Cycle"
     ],
     "99040": [
-      "Arginine Metabolism"
+      "Urea Cycle"
     ],
     "99045": [
       "Pyrimidine Biosynthesis"
@@ -4087,10 +4080,11 @@
       "Fermentation"
     ],
     "540019": [
-      "Arginine Metabolism"
+      "Urea Cycle",
+      "Nitrogen Assimilation"
     ],
     "540020": [
-      "Arginine Metabolism"
+      "Urea Cycle"
     ],
     "540021": [
       "Pyrimidine Biosynthesis"
@@ -5878,7 +5872,7 @@
     "Triacylglycerol Metabolism",
     "Light Reactions",
     "Nitrogen Assimilation",
-    "Arginine Metabolism",
+    "Urea Cycle",
     "Pyrimidine Biosynthesis",
     "Fatty Acid β-Oxidation",
     "Gluconeogenesis",

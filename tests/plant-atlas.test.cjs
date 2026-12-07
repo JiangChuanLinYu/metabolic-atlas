@@ -5,8 +5,8 @@ vm.runInContext(fs.readFileSync('dist/route-search.js','utf8').replace(/initRout
 test('plant layers are complete, independently namespaced and reachable by select-all',()=>{
  const a=run('plantAtlasData');assert.equal(a.objects.length,1259);assert.equal(new Set(a.objects.map(o=>o.id)).size,1259);
  for(const o of a.objects){assert.equal(o.id,o.sourceId+1000000);assert.ok(fs.existsSync('dist/'+o.asset));for(const k of ['x','y','width','height'])assert.ok(Number.isFinite(o[k]));if(!o.background&&!o.referenceLink)assert.ok(o.pathways.some(p=>run('available('+JSON.stringify(p)+')')),String(o.sourceId));}
- for(const p of ['Light Reactions','Calvin–Benson Cycle','Photorespiration','Nitrogen Assimilation','Glyoxylate Cycle'])assert.ok(a.availablePathways.includes(p));
- for(const p of ['Urea Cycle','Ketone Body Metabolism','Cori Cycle','Cholesterol Metabolism'])assert.ok(!a.availablePathways.includes(p));
+ for(const p of ['Light Reactions','Calvin–Benson Cycle','Photorespiration','Urea Cycle','Nitrogen Assimilation','Glyoxylate Cycle'])assert.ok(a.availablePathways.includes(p));
+ for(const p of ['Arginine Metabolism','Ketone Body Metabolism','Cori Cycle','Cholesterol Metabolism'])assert.ok(!a.availablePathways.includes(p));
 });
 test('plant clicks never inherit animal reaction meanings or hormonal regulation',()=>{
  const {a,r,m}=run('({a:plantAtlasData,r:courseReactions,m:courseMetabolites})');
@@ -22,6 +22,16 @@ test('plant route graph includes carbon fixation, sugar entry and nitrogen assim
 });
 test('new plant structures are locally available and retain source links',()=>{
  const structures=run('plantStructures');assert.ok(Object.keys(structures).length>=70);for(const s of Object.values(structures)){assert.ok(fs.existsSync('dist/'+s.structureImage));assert.match(s.structureUrl,/pubchem.ncbi.nlm.nih.gov/);}
+});
+test('plant urea breakdown feeds ammonium assimilation and keeps nitrite transport in its own pathway',()=>{
+ const edges=run('routeEdges.filter(routeEdgeInCurrentCell)');
+ const find=run('findRoutes');
+ assert.ok(find('Arginine','Urea',edges).routes.some(route=>route.some(edge=>edge.pathway==='Urea Cycle')));
+ assert.ok(find('Urea','Glutamine',edges).routes.some(route=>route.some(edge=>edge.reaction==='plant-urease')&&route.some(edge=>edge.reaction==='plant-gs')));
+ const get=id=>run('plantAtlasData').objects.find(o=>o.sourceId===id);
+ assert.deepEqual(Array.from(get(228).pathways),['Nitrogen Assimilation']);
+ assert.ok(get(223).pathways.includes('Nitrogen Assimilation'));
+ assert.match(get(12353).text,/^6 reduced/);
 });
 test('PEPC search connects plant PEP to oxaloacetate and lights both labels and the new arrow',()=>{
  const edges=run("routeEdges.filter(routeEdgeInCurrentCell).filter(e=>e.reaction==='plant-pepc')");
