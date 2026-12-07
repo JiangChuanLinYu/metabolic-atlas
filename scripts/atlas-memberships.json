@@ -1644,35 +1644,27 @@
       "Fatty Acid Biosynthesis"
     ],
     "408": [
-      "Fatty Acid Biosynthesis",
       "Anaplerotic Reactions",
       "Citrate Shuttle"
     ],
-    "409": [
-      "Fatty Acid Biosynthesis"
-    ],
+    "409": [],
     "410": [
-      "Fatty Acid Biosynthesis",
       "Anaplerotic Reactions",
       "Citrate Shuttle"
     ],
     "411": [
-      "Fatty Acid Biosynthesis",
       "Anaplerotic Reactions",
       "Citrate Shuttle"
     ],
     "412": [
-      "Fatty Acid Biosynthesis",
       "Anaplerotic Reactions",
       "Citrate Shuttle"
     ],
     "413": [
-      "Fatty Acid Biosynthesis",
       "Anaplerotic Reactions",
       "Citrate Shuttle"
     ],
     "414": [
-      "Fatty Acid Biosynthesis",
       "Anaplerotic Reactions",
       "Citrate Shuttle"
     ],
@@ -1737,18 +1729,12 @@
       "Citrate Shuttle"
     ],
     "435": [],
-    "436": [
-      "Fatty Acid Biosynthesis"
-    ],
-    "437": [
-      "Fatty Acid Biosynthesis"
-    ],
+    "436": [],
+    "437": [],
     "438": [
       "Deoxyribonucleotide Biosynthesis"
     ],
-    "439": [
-      "Fatty Acid Biosynthesis"
-    ],
+    "439": [],
     "440": [],
     "441": [
       "Triacylglycerol Metabolism"
@@ -2660,7 +2646,8 @@
     "617": [
       "Citric Acid Cycle",
       "Triacylglycerol Metabolism",
-      "Amino Acid Catabolism"
+      "Amino Acid Catabolism",
+      "Citrate Shuttle"
     ],
     "618": [
       "Citric Acid Cycle",

@@ -11,13 +11,21 @@ test('every new map layer has an explicit classification or is background/attrib
    assert.ok(!o.pathways.includes('Fatty Acid Biosynthesis'),'independent citrate shuttle '+o.id);
    continue;
   }
-  if(o.id===159){
+  if([159,409,436,437,439].includes(o.id)){
    assert.deepEqual(Array.from(o.pathways),[]);
    continue;
   }
   assert.ok(o.background||o.decorative||o.referenceLink||o.pathways.length,'unmapped '+o.id);
  }
  assert.equal(d.objects.find(o=>o.id===266).decorative,true);
+});
+test('citrate synthase arrow and the malic enzyme branch highlight separately from fatty acid synthesis',()=>{
+ const data=run('atlasData'),get=id=>data.objects.find(o=>o.id===id);
+ assert.ok(get(617).pathways.includes('Citrate Shuttle'));
+ for(const id of [408,410,411,412,413,414]){
+  assert.ok(get(id).pathways.includes('Citrate Shuttle'));
+  assert.ok(!get(id).pathways.includes('Fatty Acid Biosynthesis'));
+ }
 });
 test('reused source IDs no longer open unrelated reactions or compounds',()=>{
  assert.ok(run("courseMetabolites['Glucose 6-phosphate'].ids.includes(94)"));
