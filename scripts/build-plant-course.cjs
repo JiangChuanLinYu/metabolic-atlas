@@ -42,7 +42,12 @@ addPlantRoute('plant-rubisco-c','CO2','3-Phosphoglycerate','Calvin–Benson Cycl
 addPlantRoute('plant-icl','Isocitrate','Succinate','Glyoxylate Cycle');
 addPlantRoute('plant-arginase','Arginine','Urea','Urea Cycle');
 addPlantRoute('plant-asl','Argininosuccinate','Fumarate','Urea Cycle');
-addPlantRoute('plant-urease','Urea','NH4+','Nitrogen Assimilation');
+for(const product of ['Phenylalanine','Tyrosine']){
+ addPlantRoute('plant-aromatic-summary','Phosphoenolpyruvate',product,'Aromatic Amino Acid Biosynthesis');
+}
+for(const product of ['Tryptophan','Phenylalanine','Tyrosine']){
+ addPlantRoute('plant-aromatic-summary','Erythrose 4-phosphate',product,'Aromatic Amino Acid Biosynthesis');
+}
 addPlantRoute('plant-sps','Fructose 6-phosphate','Sucrose 6-phosphate','Starch & Sucrose Metabolism');
 Object.assign(compoundAliases,{
  'Ribulose 1,5-bisphosphate':['RuBP','Ru1,5BP'],

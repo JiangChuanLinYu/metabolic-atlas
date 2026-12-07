@@ -4979,5 +4979,33 @@
       "C₃ Photosynthetic Cell"
     ],
     "regulation": []
+  },
+  {
+    "sourceId": 523,
+    "id": "plant-aromatic-summary",
+    "name": "Shikimate pathway and aromatic amino acid biosynthesis",
+    "equation": "Phosphoenolpyruvate + erythrose 4-phosphate → chorismate → tryptophan, phenylalanine or tyrosine (multiple steps)",
+    "metabolites": [
+      "Phosphoenolpyruvate",
+      "Tryptophan",
+      "Erythrose 4-phosphate",
+      "Phenylalanine",
+      "Tyrosine",
+      "Chorismate"
+    ],
+    "source": [
+      "Atlas",
+      1
+    ],
+    "pathway": "Aromatic Amino Acid Biosynthesis",
+    "reversible": false,
+    "summary": true,
+    "objects": [
+      1000523
+    ],
+    "regulation": [],
+    "cells": [
+      "C₃ Photosynthetic Cell"
+    ]
   }
 ]

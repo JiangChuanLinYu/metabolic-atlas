@@ -23,14 +23,17 @@ test('plant route graph includes carbon fixation, sugar entry and nitrogen assim
 test('new plant structures are locally available and retain source links',()=>{
  const structures=run('plantStructures');assert.ok(Object.keys(structures).length>=70);for(const s of Object.values(structures)){assert.ok(fs.existsSync('dist/'+s.structureImage));assert.match(s.structureUrl,/pubchem.ncbi.nlm.nih.gov/);}
 });
-test('plant urea breakdown feeds ammonium assimilation and keeps nitrite transport in its own pathway',()=>{
+test('plant urea recycling and nitrate assimilation highlight their own nitrogen sources',()=>{
  const edges=run('routeEdges.filter(routeEdgeInCurrentCell)');
  const find=run('findRoutes');
  assert.ok(find('Arginine','Urea',edges).routes.some(route=>route.some(edge=>edge.pathway==='Urea Cycle')));
  assert.ok(find('Urea','Glutamine',edges).routes.some(route=>route.some(edge=>edge.reaction==='plant-urease')&&route.some(edge=>edge.reaction==='plant-gs')));
  const get=id=>run('plantAtlasData').objects.find(o=>o.sourceId===id);
  assert.deepEqual(Array.from(get(228).pathways),['Nitrogen Assimilation']);
- assert.ok(get(223).pathways.includes('Nitrogen Assimilation'));
+ assert.deepEqual(Array.from(get(223).pathways),['Urea Cycle']);
+ assert.ok(get(12195).pathways.includes('Urea Cycle'));
+ assert.ok(!edges.some(edge=>edge.reaction==='plant-urease'&&edge.pathway==='Nitrogen Assimilation'));
+ assert.ok(find('Erythrose 4-phosphate','Tyrosine',edges).routes.some(route=>route.some(edge=>edge.reaction==='plant-aromatic-summary')));
  assert.match(get(12353).text,/^6 reduced/);
 });
 test('PEPC search connects plant PEP to oxaloacetate and lights both labels and the new arrow',()=>{

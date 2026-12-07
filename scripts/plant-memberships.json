@@ -698,31 +698,25 @@
       "Urea Cycle"
     ],
     "223": [
-      "Urea Cycle",
-      "Nitrogen Assimilation"
+      "Urea Cycle"
     ],
     "224": [
-      "Urea Cycle",
-      "Nitrogen Assimilation"
+      "Urea Cycle"
     ],
     "225": [
-      "Urea Cycle",
-      "Nitrogen Assimilation"
+      "Urea Cycle"
     ],
     "226": [
-      "Urea Cycle",
-      "Nitrogen Assimilation"
+      "Urea Cycle"
     ],
     "227": [
-      "Urea Cycle",
-      "Nitrogen Assimilation"
+      "Urea Cycle"
     ],
     "228": [
       "Nitrogen Assimilation"
     ],
     "229": [
-      "Urea Cycle",
-      "Nitrogen Assimilation"
+      "Urea Cycle"
     ],
     "230": [
       "Urea Cycle"
@@ -731,8 +725,7 @@
       "Urea Cycle"
     ],
     "232": [
-      "Urea Cycle",
-      "Nitrogen Assimilation"
+      "Urea Cycle"
     ],
     "233": [
       "Galactose Metabolism"
@@ -1167,7 +1160,8 @@
     ],
     "373": [],
     "374": [
-      "Pyrimidine Degradation"
+      "Pyrimidine Degradation",
+      "Urea Cycle"
     ],
     "375": [
       "Light Reactions"
@@ -1799,28 +1793,35 @@
       "Purine Biosynthesis"
     ],
     "12191": [
-      "Nitrogen Assimilation"
+      "Nitrogen Assimilation",
+      "Urea Cycle"
     ],
     "12192": [
-      "Nitrogen Assimilation"
+      "Nitrogen Assimilation",
+      "Urea Cycle"
     ],
     "12193": [
       "Nitrogen Assimilation"
     ],
     "12194": [
-      "Nitrogen Assimilation"
+      "Nitrogen Assimilation",
+      "Urea Cycle"
     ],
     "12195": [
-      "Nitrogen Assimilation"
+      "Nitrogen Assimilation",
+      "Urea Cycle"
     ],
     "12196": [
-      "Nitrogen Assimilation"
+      "Nitrogen Assimilation",
+      "Urea Cycle"
     ],
     "12198": [
-      "Nitrogen Assimilation"
+      "Nitrogen Assimilation",
+      "Urea Cycle"
     ],
     "12199": [
-      "Nitrogen Assimilation"
+      "Nitrogen Assimilation",
+      "Urea Cycle"
     ],
     "12200": [
       "Nitrogen Assimilation"
@@ -2618,7 +2619,8 @@
       "Pentose Phosphate Pathway"
     ],
     "13009": [
-      "Pentose Phosphate Pathway"
+      "Pentose Phosphate Pathway",
+      "Aromatic Amino Acid Biosynthesis"
     ],
     "13011": [
       "Pentose Phosphate Pathway"
@@ -3135,7 +3137,8 @@
       "Mannose Metabolism",
       "Galactose Metabolism",
       "Fructose Metabolism",
-      "Anaplerotic Reactions"
+      "Anaplerotic Reactions",
+      "Aromatic Amino Acid Biosynthesis"
     ],
     "50567": [
       "Glycolysis",
@@ -3171,7 +3174,8 @@
       "Mannose Metabolism",
       "Galactose Metabolism",
       "Fructose Metabolism",
-      "Anaplerotic Reactions"
+      "Anaplerotic Reactions",
+      "Amino Acid Catabolism"
     ],
     "50572": [
       "Glycolysis",
@@ -3252,7 +3256,8 @@
     "50592": [
       "Pyruvate Oxidation",
       "Gluconeogenesis",
-      "Anaplerotic Reactions"
+      "Anaplerotic Reactions",
+      "Amino Acid Catabolism"
     ],
     "50593": [
       "Pyruvate Oxidation",
@@ -3303,7 +3308,8 @@
       "Citric Acid Cycle",
       "Gluconeogenesis",
       "NADH Shuttles",
-      "Anaplerotic Reactions"
+      "Anaplerotic Reactions",
+      "Amino Acid Catabolism"
     ],
     "50609": [
       "Citric Acid Cycle",
@@ -3311,7 +3317,8 @@
       "Gluconeogenesis"
     ],
     "50610": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Amino Acid Catabolism"
     ],
     "50611": [
       "Citric Acid Cycle"
@@ -3331,7 +3338,8 @@
     ],
     "50616": [
       "Citric Acid Cycle",
-      "Fatty Acid β-Oxidation"
+      "Fatty Acid β-Oxidation",
+      "Amino Acid Catabolism"
     ],
     "50617": [
       "Citric Acid Cycle"
@@ -4075,8 +4083,7 @@
       "Fermentation"
     ],
     "540019": [
-      "Urea Cycle",
-      "Nitrogen Assimilation"
+      "Urea Cycle"
     ],
     "540020": [
       "Urea Cycle"
