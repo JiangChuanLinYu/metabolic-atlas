@@ -112,7 +112,6 @@
     "reversible": false,
     "objects": [
       1012038,
-      1000174,
       1000199,
       1000370,
       1099050
@@ -182,8 +181,7 @@
     "reversible": true,
     "objects": [
       1012053,
-      1012052,
-      1000172
+      1012052
     ],
     "regulation": [],
     "cells": [
@@ -206,8 +204,7 @@
     "pathway": "Calvin–Benson Cycle",
     "reversible": true,
     "objects": [
-      1012059,
-      1000198
+      1012059
     ],
     "regulation": [
       {
@@ -689,7 +686,10 @@
     "pathway": "Photorespiration",
     "reversible": false,
     "objects": [
-      1012269
+      1012269,
+      1000172,
+      1000174,
+      1000198
     ],
     "regulation": [],
     "cells": [
@@ -4405,7 +4405,8 @@
     "pathway": "Starch & Sucrose Metabolism",
     "objects": [
       1012239,
-      1000393
+      1000393,
+      1000335
     ],
     "regulation": [],
     "cells": [
@@ -4477,7 +4478,8 @@
     "pathway": "Starch & Sucrose Metabolism",
     "objects": [
       1013174,
-      1000394
+      1000394,
+      1000092
     ],
     "regulation": [],
     "cells": [
@@ -4543,7 +4545,8 @@
     ],
     "pathway": "Photorespiration",
     "objects": [
-      1012373
+      1012373,
+      1000349
     ],
     "regulation": [],
     "cells": [
@@ -4565,7 +4568,8 @@
     ],
     "pathway": "Photorespiration",
     "objects": [
-      1012381
+      1012381,
+      1000351
     ],
     "regulation": [],
     "cells": [
@@ -4679,7 +4683,8 @@
     ],
     "pathway": "Purine Degradation",
     "objects": [
-      1000102
+      1000102,
+      1000101
     ],
     "regulation": [],
     "cells": [

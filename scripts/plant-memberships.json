@@ -30,7 +30,7 @@
       "Fatty Acid Biosynthesis"
     ],
     "9": [
-      "Glyoxylate Cycle"
+      "Pyrimidine Degradation"
     ],
     "10": [
       "Fatty Acid Biosynthesis"
@@ -337,7 +337,8 @@
       "Fatty Acid Biosynthesis"
     ],
     "101": [
-      "Purine Degradation"
+      "Purine Degradation",
+      "Glyoxylate Cycle"
     ],
     "102": [
       "Purine Degradation",
@@ -571,13 +572,13 @@
       "Fatty Acid Biosynthesis"
     ],
     "172": [
-      "Calvin–Benson Cycle"
+      "Photorespiration"
     ],
     "173": [
       "Fatty Acid Biosynthesis"
     ],
     "174": [
-      "Light Reactions"
+      "Photorespiration"
     ],
     "175": [
       "Fatty Acid β-Oxidation",
@@ -650,7 +651,7 @@
       "Oxidative Phosphorylation"
     ],
     "198": [
-      "Calvin–Benson Cycle"
+      "Photorespiration"
     ],
     "199": [
       "Light Reactions"
@@ -1065,7 +1066,7 @@
       "Deoxyribonucleotide Biosynthesis"
     ],
     "335": [
-      "Deoxyribonucleotide Biosynthesis"
+      "Starch & Sucrose Metabolism"
     ],
     "336": [
       "Starch & Sucrose Metabolism"
@@ -1119,16 +1120,18 @@
       "Deoxyribonucleotide Biosynthesis"
     ],
     "349": [
-      "Deoxyribonucleotide Biosynthesis"
+      "Photorespiration"
     ],
     "350": [
-      "Deoxyribonucleotide Biosynthesis"
+      "Deoxyribonucleotide Biosynthesis",
+      "Photorespiration"
     ],
     "351": [
-      "Deoxyribonucleotide Biosynthesis"
+      "Photorespiration"
     ],
     "352": [
-      "Deoxyribonucleotide Biosynthesis"
+      "Deoxyribonucleotide Biosynthesis",
+      "Photorespiration"
     ],
     "353": [
       "Deoxyribonucleotide Biosynthesis"
@@ -1575,10 +1578,12 @@
       "Light Reactions"
     ],
     "12043": [
-      "Calvin–Benson Cycle"
+      "Calvin–Benson Cycle",
+      "Photorespiration"
     ],
     "12044": [
-      "Calvin–Benson Cycle"
+      "Calvin–Benson Cycle",
+      "Photorespiration"
     ],
     "12045": [
       "Calvin–Benson Cycle"
@@ -2786,7 +2791,8 @@
       "Purine Degradation"
     ],
     "13293": [
-      "Purine Degradation"
+      "Purine Degradation",
+      "Glyoxylate Cycle"
     ],
     "13294": [
       "Purine Degradation"
@@ -3348,7 +3354,8 @@
       "Amino Acid Catabolism"
     ],
     "50611": [
-      "Citric Acid Cycle"
+      "Citric Acid Cycle",
+      "Glyoxylate Cycle"
     ],
     "50612": [
       "Citric Acid Cycle"
@@ -4147,7 +4154,6 @@
       ],
       "plant-photo-atp": [
         12038,
-        174,
         199,
         370,
         99050
@@ -4157,12 +4163,10 @@
       ],
       "plant-calvin-pgk": [
         12053,
-        12052,
-        172
+        12052
       ],
       "plant-calvin-gapdh": [
-        12059,
-        198
+        12059
       ],
       "plant-calvin-regeneration": [
         12065
@@ -4230,7 +4234,10 @@
         12226
       ],
       "plant-rubisco-o": [
-        12269
+        12269,
+        172,
+        174,
+        198
       ],
       "plant-pglp": [
         12275,
@@ -4811,7 +4818,8 @@
       ],
       "plant-tpt": [
         12239,
-        393
+        393,
+        335
       ],
       "plant-plgg1": [
         12296,
@@ -4824,7 +4832,8 @@
       ],
       "plant-mex1": [
         13174,
-        394
+        394,
+        92
       ],
       "plant-sweet": [
         540003
@@ -4833,10 +4842,12 @@
         12662
       ],
       "plant-glycine-trans": [
-        12373
+        12373,
+        349
       ],
       "plant-serine-trans": [
-        12381
+        12381,
+        351
       ],
       "plant-arginine-trans": [
         230
@@ -4851,7 +4862,8 @@
         12988
       ],
       "plant-glyoxylate-trans": [
-        102
+        102,
+        101
       ],
       "plant-mpc": [
         50589,
