@@ -11,7 +11,6 @@ function showHistoryView(open) {
  historyView.hidden = !open;
  $('atlas-workspace').hidden = open;
  document.body.classList.toggle('history-mode', open);
- $('cell').value = open ? 'history' : state.cell;
  if (open) $('history-title').focus();
  if (restoreFocus) $('history-open').focus();
 }
@@ -28,19 +27,46 @@ function closeHistory() {
 
 function renderHistorySlide() {
  const slide = historyTopic.slides[historySlideIndex];
- historyImage.alt = slide.title;
- historyImage.src = slide.image;
- $('history-slide-link').href = slide.image;
- $('history-slide-source').textContent = `${slide.source} · 第 ${slide.page} 页 · ${slide.title}`;
- $('history-slide-count').textContent = `${historySlideIndex + 1} / ${historyTopic.slides.length}`;
+ const figure = $('history-slide-link').closest('figure');
+ figure.hidden = !slide;
+ $('history-source-page').hidden = !!slide;
+ if (slide) {
+  historyImage.alt = slide.title;
+  historyImage.src = slide.image;
+  $('history-slide-link').href = slide.image;
+  $('history-slide-source').textContent = `${slide.source} · 第 ${slide.page} 页 · ${slide.title}`;
+ } else {
+  renderHistorySources();
+ }
+ $('history-slide-count').textContent = `${historySlideIndex + 1} / ${historyTopic.slides.length + 1}`;
  $('history-slide-prev').disabled = historySlideIndex === 0;
- $('history-slide-next').disabled = historySlideIndex === historyTopic.slides.length - 1;
+ $('history-slide-next').disabled = historySlideIndex === historyTopic.slides.length;
  $('history-slide-scroll').scrollTop = 0;
+}
+
+function renderHistorySources() {
+ const list = $('history-source-list');
+ list.replaceChildren();
+ for (const source of historyTopic.sources) {
+  const item = document.createElement('li');
+  const context = document.createElement('p');
+  context.className = 'history-source-context';
+  context.textContent = source.context;
+  const link = document.createElement('a');
+  link.href = source.url;
+  link.target = '_blank';
+  link.rel = 'noopener noreferrer';
+  link.textContent = source.title;
+  const citation = document.createElement('p');
+  citation.textContent = source.citation;
+  item.append(context, link, citation);
+  list.append(item);
+ }
 }
 
 function stepHistorySlide(change) {
  const next = historySlideIndex + change;
- if (next < 0 || next >= historyTopic.slides.length) return;
+ if (next < 0 || next > historyTopic.slides.length) return;
  historySlideIndex = next;
  renderHistorySlide();
 }

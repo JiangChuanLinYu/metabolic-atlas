@@ -136,3 +136,10 @@ body.history-mode .atlas-toolbar { display: none }
   background: #fff;
 }
 .history-slide-controls button:disabled { opacity: .45; cursor: default }
+#history-source-page { padding: 22px clamp(16px, 5vw, 46px) 28px; min-height: min(320px, 48dvh) }
+#history-source-title { margin: 0 0 16px; font-size: 20px }
+#history-source-list { display: grid; gap: 12px; padding: 0; margin: 0; list-style: none }
+#history-source-list li { padding: 12px 16px; border: 1px solid var(--line); border-radius: 8px }
+#history-source-list p { margin: 4px 0 0; color: #52665e; line-height: 1.5 }
+#history-source-list .history-source-context { margin: 0 0 4px }
+#history-source-list a { color: #18523c; font-weight: 700; line-height: 1.5; overflow-wrap: anywhere }

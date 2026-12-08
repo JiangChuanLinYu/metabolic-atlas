@@ -18,6 +18,14 @@ const historyCatalog = [
             "page": 7,
             "image": "assets/course/Ch14-7.png"
           }
+        ],
+        "sources": [
+          {
+            "context": "布赫纳与无细胞发酵",
+            "title": "Cell-Free Fermentation",
+            "citation": "Eduard Buchner · 1907 诺贝尔演讲",
+            "url": "https://www.nobelprize.org/uploads/2018/06/buchner-lecture.pdf"
+          }
         ]
       },
       {
@@ -36,6 +44,20 @@ const historyCatalog = [
             "page": 9,
             "image": "assets/course/Ch14-9.png"
           }
+        ],
+        "sources": [
+          {
+            "context": "哈登与扬的酵母提取液实验",
+            "title": "Alcoholic Fermentation",
+            "citation": "Arthur Harden · 专著第二版，1914",
+            "url": "https://www.gutenberg.org/ebooks/44985"
+          },
+          {
+            "context": "冯·欧勒-切尔平对发酵酶的研究",
+            "title": "Fermentation of Sugars and Fermentative Enzymes",
+            "citation": "Hans von Euler-Chelpin · 1930 年演讲，1929 年获奖",
+            "url": "https://www.nobelprize.org/uploads/2018/06/euler-chelpin-lecture.pdf"
+          }
         ]
       },
       {
@@ -53,6 +75,26 @@ const historyCatalog = [
             "source": "Ch14-15.pptx",
             "page": 11,
             "image": "assets/course/Ch14-11.png"
+          }
+        ],
+        "sources": [
+          {
+            "context": "迈尔霍夫研究肌肉的乳酸代谢",
+            "title": "Energy Conversions in Muscle",
+            "citation": "Otto Meyerhof · 诺贝尔演讲",
+            "url": "https://www.nobelprize.org/uploads/2018/06/meyerhof-lecture.pdf"
+          },
+          {
+            "context": "恩布登与肌肉糖酵解",
+            "title": "Gustav Embden",
+            "citation": "Deutsche Biographie · 生平及研究档案",
+            "url": "https://www.deutsche-biographie.de/gnd119368315.html?language=en"
+          },
+          {
+            "context": "希尔的肌肉产热研究",
+            "title": "A. V. Hill",
+            "citation": "American Physiological Society · 诺奖及研究档案",
+            "url": "https://journals.physiology.org/nobel-laureates.av-hill"
           }
         ]
       },
@@ -78,6 +120,14 @@ const historyCatalog = [
             "page": 37,
             "image": "assets/history/ch20-37.jpg"
           }
+        ],
+        "sources": [
+          {
+            "context": "勒洛瓦发现糖核苷酸及其作用",
+            "title": "Two Decades of Research on the Biosynthesis of Saccharides",
+            "citation": "Luis F. Leloir · 1970 诺贝尔演讲",
+            "url": "https://www.nobelprize.org/uploads/2018/06/leloir-lecture.pdf"
+          }
         ]
       },
       {
@@ -96,6 +146,14 @@ const historyCatalog = [
             "page": 20,
             "image": "assets/history/ch20-20.jpg"
           }
+        ],
+        "sources": [
+          {
+            "context": "卡尔·科里与格蒂·科里的糖原研究",
+            "title": "Polysaccharide Phosphorylase",
+            "citation": "Carl F. Cori 与 Gerty T. Cori · 1947 诺贝尔演讲",
+            "url": "https://www.nobelprize.org/uploads/2018/06/cori-lecture.pdf"
+          }
         ]
       }
     ]
@@ -113,6 +171,14 @@ const historyCatalog = [
             "page": 7,
             "image": "assets/course/Ch13-7.png"
           }
+        ],
+        "sources": [
+          {
+            "context": "拉瓦锡与拉普拉斯的呼吸和量热实验",
+            "title": "Mémoire sur la chaleur",
+            "citation": "Lavoisier 与 Laplace · 法国科学院存档",
+            "url": "https://www.academie-sciences.fr/pdf/dossiers/Franklin/Franklin_pdf/Oeuvre_Lavoisier_p248.pdf"
+          }
         ]
       },
       {
@@ -124,6 +190,20 @@ const historyCatalog = [
             "source": "Ch13.pptx",
             "page": 27,
             "image": "assets/course/Ch13-27.png"
+          }
+        ],
+        "sources": [
+          {
+            "context": "李普曼提出高能磷酸键的能量传递观点",
+            "title": "Metabolic Generation and Utilization of Phosphate Bond Energy",
+            "citation": "Fritz Lipmann · Advances in Enzymology，1941",
+            "url": "https://onlinelibrary.wiley.com/doi/10.1002/9780470122464.ch4"
+          },
+          {
+            "context": "卡尔卡早期研究组织提取液中的磷酸化",
+            "title": "Formation of a New Phosphate Ester in Kidney Extracts",
+            "citation": "Herman Kalckar · Nature，1938",
+            "url": "https://www.nature.com/articles/142871a0"
           }
         ]
       },
@@ -149,6 +229,20 @@ const historyCatalog = [
             "page": 20,
             "image": "assets/course/Ch16-20.png"
           }
+        ],
+        "sources": [
+          {
+            "context": "克雷布斯和约翰逊提出柠檬酸循环",
+            "title": "The Role of Citric Acid in Intermediate Metabolism in Animal Tissues",
+            "citation": "H. A. Krebs 与 W. A. Johnson · 1937 论文，1980 重印",
+            "url": "https://onlinelibrary.wiley.com/doi/abs/10.1016/0014-5793%2880%2980564-3"
+          },
+          {
+            "context": "克雷布斯回顾柠檬酸循环的发现",
+            "title": "The Citric Acid Cycle",
+            "citation": "Hans A. Krebs · 1953 诺贝尔演讲",
+            "url": "https://www.nobelprize.org/uploads/2018/06/krebs-lecture.pdf"
+          }
         ]
       },
       {
@@ -172,6 +266,26 @@ const historyCatalog = [
             "source": "Ch19-I.pptx",
             "page": 31,
             "image": "assets/course/Ch19-I-31.png"
+          }
+        ],
+        "sources": [
+          {
+            "context": "肯尼迪和莱宁格研究分离线粒体的氧化反应",
+            "title": "Oxidation of Fatty Acids and Tricarboxylic Acid Cycle Intermediates by Isolated Rat Liver Mitochondria",
+            "citation": "E. P. Kennedy 与 A. L. Lehninger · JBC，1949",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/18150026/"
+          },
+          {
+            "context": "呼吸链复合体 III 的晶体结构",
+            "title": "Crystal Structure of the Cytochrome bc₁ Complex from Bovine Heart Mitochondria",
+            "citation": "Xia 等 · Science，1997",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12235523/"
+          },
+          {
+            "context": "呼吸链复合体 IV 的完整结构",
+            "title": "The Whole Structure of the 13-subunit Oxidized Cytochrome c Oxidase at 2.8 Å",
+            "citation": "Tsukihara 等 · Science，1996",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/8638158/"
           }
         ]
       },
@@ -214,6 +328,20 @@ const historyCatalog = [
             "source": "Ch19-I.pptx",
             "page": 51,
             "image": "assets/course/Ch19-I-51.png"
+          }
+        ],
+        "sources": [
+          {
+            "context": "米切尔提出化学渗透机制",
+            "title": "Coupling of Phosphorylation to Electron and Hydrogen Transfer by a Chemi-osmotic Type of Mechanism",
+            "citation": "Peter Mitchell · Nature，1961",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/13771349/"
+          },
+          {
+            "context": "重组实验检验光驱动质子泵与 ATP 合成的偶联",
+            "title": "Reconstitution of Purple Membrane Vesicles Catalyzing Light-Driven Proton Uptake and Adenosine Triphosphate Formation",
+            "citation": "Efraim Racker 与 Walther Stoeckenius · JBC，1974",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/4272126/"
           }
         ]
       },
@@ -287,6 +415,26 @@ const historyCatalog = [
             "page": 76,
             "image": "assets/course/Ch19-I-76.png"
           }
+        ],
+        "sources": [
+          {
+            "context": "拉克尔团队分离可溶性 ATP 酶",
+            "title": "Partial Resolution of the Enzymes Catalyzing Oxidative Phosphorylation. I",
+            "citation": "Pullman、Penefsky、Datta 与 Racker · JBC，1960",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/13738472/"
+          },
+          {
+            "context": "博耶讲述 ATP 合酶的结合变化机制",
+            "title": "Energy, Life, and ATP",
+            "citation": "Paul D. Boyer · 1997 诺贝尔演讲",
+            "url": "https://www.nobelprize.org/uploads/2018/06/boyer-lecture.pdf"
+          },
+          {
+            "context": "沃克从结构解释 ATP 合酶的工作方式",
+            "title": "ATP Synthesis by Rotary Catalysis",
+            "citation": "John E. Walker · 1997 诺贝尔演讲",
+            "url": "https://www.nobelprize.org/uploads/2024/06/walker-nobel-lecture.pdf"
+          }
         ]
       }
     ]
@@ -316,6 +464,20 @@ const historyCatalog = [
             "page": 13,
             "image": "assets/course/Ch17-13.png"
           }
+        ],
+        "sources": [
+          {
+            "context": "克努普与奇偶碳链脂肪酸的示踪实验",
+            "title": "Franz Knoop",
+            "citation": "Deutsche Biographie · 生平及发现记录",
+            "url": "https://www.deutsche-biographie.de/sfz43338.html"
+          },
+          {
+            "context": "肯尼迪和莱宁格用分离线粒体研究脂肪酸氧化",
+            "title": "Oxidation of Fatty Acids and Tricarboxylic Acid Cycle Intermediates by Isolated Rat Liver Mitochondria",
+            "citation": "E. P. Kennedy 与 A. L. Lehninger · JBC，1949",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/18150026/"
+          }
         ]
       },
       {
@@ -334,6 +496,14 @@ const historyCatalog = [
             "page": 40,
             "image": "assets/course/Ch17-40.png"
           }
+        ],
+        "sources": [
+          {
+            "context": "霍奇金以 X 射线解析维生素 B₁₂ 等分子",
+            "title": "The X-Ray Analysis of Complicated Molecules",
+            "citation": "Dorothy Crowfoot Hodgkin · 1964 诺贝尔演讲",
+            "url": "https://www.nobelprize.org/uploads/2018/06/hodgkin-lecture-1.pdf"
+          }
         ]
       },
       {
@@ -351,6 +521,14 @@ const historyCatalog = [
             "source": "ch21 lipid biosynthesis.pdf",
             "page": 45,
             "image": "assets/history/ch21-45.jpg"
+          }
+        ],
+        "sources": [
+          {
+            "context": "布洛赫回顾通过同位素标记追踪胆固醇的碳来源",
+            "title": "The Biological Synthesis of Cholesterol",
+            "citation": "Konrad Bloch · 1964 诺贝尔演讲",
+            "url": "https://www.nobelprize.org/uploads/2018/06/bloch-lecture.pdf"
           }
         ]
       },
@@ -382,6 +560,26 @@ const historyCatalog = [
             "page": 66,
             "image": "assets/history/ch21-66.jpg"
           }
+        ],
+        "sources": [
+          {
+            "context": "远藤章本人回顾首个他汀的发现",
+            "title": "A Historical Perspective on the Discovery of Statins",
+            "citation": "Akira Endo · Proceedings of the Japan Academy，2010",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3108295/"
+          },
+          {
+            "context": "Alberts、Vagelos 等报告洛伐他汀对 HMG-CoA 还原酶的抑制",
+            "title": "Mevinolin: A Highly Potent Competitive Inhibitor of HMG-CoA Reductase and a Cholesterol-Lowering Agent",
+            "citation": "Alfred W. Alberts 等 · PNAS，1980",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC349746/"
+          },
+          {
+            "context": "布朗与戈尔茨坦讲述 LDL 受体和胆固醇调控",
+            "title": "A Receptor-Mediated Pathway for Cholesterol Homeostasis",
+            "citation": "Michael S. Brown 与 Joseph L. Goldstein · 1985 诺贝尔演讲",
+            "url": "https://www.nobelprize.org/uploads/2018/06/brown-goldstein-lecture-1.pdf"
+          }
         ]
       }
     ]
@@ -405,6 +603,14 @@ const historyCatalog = [
             "page": 24,
             "image": "assets/course/Ch18-24.png"
           }
+        ],
+        "sources": [
+          {
+            "context": "克雷布斯与亨瑟莱特的尿素合成实验",
+            "title": "Untersuchungen über die Harnstoffbildung im Tierkörper",
+            "citation": "Hans A. Krebs 与 Kurt Henseleit · 1932 原始论文",
+            "url": "https://www.degruyterbrill.com/document/doi/10.1515/bchm2.1932.210.1-2.33/html"
+          }
         ]
       },
       {
@@ -416,6 +622,14 @@ const historyCatalog = [
             "source": "Ch18.pptx",
             "page": 56,
             "image": "assets/course/Ch18-56.png"
+          }
+        ],
+        "sources": [
+          {
+            "context": "加罗德用尿黑酸症研究代谢个体差异",
+            "title": "The Incidence of Alkaptonuria: A Study in Chemical Individuality",
+            "citation": "Archibald Garrod · 1902 论文重印",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2588790/"
           }
         ]
       },
@@ -434,6 +648,14 @@ const historyCatalog = [
             "source": "Ch22.pptx",
             "page": 35,
             "image": "assets/course/Ch22-35.png"
+          }
+        ],
+        "sources": [
+          {
+            "context": "异亮氨酸抑制自身合成的早期实验证据",
+            "title": "Evidence for a Negative-Feedback Mechanism in the Biosynthesis of Isoleucine",
+            "citation": "H. Edwin Umbarger · Science，1956",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/13324101/"
           }
         ]
       }
@@ -464,6 +686,20 @@ const historyCatalog = [
             "page": 13,
             "image": "assets/history/ch19-2-13.jpg"
           }
+        ],
+        "sources": [
+          {
+            "context": "普里斯特利记录植物对空气的作用",
+            "title": "Observations on Different Kinds of Air",
+            "citation": "Joseph Priestley · 1772 论文档案",
+            "url": "https://library.si.edu/digital-library/book/observationson1472641prie"
+          },
+          {
+            "context": "希尔在分离叶绿体中观察放氧",
+            "title": "Oxygen Evolved by Isolated Chloroplasts",
+            "citation": "Robert Hill · Nature，1937",
+            "url": "https://www.nature.com/articles/139881a0"
+          }
         ]
       },
       {
@@ -481,6 +717,14 @@ const historyCatalog = [
             "source": "ch19-2光合磷酸化.pdf",
             "page": 16,
             "image": "assets/history/ch19-2-16.jpg"
+          }
+        ],
+        "sources": [
+          {
+            "context": "维尔施泰特讲述叶绿素研究",
+            "title": "On Plant Pigments",
+            "citation": "Richard Willstätter · 1920 年演讲，1915 年获奖",
+            "url": "https://www.nobelprize.org/uploads/2018/06/willstatter-lecture.pdf"
           }
         ]
       },
@@ -518,6 +762,26 @@ const historyCatalog = [
             "page": 35,
             "image": "assets/history/ch19-2-35.jpg"
           }
+        ],
+        "sources": [
+          {
+            "context": "戴森霍费尔与米歇尔解析细菌光反应中心",
+            "title": "The Photosynthetic Reaction Center from the Purple Bacterium Rhodopseudomonas viridis",
+            "citation": "Johann Deisenhofer 与 Hartmut Michel · 1988 诺贝尔演讲",
+            "url": "https://www.nobelprize.org/uploads/2018/06/deisenhofer-michel-lecture.pdf"
+          },
+          {
+            "context": "胡贝尔从结构解释光能和电子传递",
+            "title": "A Structural Basis of Light Energy and Electron Transfer in Biology",
+            "citation": "Robert Huber · 诺贝尔演讲论文",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC401142/"
+          },
+          {
+            "context": "光合作用的红降效应实验",
+            "title": "Red Drop and Role of Auxiliary Pigments in Photosynthesis",
+            "citation": "Emerson 团队 · Plant Physiology，1960",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC405990/"
+          }
         ]
       },
       {
@@ -541,6 +805,14 @@ const historyCatalog = [
             "source": "ch20 gluconeogenesis.pdf",
             "page": 61,
             "image": "assets/history/ch20-61.jpg"
+          }
+        ],
+        "sources": [
+          {
+            "context": "卡尔文、班森和巴沙姆等追踪 CO₂ 受体的再生",
+            "title": "The Path of Carbon in Photosynthesis XXI. The Cyclic Regeneration of Carbon Dioxide Acceptor",
+            "citation": "劳伦斯伯克利国家实验室 · 1953 原始报告",
+            "url": "https://digital.library.unt.edu/ark%3A/67531/metadc888222/"
           }
         ]
       }
@@ -571,6 +843,26 @@ const historyCatalog = [
             "page": 55,
             "image": "assets/course/Ch22-55.png"
           }
+        ],
+        "sources": [
+          {
+            "context": "布坎南团队追踪尿酸中的碳和氮原子",
+            "title": "Biological Precursors of Uric Acid",
+            "citation": "Sonne、Buchanan 与 Delluva · JBC，1948",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/18902373/"
+          },
+          {
+            "context": "格林伯格等用鸽肝提取物研究嘌呤合成",
+            "title": "Biosynthesis of the Purines. I. Hypoxanthine Formation in Pigeon Liver Homogenates and Extracts",
+            "citation": "Greenberg 等 · JBC，1952",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/12980993/"
+          },
+          {
+            "context": "用乳清酸追踪嘧啶的生物合成",
+            "title": "Pyrimidine Metabolism in Man. I. The Biosynthesis of Orotic Acid",
+            "citation": "JBC，1959",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/13654516/"
+          }
         ]
       },
       {
@@ -588,6 +880,14 @@ const historyCatalog = [
             "source": "Ch22.pptx",
             "page": 82,
             "image": "assets/course/Ch22-82.png"
+          }
+        ],
+        "sources": [
+          {
+            "context": "埃利恩回顾包括别嘌醇在内的嘌呤药物研究",
+            "title": "The Purine Path to Chemotherapy",
+            "citation": "Gertrude B. Elion · 1988 诺贝尔演讲",
+            "url": "https://www.nobelprize.org/uploads/2018/06/elion-lecture.pdf"
           }
         ]
       }
@@ -611,6 +911,14 @@ const historyCatalog = [
             "source": "ch23 hormonal regulation.pdf",
             "page": 16,
             "image": "assets/history/ch23-16.jpg"
+          }
+        ],
+        "sources": [
+          {
+            "context": "定位并克隆小鼠肥胖基因",
+            "title": "Positional Cloning of the Mouse Obese Gene and Its Human Homologue",
+            "citation": "Zhang、Friedman 等 · Nature，1994",
+            "url": "https://www.nature.com/articles/372425a0"
           }
         ]
       },
@@ -636,6 +944,20 @@ const historyCatalog = [
             "page": 86,
             "image": "assets/history/ch23-86.jpg"
           }
+        ],
+        "sources": [
+          {
+            "context": "哺乳动物代谢酶的赖氨酸乙酰化",
+            "title": "Regulation of Cellular Metabolism by Protein Lysine Acetylation",
+            "citation": "Zhao 等 · Science，2010",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3232675/"
+          },
+          {
+            "context": "代谢酶乙酰化如何影响碳源利用和代谢通量",
+            "title": "Acetylation of Metabolic Enzymes Coordinates Carbon Source Utilization and Metabolic Flux",
+            "citation": "Wang 等 · Science，2010",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4183141/"
+          }
         ]
       },
       {
@@ -647,6 +969,20 @@ const historyCatalog = [
             "source": "ch23 hormonal regulation.pdf",
             "page": 89,
             "image": "assets/history/ch23-89.jpg"
+          }
+        ],
+        "sources": [
+          {
+            "context": "脑与胰岛在葡萄糖调节中的协作",
+            "title": "Cooperation between Brain and Islet in Glucose Homeostasis and Diabetes",
+            "citation": "Schwartz、Seeley、Tschöp 等 · Nature，2013",
+            "url": "https://www.nature.com/articles/nature12709"
+          },
+          {
+            "context": "迈克尔·施瓦茨讲解脑对葡萄糖稳态的调控",
+            "title": "Brain Control of Glucose Homeostasis and the Future of Diabetes Treatment",
+            "citation": "华盛顿大学医学部 · 2016 讲座录像",
+            "url": "https://www.youtube.com/watch?v=qSE-H3mTNKM"
           }
         ]
       }

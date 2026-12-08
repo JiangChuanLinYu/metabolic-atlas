@@ -29,7 +29,7 @@ function save(){try{localStorage.setItem('metabolic-atlas-ui',JSON.stringify({gr
 function moduleFor(path=state.path){return modules.find(m=>[...m.core,...m.extra].includes(path));}
 function renderCells(){
  $('groups').hidden=true;
- $('cell').replaceChildren(...Object.values(cells).flat().map(name=>{const opt=new Option(({Hepatocyte:'肝细胞','Skeletal Muscle Cell':'肌肉细胞','C₃ Photosynthetic Cell':'植物细胞'})[name],name);opt.selected=name===state.cell;return opt;}),new Option('History','history'));
+ $('cell').replaceChildren(...Object.values(cells).flat().map(name=>{const opt=new Option(({Hepatocyte:'肝细胞','Skeletal Muscle Cell':'肌肉细胞','C₃ Photosynthetic Cell':'植物细胞'})[name],name);opt.selected=name===state.cell;return opt;}));
 
 }
 function selectPath(path){if(!available(path))return;if(typeof atlasSelection!=='undefined')atlasSelection.add(path);state.path=path;const i=modules.findIndex(m=>[...m.core,...m.extra].includes(path));state.open.add(i);if(modules[i].extra.includes(path))state.extra.add(i);$('search').value='';document.body.classList.remove('menu-open');save();renderNav();renderMain();}
@@ -37,7 +37,6 @@ function renderNav(){const query=$('search').value.trim().toLowerCase();$('modul
 function renderMain(){if(typeof renderAtlas==='function')renderAtlas();}
 $('cell').onchange=e=>{
  const value=e.target.value;
- if(value==='history'){openHistory();return;}
  if(!$('history-view').hidden)closeHistory();
  changeContext(cells.Plant.includes(value)?'Plant':'Animal',value);
 };
